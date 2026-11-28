@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T08:41:27+00:00",
+ "generated_at": "2026-11-28T20:43:41+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -2531,7 +2531,7 @@
      },
      "source": "ghcr.io/mrmarkuz/checkmk",
      "stars": 0,
-     "pushed_at": "2026-11-27T03:10:22Z",
+     "pushed_at": "2026-11-28T10:40:35Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -3596,7 +3596,7 @@
      },
      "source": "ghcr.io/nethserver/dependencytrack",
      "stars": 0,
-     "pushed_at": "2026-11-27T04:00:56Z",
+     "pushed_at": "2026-11-28T19:04:28Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -3793,7 +3793,7 @@
      },
      "source": "ghcr.io/danb35/dnsapi",
      "stars": 0,
-     "pushed_at": "2026-11-27T13:40:11Z",
+     "pushed_at": "2026-11-28T13:58:31Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -3880,7 +3880,7 @@
      },
      "source": "ghcr.io/danb35/dnshelper",
      "stars": 0,
-     "pushed_at": "2026-11-27T13:28:16Z",
+     "pushed_at": "2026-11-28T13:42:56Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -4484,6 +4484,10 @@
      ],
      "versions": [
       {
+       "tag": "1.0.6",
+       "testing": false
+      },
+      {
        "tag": "1.0.5",
        "testing": false
       },
@@ -4508,14 +4512,14 @@
        "testing": false
       }
      ],
-     "stable": "1.0.5",
+     "stable": "1.0.6",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
        "mariadb:12.3.3",
-       "dolibarr/dolibarr:24.0.2"
+       "dolibarr/dolibarr:24.0.3"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -4529,7 +4533,7 @@
      },
      "source": "ghcr.io/stephdl/dolibarr",
      "stars": 0,
-     "pushed_at": "2026-11-27T03:13:47Z",
+     "pushed_at": "2026-11-28T12:18:15Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -4542,7 +4546,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-24T10:42:54Z"
+     "released_at": "2026-11-28T12:18:15Z"
     }
    ]
   },
@@ -5088,7 +5092,7 @@
      },
      "source": "ghcr.io/mrmarkuz/euro-office",
      "stars": 0,
-     "pushed_at": "2026-11-20T23:53:46Z",
+     "pushed_at": "2026-11-28T10:45:45Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -5238,7 +5242,7 @@
      },
      "source": "ghcr.io/mrmarkuz/fetchmail",
      "stars": 0,
-     "pushed_at": "2026-11-24T12:59:54Z",
+     "pushed_at": "2026-11-28T10:54:48Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -6548,7 +6552,7 @@
      },
      "source": "ghcr.io/mrmarkuz/guacamole",
      "stars": 0,
-     "pushed_at": "2026-11-27T02:53:49Z",
+     "pushed_at": "2026-11-28T17:42:43Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -6707,7 +6711,7 @@
      },
      "source": "ghcr.io/mrmarkuz/headscale",
      "stars": 0,
-     "pushed_at": "2026-11-27T18:38:26Z",
+     "pushed_at": "2026-11-28T11:03:12Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -7363,7 +7367,7 @@
      },
      "source": "ghcr.io/mrmarkuz/immich",
      "stars": 1,
-     "pushed_at": "2026-11-26T23:18:34Z",
+     "pushed_at": "2026-11-28T11:05:06Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -7678,7 +7682,7 @@
      },
      "source": "ghcr.io/mrmarkuz/jellyfin",
      "stars": 0,
-     "pushed_at": "2026-11-24T11:50:34Z",
+     "pushed_at": "2026-11-28T11:13:04Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -7763,7 +7767,7 @@
      },
      "source": "ghcr.io/mrmarkuz/jitsi",
      "stars": 0,
-     "pushed_at": "2026-11-26T21:27:24Z",
+     "pushed_at": "2026-11-28T12:07:42Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -8080,7 +8084,7 @@
      },
      "source": "ghcr.io/mrmarkuz/kimai",
      "stars": 0,
-     "pushed_at": "2026-11-26T10:34:11Z",
+     "pushed_at": "2026-11-28T12:12:06Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -8160,7 +8164,7 @@
      },
      "source": "ghcr.io/mrmarkuz/kitchenowl",
      "stars": 2,
-     "pushed_at": "2026-11-27T03:25:06Z",
+     "pushed_at": "2026-11-28T17:54:06Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -9292,7 +9296,7 @@
      },
      "source": "ghcr.io/stephdl/lemp",
      "stars": 0,
-     "pushed_at": "2026-11-27T00:50:29Z",
+     "pushed_at": "2026-11-28T17:20:37Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -10187,7 +10191,7 @@
      },
      "source": "ghcr.io/nethserver/mattermost",
      "stars": 0,
-     "pushed_at": "2026-11-27T04:09:37Z",
+     "pushed_at": "2026-11-28T19:03:08Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -10500,7 +10504,7 @@
      },
      "source": "ghcr.io/mrmarkuz/meshcentral",
      "stars": 0,
-     "pushed_at": "2026-11-27T01:38:41Z",
+     "pushed_at": "2026-11-28T12:20:05Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -10974,7 +10978,7 @@
      },
      "source": "ghcr.io/nethserver/n8n",
      "stars": 0,
-     "pushed_at": "2026-11-27T04:16:01Z",
+     "pushed_at": "2026-11-28T19:12:00Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -11394,11 +11398,11 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen3.png",
       "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen5.png",
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen4.png",
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen1.png",
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen3.png",
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen4.png"
      ],
      "versions": [
       {
@@ -11662,8 +11666,8 @@
      "logo": "https://distfeed.nethserver.org/ns8/updates/nextcloud/logo.png",
      "screenshots": [
       "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen3.png",
-      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen3.png"
      ],
      "versions": [
       {
@@ -14304,7 +14308,7 @@
      },
      "source": "ghcr.io/mrmarkuz/planka",
      "stars": 0,
-     "pushed_at": "2026-11-27T01:57:31Z",
+     "pushed_at": "2026-11-28T17:50:47Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -14797,7 +14801,7 @@
      },
      "source": "ghcr.io/danb35/powerdns",
      "stars": 0,
-     "pushed_at": "2026-11-27T02:55:50Z",
+     "pushed_at": "2026-11-28T13:41:26Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -15556,7 +15560,7 @@
      },
      "source": "ghcr.io/nethserver/roundcubemail",
      "stars": 1,
-     "pushed_at": "2026-11-27T04:13:01Z",
+     "pushed_at": "2026-11-28T18:54:01Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -16006,7 +16010,7 @@
      },
      "source": "ghcr.io/nethserver/samba",
      "stars": 0,
-     "pushed_at": "2026-11-27T04:15:10Z",
+     "pushed_at": "2026-11-28T19:04:17Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -17151,7 +17155,7 @@
      },
      "source": "ghcr.io/stephdl/sympa",
      "stars": 0,
-     "pushed_at": "2026-11-27T02:35:44Z",
+     "pushed_at": "2026-11-28T17:58:23Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -17475,7 +17479,7 @@
      },
      "source": "ghcr.io/danb35/theme",
      "stars": 1,
-     "pushed_at": "2026-11-27T23:34:33Z",
+     "pushed_at": "2026-11-28T20:32:38Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -18978,7 +18982,7 @@
      },
      "source": "ghcr.io/nethserver/webtop",
      "stars": 0,
-     "pushed_at": "2026-11-27T04:28:18Z",
+     "pushed_at": "2026-11-28T18:51:27Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -19806,7 +19810,7 @@
      },
      "source": "ghcr.io/mrmarkuz/zabbix",
      "stars": 0,
-     "pushed_at": "2026-11-27T21:10:52Z",
+     "pushed_at": "2026-11-28T17:16:39Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -19889,7 +19893,7 @@
      },
      "source": "ghcr.io/mrmarkuz/zammad",
      "stars": 0,
-     "pushed_at": "2026-11-27T17:40:51Z",
+     "pushed_at": "2026-11-28T18:12:50Z",
      "archived": false,
      "checks": {
       "topic": true,
