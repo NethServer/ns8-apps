@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T08:15:23+00:00",
+ "generated_at": "2026-11-29T21:06:49+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -47,7 +47,7 @@
    "alt_url": "https://raw.githubusercontent.com/dz00te/ns8-dz00te/repomd/ns8/updates/",
    "kind": "community",
    "repo": "dz00te/ns8-dz00te",
-   "app_count": 4,
+   "app_count": 5,
    "homepage": "https://forge.dzlab.net/"
   },
   {
@@ -1224,7 +1224,7 @@
      },
      "source": "ghcr.io/danb35/automx",
      "stars": 0,
-     "pushed_at": "2026-11-27T02:25:35Z",
+     "pushed_at": "2026-11-29T11:45:24Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -1375,7 +1375,7 @@
      },
      "source": "ghcr.io/stephdl/bigbluebutton",
      "stars": 0,
-     "pushed_at": "2026-11-27T15:43:57Z",
+     "pushed_at": "2026-11-29T13:58:16Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -1507,8 +1507,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/bookstack/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen.png",
       "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen3.png",
+      "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen.png",
       "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen2.png"
      ],
      "versions": [
@@ -1614,7 +1614,7 @@
      },
      "source": "ghcr.io/francio87/borgbackupserver",
      "stars": 1,
-     "pushed_at": "2026-11-28T05:34:03Z",
+     "pushed_at": "2026-11-29T13:15:26Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -2005,8 +2005,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/carbonio/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/carbonio/screenshots/02-conversations.png",
-      "https://forge.genius.ke/ns8/updates/carbonio/screenshots/01-webmail.png"
+      "https://forge.genius.ke/ns8/updates/carbonio/screenshots/01-webmail.png",
+      "https://forge.genius.ke/ns8/updates/carbonio/screenshots/02-conversations.png"
      ],
      "versions": [
       {
@@ -2088,8 +2088,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/carbonio-proxy/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/carbonio-proxy/screenshots/02-conversations.png",
-      "https://forge.genius.ke/ns8/updates/carbonio-proxy/screenshots/01-webmail.png"
+      "https://forge.genius.ke/ns8/updates/carbonio-proxy/screenshots/01-webmail.png",
+      "https://forge.genius.ke/ns8/updates/carbonio-proxy/screenshots/02-conversations.png"
      ],
      "versions": [
       {
@@ -2168,8 +2168,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/casdoor/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/casdoor/screenshots/admin-console.png",
-      "https://forge.genius.ke/ns8/updates/casdoor/screenshots/applications.png"
+      "https://forge.genius.ke/ns8/updates/casdoor/screenshots/applications.png",
+      "https://forge.genius.ke/ns8/updates/casdoor/screenshots/admin-console.png"
      ],
      "versions": [
       {
@@ -3696,7 +3696,7 @@
      },
      "source": "ghcr.io/stephdl/discourse",
      "stars": 0,
-     "pushed_at": "2026-11-29T05:00:14Z",
+     "pushed_at": "2026-11-29T14:32:21Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -3880,7 +3880,7 @@
      },
      "source": "ghcr.io/danb35/dnshelper",
      "stars": 0,
-     "pushed_at": "2026-11-28T13:42:56Z",
+     "pushed_at": "2026-11-29T20:59:28Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -3903,7 +3903,7 @@
     "system_administration"
    ],
    "official": true,
-   "stars": 0,
+   "stars": 1,
    "variants": [
     {
      "module_id": "dnsmasq",
@@ -3953,7 +3953,7 @@
       "volumes": []
      },
      "source": "ghcr.io/nethserver/dnsmasq",
-     "stars": 0,
+     "stars": 1,
      "pushed_at": "2026-11-29T06:56:35Z",
      "archived": false,
      "checks": {
@@ -4244,9 +4244,9 @@
      "logo": "https://forge.genius.ke/ns8/updates/dokploy/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen3.png",
+      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen4.png"
+      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -4822,11 +4822,11 @@
      "logo": "https://forge.genius.ke/ns8/updates/erpnext/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen2.png",
       "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen6.png",
       "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen5.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen4.png"
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen1.png",
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -5242,7 +5242,7 @@
      },
      "source": "ghcr.io/mrmarkuz/fetchmail",
      "stars": 0,
-     "pushed_at": "2026-11-28T10:54:48Z",
+     "pushed_at": "2026-11-29T12:30:37Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -6392,7 +6392,7 @@
      },
      "source": "ghcr.io/nethserver/grafana",
      "stars": 0,
-     "pushed_at": "2026-11-27T04:10:09Z",
+     "pushed_at": "2026-11-29T19:24:42Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -6552,7 +6552,7 @@
      },
      "source": "ghcr.io/mrmarkuz/guacamole",
      "stars": 0,
-     "pushed_at": "2026-11-28T17:42:43Z",
+     "pushed_at": "2026-11-29T15:49:48Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -6882,6 +6882,91 @@
       "license": true
      },
      "released_at": "2026-11-13T10:21:01Z"
+    }
+   ]
+  },
+  {
+   "id": "homelable",
+   "categories": [
+    "monitoring",
+    "system_administration"
+   ],
+   "official": false,
+   "stars": 0,
+   "variants": [
+    {
+     "module_id": "homelable",
+     "forges": [
+      "dz00te"
+     ],
+     "kind": "community",
+     "developer": "dz00te",
+     "name": "Homelable",
+     "description": {
+      "en": "Map your home lab: discover hosts and services on the network with nmap and draw them on an interactive, editable diagram with live status.",
+      "it": "Mappa del tuo home lab: individua host e servizi della rete con nmap e li disegna in un diagramma interattivo e modificabile, con lo stato in tempo reale."
+     },
+     "about": null,
+     "authors": [
+      "dz00te"
+     ],
+     "categories": [
+      "monitoring",
+      "system_administration"
+     ],
+     "code_url": "https://github.com/dz00te/ns8-homelable",
+     "docs": {
+      "documentation_url": "https://github.com/Pouzor/homelable",
+      "bug_url": "https://github.com/dz00te/ns8-homelable/issues"
+     },
+     "logo": "https://forge.dzlab.net/ns8/updates/homelable/logo.png",
+     "screenshots": [
+      "https://forge.dzlab.net/ns8/updates/homelable/screenshots/screen1.png"
+     ],
+     "versions": [
+      {
+       "tag": "0.2.0",
+       "testing": false
+      },
+      {
+       "tag": "0.1.0",
+       "testing": false
+      }
+     ],
+     "stable": "0.2.0",
+     "testing": null,
+     "min_core": "3.20.1",
+     "tech": {
+      "rootfull": false,
+      "images": [
+       "pouzor/homelable-backend:3.8.0",
+       "pouzor/homelable-frontend:3.8.0",
+       "pouzor/homelable-mcp:3.8.0"
+      ],
+      "authorizations": [
+       "traefik@node:routeadm",
+       "node:portsadm"
+      ],
+      "tcp_ports": 2,
+      "udp_ports": 0,
+      "volumes": []
+     },
+     "source": "ghcr.io/dz00te/homelable",
+     "stars": 0,
+     "pushed_at": "2026-11-29T10:38:09Z",
+     "archived": false,
+     "checks": {
+      "topic": true,
+      "categories": true,
+      "logo": true,
+      "screenshots": true,
+      "description": true,
+      "translations": true,
+      "docs": true,
+      "min_core": true,
+      "license": true
+     },
+     "released_at": "2026-11-29T09:53:09Z"
     }
    ]
   },
@@ -7367,7 +7452,7 @@
      },
      "source": "ghcr.io/mrmarkuz/immich",
      "stars": 1,
-     "pushed_at": "2026-11-28T22:25:37Z",
+     "pushed_at": "2026-11-29T18:47:52Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -7767,7 +7852,7 @@
      },
      "source": "ghcr.io/mrmarkuz/jitsi",
      "stars": 0,
-     "pushed_at": "2026-11-28T22:30:40Z",
+     "pushed_at": "2026-11-29T14:36:09Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -7819,9 +7904,9 @@
      "logo": "https://forge.genius.ke/ns8/updates/joplin/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen3.png",
+      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen4.png"
+      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -8062,18 +8147,18 @@
      ],
      "versions": [
       {
-       "tag": "1.1.2",
+       "tag": "1.1.3",
        "testing": false
       }
      ],
-     "stable": "1.1.2",
+     "stable": "1.1.3",
      "testing": null,
-     "min_core": "3.12.4-0",
+     "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "mariadb:10.11.19",
-       "kimai/kimai2:2.72.1"
+       "mariadb:10.11.20",
+       "kimai/kimai2:2.74.0"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -8084,7 +8169,7 @@
      },
      "source": "ghcr.io/mrmarkuz/kimai",
      "stars": 0,
-     "pushed_at": "2026-11-29T01:48:35Z",
+     "pushed_at": "2026-11-29T17:51:01Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -8097,7 +8182,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-26T10:34:12Z"
+     "released_at": "2026-11-29T17:51:02Z"
     }
    ]
   },
@@ -8390,10 +8475,18 @@
      "developer": "mrmarkuz",
      "name": "Uptime Kuma",
      "description": {
-      "en": "Uptime Kuma is an open-source, free and easy-to-use self-hosted monitoring tool."
+      "en": "Self-hosted monitoring for websites, services and certificates, with email alerts.",
+      "fr": "Supervision auto-hébergée des sites web, services et certificats, avec alertes par email.",
+      "it": "Monitoraggio self-hosted di siti web, servizi e certificati, con avvisi email.",
+      "de": "Selbst gehostetes Monitoring für Websites, Dienste und Zertifikate, mit E-Mail-Warnungen.",
+      "es": "Monitorización autoalojada de sitios web, servicios y certificados, con alertas por correo.",
+      "pt": "Monitorização auto-hospedada de sites, serviços e certificados, com alertas por email.",
+      "pt_BR": "Monitoramento auto-hospedado de sites, serviços e certificados, com alertas por e-mail.",
+      "eu": "Webguneen, zerbitzuen eta ziurtagirien monitorizazio auto-ostatatua, posta bidezko alertekin."
      },
      "about": null,
      "authors": [
+      "Stephane de Labrusse",
       "Markus Neuberger"
      ],
      "categories": [
@@ -8401,8 +8494,8 @@
      ],
      "code_url": "https://github.com/mrmarkuz/ns8-uptime-kuma",
      "docs": {
-      "documentation_url": "https://uptimekuma.org/wiki",
-      "bug_url": "https://community.nethserver.org"
+      "documentation_url": "https://github.com/mrmarkuz/ns8-uptime-kuma#readme",
+      "bug_url": "https://github.com/mrmarkuz/ns8-uptime-kuma"
      },
      "logo": "https://repo.mrmarkuz.com/ns8/updates/uptime-kuma/logo.png",
      "screenshots": [
@@ -8431,7 +8524,7 @@
      },
      "source": "ghcr.io/mrmarkuz/uptime-kuma",
      "stars": 0,
-     "pushed_at": "2026-11-27T03:00:07Z",
+     "pushed_at": "2026-11-29T18:56:23Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -8439,7 +8532,7 @@
       "logo": true,
       "screenshots": true,
       "description": true,
-      "translations": false,
+      "translations": true,
       "docs": true,
       "min_core": true,
       "license": true
@@ -8784,7 +8877,7 @@
     "web"
    ],
    "official": false,
-   "stars": 0,
+   "stars": 1,
    "variants": [
     {
      "module_id": "lamp",
@@ -8837,7 +8930,7 @@
       "volumes": []
      },
      "source": "ghcr.io/nethserver/lamp",
-     "stars": 0,
+     "stars": 1,
      "pushed_at": "2026-11-29T06:52:46Z",
      "archived": false,
      "checks": {
@@ -9080,8 +9173,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/lemonldapng/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/01-portal.png",
-      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/02-manager.png"
+      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/02-manager.png",
+      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/01-portal.png"
      ],
      "versions": [
       {
@@ -9296,7 +9389,7 @@
      },
      "source": "ghcr.io/stephdl/lemp",
      "stars": 0,
-     "pushed_at": "2026-11-28T17:20:37Z",
+     "pushed_at": "2026-11-29T18:41:32Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -10978,7 +11071,7 @@
      },
      "source": "ghcr.io/nethserver/n8n",
      "stars": 0,
-     "pushed_at": "2026-11-28T19:12:00Z",
+     "pushed_at": "2026-11-29T15:37:56Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -11436,7 +11529,7 @@
      },
      "source": "ghcr.io/nethserver/nethsecurity-controller",
      "stars": 1,
-     "pushed_at": "2026-11-27T17:40:51Z",
+     "pushed_at": "2026-11-29T15:18:27Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -11489,7 +11582,7 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.8.8-testing.1",
+       "tag": "1.8.8-testing.3",
        "testing": true
       },
       {
@@ -11498,7 +11591,7 @@
       }
      ],
      "stable": "1.8.7",
-     "testing": "1.8.8-testing.1",
+     "testing": "1.8.8-testing.3",
      "min_core": "3.24.0",
      "tech": {
       "rootfull": false,
@@ -11535,7 +11628,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice",
      "stars": 9,
-     "pushed_at": "2026-11-29T06:10:58Z",
+     "pushed_at": "2026-11-29T20:48:57Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -11880,11 +11973,11 @@
      "logo": "https://forge.genius.ke/ns8/updates/nocodb/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen2.png",
       "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen6.png",
       "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen5.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen4.png"
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen1.png",
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -13479,8 +13572,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/parsedmarc/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/01-dmarc-overview.png",
-      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/02-dmarc-analysis.png"
+      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/02-dmarc-analysis.png",
+      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/01-dmarc-overview.png"
      ],
      "versions": [
       {
@@ -14312,7 +14405,7 @@
      },
      "source": "ghcr.io/mrmarkuz/planka",
      "stars": 0,
-     "pushed_at": "2026-11-28T21:26:52Z",
+     "pushed_at": "2026-11-29T14:31:23Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -14549,7 +14642,7 @@
      },
      "source": "ghcr.io/nethserver/postgresql",
      "stars": 0,
-     "pushed_at": "2026-11-27T04:05:34Z",
+     "pushed_at": "2026-11-29T15:26:06Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -14805,7 +14898,7 @@
      },
      "source": "ghcr.io/danb35/powerdns",
      "stars": 0,
-     "pushed_at": "2026-11-28T13:41:26Z",
+     "pushed_at": "2026-11-29T16:30:25Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -15154,7 +15247,7 @@
      },
      "source": "ghcr.io/mrmarkuz/pulse",
      "stars": 0,
-     "pushed_at": "2026-11-28T22:29:09Z",
+     "pushed_at": "2026-11-29T18:55:26Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -15206,11 +15299,11 @@
      "logo": "https://forge.genius.ke/ns8/updates/pwpush/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen2.png",
       "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen6.png",
       "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen5.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen4.png"
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen1.png",
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -16659,7 +16752,7 @@
      },
      "source": "ghcr.io/nethserver/sogo",
      "stars": 0,
-     "pushed_at": "2026-11-27T03:59:26Z",
+     "pushed_at": "2026-11-29T19:25:54Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -16868,10 +16961,10 @@
      "logo": "https://forge.genius.ke/ns8/updates/stirlingpdf/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen2.png",
       "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen5.png",
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen4.png"
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen1.png",
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -17373,9 +17466,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/termix/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 4.png",
       "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 1.png",
       "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 3.png",
-      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 4.png",
       "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 2.png"
      ],
      "versions": [
@@ -17483,7 +17576,7 @@
      },
      "source": "ghcr.io/danb35/theme",
      "stars": 1,
-     "pushed_at": "2026-11-28T20:32:38Z",
+     "pushed_at": "2026-11-29T18:36:49Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -17928,7 +18021,7 @@
      },
      "source": "ghcr.io/stephdl/v16postgresql",
      "stars": 0,
-     "pushed_at": "2026-11-27T00:38:34Z",
+     "pushed_at": "2026-11-29T12:48:52Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -18396,9 +18489,9 @@
      "logo": "https://forge.genius.ke/ns8/updates/vikunja/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen3.png",
+      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen4.png"
+      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -18896,7 +18989,7 @@
      },
      "source": "ghcr.io/nethserver/webserver",
      "stars": 0,
-     "pushed_at": "2026-11-27T04:19:28Z",
+     "pushed_at": "2026-11-29T19:38:21Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -18986,7 +19079,7 @@
      },
      "source": "ghcr.io/nethserver/webtop",
      "stars": 0,
-     "pushed_at": "2026-11-28T18:51:27Z",
+     "pushed_at": "2026-11-29T19:14:54Z",
      "archived": false,
      "checks": {
       "topic": false,
