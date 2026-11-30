@@ -1,6 +1,6 @@
 # NS8 Apps
 
-**Site: [stephdl.github.io/ns8-apps](https://stephdl.github.io/ns8-apps/)**
+**Site: [nethserver.github.io/ns8-apps](https://nethserver.github.io/ns8-apps/)**
 
 A catalog of every NethServer 8 application, official and community. It is rebuilt four times a day.
 
