@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T08:15:36+00:00",
+ "generated_at": "2026-12-04T21:21:06+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -117,7 +117,7 @@
    "alt_url": null,
    "kind": "community",
    "repo": "Platypuschan/ns8-modules",
-   "app_count": 13,
+   "app_count": 14,
    "homepage": "https://platypuschan.github.io/ns8-modules/"
   },
   {
@@ -482,8 +482,8 @@
      "developer": "Platypuschan",
      "name": "Adguard-home",
      "description": {
-      "en": "Network-wide DNS server that blocks ads and trackers, with DNS-over-HTTPS.",
-      "de": "Netzwerkweiter DNS-Server, der Werbung und Tracker blockiert, mit DNS-over-HTTPS."
+      "en": "AdGuard Home as a DNS server for your network that blocks ads and trackers. Runs without the setup wizard and with a generated admin password, serves port 53 on selectable node addresses (with a port check), offers DNS-over-HTTPS through Traefik and keeps its configuration in the NS8 backup.",
+      "de": "AdGuard Home als DNS-Server für dein Netz, der Werbung und Tracker blockiert. Läuft ohne Setup-Assistent mit generiertem Admin-Passwort, bedient Port 53 auf wählbaren Node-Adressen (mit Portprüfung), bietet DNS-over-HTTPS über Traefik und sichert die Konfiguration im NS8-Backup."
      },
      "about": null,
      "authors": [
@@ -742,8 +742,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/agentzeroai/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/prompts.png",
-      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/settings-page-ui.png"
+      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/settings-page-ui.png",
+      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/prompts.png"
      ],
      "versions": [
       {
@@ -1063,9 +1063,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/authentik/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen.png",
       "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen.png"
+      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -1214,7 +1214,7 @@
      },
      "source": "ghcr.io/danb35/automx",
      "stars": 0,
-     "pushed_at": "2026-12-02T22:50:38Z",
+     "pushed_at": "2026-12-04T15:00:47Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -1497,9 +1497,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/bookstack/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen2.png",
       "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen.png"
+      "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen.png",
+      "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -1575,8 +1575,8 @@
      },
      "logo": "https://francio87.github.io/ns8-repomd/borgbackupserver/logo.png",
      "screenshots": [
-      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-gui.png",
-      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-architecture.png"
+      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-architecture.png",
+      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-gui.png"
      ],
      "versions": [
       {
@@ -2420,9 +2420,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/checkcle/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -3049,9 +3049,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/coolify/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -3233,7 +3233,7 @@
      },
      "source": "ghcr.io/nethserver/crowdsec",
      "stars": 1,
-     "pushed_at": "2026-12-04T08:08:36Z",
+     "pushed_at": "2026-12-04T16:25:42Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -3985,7 +3985,7 @@
      },
      "source": "ghcr.io/danb35/dnshelper",
      "stars": 0,
-     "pushed_at": "2026-12-03T09:56:33Z",
+     "pushed_at": "2026-12-04T14:13:59Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -4059,7 +4059,7 @@
      },
      "source": "ghcr.io/nethserver/dnsmasq",
      "stars": 1,
-     "pushed_at": "2026-12-03T08:13:20Z",
+     "pushed_at": "2026-12-04T13:08:43Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -4110,9 +4110,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/docmost/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -4270,8 +4270,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/docuseal/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/docuseal/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/docuseal/screenshots/screen.png"
+      "https://forge.genius.ke/ns8/updates/docuseal/screenshots/screen.png",
+      "https://forge.genius.ke/ns8/updates/docuseal/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -4348,10 +4348,10 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/dokploy/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -4771,8 +4771,8 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/ejabberd/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -4930,12 +4930,12 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/erpnext/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen4.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen6.png",
       "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen5.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen1.png",
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -5235,8 +5235,8 @@
      "developer": "Platypuschan",
      "name": "Fail2ban Reworked",
      "description": {
-      "en": "Permanent bans, shared whitelist, and coordinator synchronization for NS8.",
-      "de": "Dauerhafte IP-Sperren, gemeinsame Whitelist und Koordinator-Synchronisierung für NS8."
+      "en": "Fail2ban for NS8 with one shared, permanent ban list and whitelist across all your nodes, synchronized through a coordinator. A ban blocks all IP traffic. Detects failed logins for SSH, cluster admin, Gitea, Organizr and Samba, reports new bans through ntfy and keeps working on disconnected nodes.",
+      "de": "Fail2ban für NS8 mit einer gemeinsamen, dauerhaften Sperrliste und Whitelist für alle deine Nodes, abgeglichen über einen Koordinator. Eine Sperre blockiert den gesamten IP-Verkehr. Erkennt fehlgeschlagene Anmeldungen bei SSH, Cluster-Admin, Gitea, Organizr und Samba, meldet neue Sperren per ntfy und arbeitet auch bei getrennten Nodes weiter."
      },
      "about": null,
      "authors": [
@@ -5257,17 +5257,17 @@
      ],
      "versions": [
       {
-       "tag": "0.3.8",
+       "tag": "0.3.9",
        "testing": false
       }
      ],
-     "stable": "0.3.8",
+     "stable": "0.3.9",
      "testing": null,
      "min_core": "3.2.2",
      "tech": {
       "rootfull": true,
       "images": [
-       "platypuschan/fail2ban-engine:1.1.1-4e5241d1e0c5"
+       "platypuschan/fail2ban-engine:1.1.1-3b7e7210762e"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -5278,7 +5278,7 @@
      },
      "source": "ghcr.io/platypuschan/fail2ban-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-03T02:22:37Z",
+     "pushed_at": "2026-12-04T09:49:06Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -5291,7 +5291,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-15T10:35:48Z"
+     "released_at": "2026-12-04T09:49:06Z"
     }
    ]
   },
@@ -5562,9 +5562,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/flatnotes/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -6061,9 +6061,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/gitea/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -6125,8 +6125,8 @@
      "developer": "Platypuschan",
      "name": "Gitea Reworked",
      "description": {
-      "en": "Self-hosted Git service for NS8 with AD integration and recovery administrator controls.",
-      "de": "Selbst gehosteter Git-Dienst für NS8 mit AD-Anbindung und Recovery-Administrator."
+      "en": "Gitea for private use on your own network. Set up by NS8 without the installer, private by default, with Active Directory or single sign-on (idp-reworked) login, automatic lockout of removed users, a break-glass admin, SSH port, smarthost mail and NS8 backup.",
+      "de": "Gitea für den privaten Einsatz im eigenen Netz. Fertig eingerichtet ohne Installer, mit privaten Standardeinstellungen, Anmeldung über Active Directory oder Single Sign-on (idp-reworked), automatischer Sperre entfernter Nutzer, Notfall-Admin, SSH-Port, Smarthost-Mail und NS8-Backup."
      },
      "about": null,
      "authors": [
@@ -6148,11 +6148,11 @@
      ],
      "versions": [
       {
-       "tag": "0.4.26",
+       "tag": "0.4.27",
        "testing": false
       }
      ],
-     "stable": "0.4.26",
+     "stable": "0.4.27",
      "testing": null,
      "min_core": "3.2.2",
      "tech": {
@@ -6173,7 +6173,7 @@
      },
      "source": "ghcr.io/platypuschan/gitea-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-03T01:37:51Z",
+     "pushed_at": "2026-12-04T09:46:16Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -6186,7 +6186,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-03T01:37:52Z"
+     "released_at": "2026-12-04T09:46:17Z"
     }
    ]
   },
@@ -6772,6 +6772,87 @@
       "license": true
      },
      "released_at": "2026-11-11T19:05:32Z"
+    }
+   ]
+  },
+  {
+   "id": "guardian",
+   "categories": [
+    "security"
+   ],
+   "official": false,
+   "stars": 0,
+   "variants": [
+    {
+     "module_id": "guardian",
+     "forges": [
+      "Platypuschan"
+     ],
+     "kind": "community",
+     "developer": "Platypuschan",
+     "name": "Guardian",
+     "description": {
+      "en": "Protects each NS8 host with its own CrowdSec engine and shares detected bans between your hosts, without the CrowdSec cloud. Detects failed logins and scans for NS8 applications from the Traefik access log, in a way that clients cannot forge. Status, allowlist and unban in the NS8 interface.",
+      "de": "Schützt jeden NS8-Host mit einer eigenen CrowdSec-Engine und teilt erkannte Sperren zwischen deinen Hosts, ohne CrowdSec-Cloud. Erkennt fehlgeschlagene Anmeldungen und Scans für NS8-Anwendungen fälschungssicher aus dem Traefik-Zugriffslog. Mit Status, Allowlist und Aufheben in der NS8-Oberfläche."
+     },
+     "about": null,
+     "authors": [
+      "Platypuschan"
+     ],
+     "categories": [
+      "security"
+     ],
+     "code_url": "https://github.com/Platypuschan/ns8-guardian",
+     "docs": {
+      "documentation_url": "https://github.com/Platypuschan/ns8-guardian#readme",
+      "bug_url": "https://github.com/Platypuschan/ns8-guardian/issues",
+      "relnotes_url": "https://github.com/Platypuschan/ns8-guardian/releases"
+     },
+     "logo": "https://platypuschan.github.io/ns8-modules/ns8/updates/guardian/logo.png",
+     "screenshots": [
+      "https://platypuschan.github.io/ns8-modules/ns8/updates/guardian/screenshots/bans.png",
+      "https://platypuschan.github.io/ns8-modules/ns8/updates/guardian/screenshots/settings.png",
+      "https://platypuschan.github.io/ns8-modules/ns8/updates/guardian/screenshots/status.png"
+     ],
+     "versions": [
+      {
+       "tag": "0.2.0-rc.26",
+       "testing": true
+      }
+     ],
+     "stable": null,
+     "testing": "0.2.0-rc.26",
+     "min_core": "3.2.2",
+     "tech": {
+      "rootfull": true,
+      "images": [
+       "platypuschan/guardian-engine",
+       "nethserver/crowdsec-firewall-bouncer:1.4.0"
+      ],
+      "authorizations": [
+       "traefik@node:routeadm",
+       "node:portsadm"
+      ],
+      "tcp_ports": 3,
+      "udp_ports": 0,
+      "volumes": []
+     },
+     "source": "ghcr.io/platypuschan/guardian",
+     "stars": 0,
+     "pushed_at": "2026-12-04T18:28:37Z",
+     "archived": false,
+     "checks": {
+      "topic": true,
+      "categories": true,
+      "logo": true,
+      "screenshots": true,
+      "description": true,
+      "translations": true,
+      "docs": true,
+      "min_core": true,
+      "license": true
+     },
+     "released_at": null
     }
    ]
   },
@@ -7446,8 +7527,8 @@
      "developer": "Platypuschan",
      "name": "IdP Reworked",
      "description": {
-      "en": "Single sign-on for NS8 applications based on Keycloak, with one realm per user domain, client access groups, site policies and optional device-certificate sign-in.",
-      "de": "Single Sign-on für NS8-Anwendungen auf Basis von Keycloak mit einem Realm je Benutzerdomäne, Client-Zugriffsgruppen, Betriebsrichtlinien und optionaler Anmeldung per Gerätezertifikat."
+      "en": "Single sign-on for your NS8 applications, built on Keycloak and your NS8 user directory: access per application by AD group, group claim for admin rights, optional device-certificate sign-in, Guardian integration and mail through the NS8 smarthost.",
+      "de": "Gemeinsame Anmeldung (Single Sign-on) für deine NS8-Anwendungen, aufbauend auf Keycloak und deinem NS8-Benutzerverzeichnis: Zugriff pro Anwendung per AD-Gruppe, Gruppen-Claim für Admin-Rechte, optionale Anmeldung mit Gerätezertifikat, Guardian-Anbindung und Mail über den NS8-Smarthost."
      },
      "about": null,
      "authors": [
@@ -7499,7 +7580,7 @@
      },
      "source": "ghcr.io/platypuschan/idp-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-03T14:51:59Z",
+     "pushed_at": "2026-12-04T20:39:33Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -8109,10 +8190,10 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/joplin/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -9381,8 +9462,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/lemonldapng/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/01-portal.png",
-      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/02-manager.png"
+      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/02-manager.png",
+      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/01-portal.png"
      ],
      "versions": [
       {
@@ -9880,9 +9961,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/listmonk/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -10528,8 +10609,8 @@
      "developer": "Platypuschan",
      "name": "Maubot",
      "description": {
-      "en": "Run plugin-based Matrix bots and manage bot accounts, plugins, and instances through a web interface.",
-      "de": "Plugin-basiertes Matrix-Bot-System mit Web-Verwaltungsoberfläche."
+      "en": "maubot, the plugin system for Matrix bots, with a continuously refreshed image and preinstalled plugin libraries. Admin access and homeservers directly in the NS8 interface, webhooks through Traefik, and backup while running.",
+      "de": "maubot, das Plugin-System für Matrix-Bots, mit aktuell gehaltenem Image und vorinstallierten Plugin-Bibliotheken. Admin-Zugang und Homeserver direkt in der NS8-Oberfläche, Webhooks über Traefik und Backup im laufenden Betrieb."
      },
      "about": null,
      "authors": [
@@ -10571,7 +10652,7 @@
      },
      "source": "ghcr.io/platypuschan/maubot",
      "stars": 0,
-     "pushed_at": "2026-12-02T22:54:07Z",
+     "pushed_at": "2026-12-04T14:00:58Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -11701,11 +11782,11 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen3.png",
       "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen5.png",
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen3.png",
       "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen4.png",
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -11796,7 +11877,7 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.8.8-testing.40",
+       "tag": "1.8.8-testing.54",
        "testing": true
       },
       {
@@ -11805,7 +11886,7 @@
       }
      ],
      "stable": "1.8.7",
-     "testing": "1.8.8-testing.40",
+     "testing": "1.8.8-testing.54",
      "min_core": "3.24.0",
      "tech": {
       "rootfull": false,
@@ -11842,7 +11923,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice",
      "stars": 9,
-     "pushed_at": "2026-12-04T08:09:19Z",
+     "pushed_at": "2026-12-04T19:24:35Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -11976,9 +12057,9 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/nextcloud/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen1.png",
       "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen3.png",
-      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -12173,8 +12254,8 @@
      "developer": "Platypuschan",
      "name": "No s81c",
      "description": {
-      "en": "Removes the dependency of the NS8 WebGUI on the fonts hosted at s81c.com and serves them locally.",
-      "de": "Entfernt die Abhängigkeit der NS8-WebGUI von den Schriftarten von s81c.com und hostet diese lokal."
+      "en": "Serves the fonts of the NS8 web interface from your own server instead of s81c.com (IBM Plex). No container or port, keeps itself current after Core updates, switchable and fully reversible.",
+      "de": "Lädt die Schriften der NS8-Weboberfläche von deinem eigenen Server statt von s81c.com (IBM Plex). Ohne Container und Port, hält sich nach Core-Updates selbst aktuell, schaltbar und vollständig umkehrbar."
      },
      "about": null,
      "authors": [
@@ -12195,7 +12276,7 @@
      ],
      "versions": [
       {
-       "tag": "0.1.0",
+       "tag": "0.1.1",
        "testing": false
       },
       {
@@ -12203,7 +12284,7 @@
        "testing": true
       }
      ],
-     "stable": "0.1.0",
+     "stable": "0.1.1",
      "testing": null,
      "min_core": "3.25.1",
      "tech": {
@@ -12216,7 +12297,7 @@
      },
      "source": "ghcr.io/platypuschan/no-s81c",
      "stars": 0,
-     "pushed_at": "2026-12-01T11:57:26Z",
+     "pushed_at": "2026-12-04T10:26:26Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -12229,7 +12310,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-01T11:57:26Z"
+     "released_at": "2026-12-04T10:26:27Z"
     }
    ]
   },
@@ -12267,12 +12348,12 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/nocodb/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen4.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen6.png",
       "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen5.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen1.png",
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -12484,8 +12565,8 @@
      "developer": "Platypuschan",
      "name": "ntfy Reworked",
      "description": {
-      "en": "Self-hosted push notifications for NS8 with customizable server configuration.",
-      "de": "Selbst gehostete Push-Benachrichtigungen für NS8 mit anpassbarer Serverkonfiguration."
+      "en": "ntfy push server for your own use, fully manageable in the NS8 interface: users, tokens and topic permissions, server configuration editor, mail through the NS8 smarthost, iOS instant notifications and consistent NS8 backup.",
+      "de": "ntfy-Push-Server für den eigenen Bedarf, komplett in der NS8-Oberfläche verwaltbar: Benutzer, Tokens und Topic-Rechte, Serverkonfiguration im Editor, Mailversand über den NS8-Smarthost, iOS-Sofortbenachrichtigungen und konsistentes NS8-Backup."
      },
      "about": null,
      "authors": [
@@ -12506,7 +12587,7 @@
      ],
      "versions": [
       {
-       "tag": "0.6.5",
+       "tag": "0.6.6",
        "testing": false
       },
       {
@@ -12514,7 +12595,7 @@
        "testing": true
       }
      ],
-     "stable": "0.6.5",
+     "stable": "0.6.6",
      "testing": null,
      "min_core": "3.22.0",
      "tech": {
@@ -12531,7 +12612,7 @@
      },
      "source": "ghcr.io/platypuschan/ntfy-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-03T01:36:25Z",
+     "pushed_at": "2026-12-04T18:29:44Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -12544,7 +12625,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-30T01:45:11Z"
+     "released_at": "2026-12-04T09:45:34Z"
     }
    ]
   },
@@ -12565,8 +12646,8 @@
      "developer": "Platypuschan",
      "name": "Obsidian LiveSync",
      "description": {
-      "en": "CouchDB server for the Self-hosted LiveSync plugin of Obsidian.",
-      "de": "CouchDB-Server für das Obsidian-Plugin Self-hosted LiveSync."
+      "en": "Sync server for Obsidian (Self-hosted LiveSync), ready for the plugin: separate accounts with their own database per person or vault, optionally created automatically from an AD group, credentials in the UI, HTTPS with Let's Encrypt and NS8 backup.",
+      "de": "Synchronisationsserver für Obsidian (Self-hosted LiveSync), fertig für das Plugin eingerichtet: eigene Konten mit eigener Datenbank je Person oder Vault, optional automatisch aus einer AD-Gruppe, Zugangsdaten in der Oberfläche, HTTPS mit Let's Encrypt und NS8-Backup."
      },
      "about": null,
      "authors": [
@@ -12587,11 +12668,11 @@
      ],
      "versions": [
       {
-       "tag": "0.4.5",
+       "tag": "0.4.6",
        "testing": false
       }
      ],
-     "stable": "0.4.5",
+     "stable": "0.4.6",
      "testing": null,
      "min_core": "3.22.0",
      "tech": {
@@ -12609,7 +12690,7 @@
      },
      "source": "ghcr.io/platypuschan/obsidian-livesync",
      "stars": 0,
-     "pushed_at": "2026-12-03T11:31:05Z",
+     "pushed_at": "2026-12-04T09:47:07Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -12622,7 +12703,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-15T02:57:28Z"
+     "released_at": "2026-12-04T09:47:07Z"
     }
    ]
   },
@@ -13604,8 +13685,8 @@
      "developer": "Platypuschan",
      "name": "Organizr Reworked",
      "description": {
-      "en": "Unified dashboard for self-hosted services and bookmarks on NS8.",
-      "de": "Gemeinsames Dashboard für selbst gehostete Dienste und Lesezeichen auf NS8."
+      "en": "Organizr dashboard for your self-hosted services and bookmarks, on a current runtime image instead of the outdated official one. Set up by NS8 without the wizard, with Active Directory login, a break-glass admin, Traefik integration and NS8 backup.",
+      "de": "Organizr-Dashboard für deine selbst gehosteten Dienste und Lesezeichen, mit aktuellem Runtime-Image statt des veralteten offiziellen. Fertig eingerichtet ohne Wizard, Anmeldung über Active Directory, Notfall-Admin, Traefik-Anbindung und NS8-Backup."
      },
      "about": null,
      "authors": [
@@ -13867,8 +13948,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/parsedmarc/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/01-dmarc-overview.png",
-      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/02-dmarc-analysis.png"
+      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/02-dmarc-analysis.png",
+      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/01-dmarc-overview.png"
      ],
      "versions": [
       {
@@ -14410,7 +14491,7 @@
      },
      "source": "ghcr.io/dz00te/pegaprox",
      "stars": 0,
-     "pushed_at": "2026-12-02T23:08:38Z",
+     "pushed_at": "2026-12-04T20:48:01Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -14588,8 +14669,8 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/piler/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -15173,11 +15254,11 @@
      ],
      "versions": [
       {
-       "tag": "0.2.1",
+       "tag": "0.2.2",
        "testing": false
       }
      ],
-     "stable": "0.2.1",
+     "stable": "0.2.2",
      "testing": null,
      "min_core": "3.18.0",
      "tech": {
@@ -15196,7 +15277,7 @@
      },
      "source": "ghcr.io/danb35/powerdns",
      "stars": 0,
-     "pushed_at": "2026-12-03T16:50:18Z",
+     "pushed_at": "2026-12-04T11:03:21Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -15209,7 +15290,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-26T13:54:50Z"
+     "released_at": "2026-12-04T11:02:54Z"
     }
    ]
   },
@@ -15422,8 +15503,8 @@
      "developer": "Platypuschan",
      "name": "Proxmox Datacenter Manager",
      "description": {
-      "en": "Central overview and management of many Proxmox VE and Proxmox Backup Server installations, with HTTPS routing, persistent data and backup/restore support.",
-      "de": "Zentrale Übersicht und Verwaltung vieler Proxmox-VE- und Proxmox-Backup-Server-Installationen mit HTTPS-Routing, persistenten Daten und Backup/Restore."
+      "en": "Proxmox Datacenter Manager for many Proxmox VE and Backup Server installations, with its own slim image. With the Traefik certificate used in PDM, an adapted interface (reachability status, resources first, full-height consoles), switchable options and NS8 backup.",
+      "de": "Proxmox Datacenter Manager für viele Proxmox-VE- und Backup-Server-Installationen mit eigenem schlanken Image. Mit Traefik-Zertifikat in PDM, angepasster Oberfläche (Erreichbarkeitsstatus, Ressourcen zuerst, Konsolen in voller Höhe), schaltbaren Optionen und NS8-Backup."
      },
      "about": null,
      "authors": [
@@ -15600,12 +15681,12 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/pwpush/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen4.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen6.png",
       "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen5.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen1.png",
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -16192,8 +16273,8 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/rustfs/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -16545,8 +16626,8 @@
      "developer": "Platypuschan",
      "name": "Samba Reworked",
      "description": {
-      "en": "NS8 Samba with cross-cluster AD domain-controller join and replication alerts.",
-      "de": "NS8 Samba mit clusterübergreifendem AD-Domänenbeitritt und Replikationsmeldungen."
+      "en": "The official NS8 Samba, extended with joining an existing AD domain of another NS8 system as an additional domain controller (wizard in the UI, with pre-checks) and with ntfy alerts for replication failures. Follows the upstream release daily.",
+      "de": "Offizielles NS8-Samba, erweitert um den Beitritt als zusätzlicher Domänencontroller zu einer bestehenden AD-Domäne eines anderen NS8-Systems (Assistent in der Oberfläche, mit Vorabprüfungen) und um ntfy-Meldungen bei Replikationsfehlern. Folgt täglich dem Upstream-Release."
      },
      "about": null,
      "authors": [
@@ -17155,7 +17236,7 @@
      },
      "source": "ghcr.io/nethserver/sogo",
      "stars": 0,
-     "pushed_at": "2026-12-04T01:57:31Z",
+     "pushed_at": "2026-12-04T08:36:31Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -17207,9 +17288,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/solidinvoice/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -17286,11 +17367,11 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/stirlingpdf/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen3.png",
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen5.png",
       "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen5.png",
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -17796,10 +17877,10 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/termix/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 3.png",
-      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 2.png",
+      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 4.png",
       "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 1.png",
-      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 4.png"
+      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 3.png",
+      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 2.png"
      ],
      "versions": [
       {
@@ -17940,8 +18021,8 @@
      "developer": "Platypuschan",
      "name": "Traefik Reworked",
      "description": {
-      "en": "Core module: the NS8 reverse proxy Traefik with optional TLS client certificates per route, a pinned Traefik runtime and security updates. It replaces the traefik instance of a node and is updated from this catalog.",
-      "de": "Kernmodul: der NS8-Reverse-Proxy Traefik mit optionalen TLS-Clientzertifikaten je Route, gepinnter Traefik-Runtime und Sicherheitsupdates. Es ersetzt die Traefik-Instanz eines Knotens und wird über diesen Katalog aktualisiert."
+      "en": "Core module: replaces the node's Traefik reverse proxy. In addition to the standard it requests TLS client certificates per route (device-certificate sign-in in idp-reworked) and writes the User-Agent to the access log for CrowdSec attack detection. Pinned, tested Traefik version, updates through this catalog, and it can be reverted to upstream at any time.",
+      "de": "Kernmodul: ersetzt den Traefik-Reverse-Proxy des Nodes. Zusätzlich zum Standard fordert er pro Route TLS-Clientzertifikate an (Gerätezertifikat-Anmeldung im idp-reworked) und schreibt den User-Agent ins Zugriffslog für die Angriffserkennung von CrowdSec. Gepinnte, geprüfte Traefik-Version, Updates über diesen Katalog, jederzeit auf Upstream zurückstellbar."
      },
      "about": null,
      "authors": [
@@ -18109,9 +18190,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/umami/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/umami/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -18721,8 +18802,8 @@
      "developer": "Platypuschan",
      "name": "Vaultwarden Reworked",
      "description": {
-      "en": "Self-hosted password manager (Vaultwarden) for NS8 with single sign-on through idp-reworked and a native admin interface.",
-      "de": "Selbst gehosteter Passwortmanager (Vaultwarden) für NS8 mit Single Sign-on über idp-reworked und nativer Administrationsoberfläche."
+      "en": "Vaultwarden password manager for your own use, available only through single sign-on (idp-reworked) with Active Directory: access by AD group, automatic revocation when removed from the group, and administration including admin access directly in the NS8 interface.",
+      "de": "Vaultwarden-Passwortmanager für den eigenen Bedarf, nur per Single Sign-on (idp-reworked) mit Active Directory nutzbar: Zugang über AD-Gruppe, automatischer Widerruf bei Gruppenentzug und Verwaltung samt Admin-Zugang direkt in der NS8-Oberfläche."
      },
      "about": null,
      "authors": [
@@ -18771,7 +18852,7 @@
      },
      "source": "ghcr.io/platypuschan/vaultwarden-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-03T21:32:54Z",
+     "pushed_at": "2026-12-04T19:12:39Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -18822,10 +18903,10 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/vikunja/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -19850,9 +19931,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/windmill/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen2.png",
-      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen3.png"
+      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen2.png"
      ],
      "versions": [
       {
@@ -19957,7 +20038,7 @@
      },
      "source": "ghcr.io/nethserver/wordpress",
      "stars": 0,
-     "pushed_at": "2026-12-04T01:51:46Z",
+     "pushed_at": "2026-12-04T19:12:14Z",
      "archived": false,
      "checks": {
       "topic": false,
