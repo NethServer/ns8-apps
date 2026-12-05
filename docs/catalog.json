@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:43:21+00:00",
+ "generated_at": "2026-12-05T21:05:32+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -17,7 +17,7 @@
    "alt_url": "https://raw.githubusercontent.com/NethServer/ns8-nethforge/repomd/ns8/updates/",
    "kind": "nethforge",
    "repo": "NethServer/ns8-nethforge",
-   "app_count": 24,
+   "app_count": 23,
    "homepage": "https://github.com/NethServer/ns8-nethforge"
   },
   {
@@ -27,7 +27,7 @@
    "alt_url": null,
    "kind": "community",
    "repo": "BLS-ISP/ns8-nethforge",
-   "app_count": 9,
+   "app_count": 10,
    "homepage": "https://github.com/BLS-ISP/ns8-nethforge"
   },
   {
@@ -847,7 +847,7 @@
      },
      "source": "ghcr.io/tebbiworld/aiidalab",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:56:40Z",
+     "pushed_at": "2026-12-05T12:33:27Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -1012,7 +1012,7 @@
      },
      "source": "ghcr.io/tebbiworld/arsnova",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:55:33Z",
+     "pushed_at": "2026-12-05T12:38:43Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -1149,10 +1149,9 @@
     {
      "module_id": "automx",
      "forges": [
-      "nethforge",
       "compgeniuses"
      ],
-     "kind": "nethforge",
+     "kind": "community",
      "developer": "danb35",
      "name": "Automx",
      "description": {
@@ -1179,13 +1178,13 @@
       "bug_url": "https://github.com/danb35/ns8-automx/issues",
       "relnotes_url": "https://github.com/danb35/ns8-automx/releases"
      },
-     "logo": "https://forge.nethserver.org/ns8/updates/automx/logo.png",
+     "logo": "https://raw.githubusercontent.com/compgeniuses/ns8-nethforge/repomd/ns8/updates/automx/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/automx/screenshots/1-domains.png",
-      "https://forge.nethserver.org/ns8/updates/automx/screenshots/5-profile-link.png",
-      "https://forge.nethserver.org/ns8/updates/automx/screenshots/4-settings-groupware.png",
-      "https://forge.nethserver.org/ns8/updates/automx/screenshots/2-dns-status.png",
-      "https://forge.nethserver.org/ns8/updates/automx/screenshots/3-settings.png"
+      "https://raw.githubusercontent.com/compgeniuses/ns8-nethforge/repomd/ns8/updates/automx/screenshots/3-settings.png",
+      "https://raw.githubusercontent.com/compgeniuses/ns8-nethforge/repomd/ns8/updates/automx/screenshots/5-profile-link.png",
+      "https://raw.githubusercontent.com/compgeniuses/ns8-nethforge/repomd/ns8/updates/automx/screenshots/2-dns-status.png",
+      "https://raw.githubusercontent.com/compgeniuses/ns8-nethforge/repomd/ns8/updates/automx/screenshots/1-domains.png",
+      "https://raw.githubusercontent.com/compgeniuses/ns8-nethforge/repomd/ns8/updates/automx/screenshots/4-settings-groupware.png"
      ],
      "versions": [
       {
@@ -1833,7 +1832,7 @@
      },
      "source": "ghcr.io/geniusdynamics/calibre-web",
      "stars": 0,
-     "pushed_at": "2026-11-29T03:26:46Z",
+     "pushed_at": "2026-12-05T11:42:36Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -2848,7 +2847,7 @@
      },
      "source": "ghcr.io/tebbiworld/clamav",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:55:00Z",
+     "pushed_at": "2026-12-05T12:38:45Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -3424,7 +3423,7 @@
      },
      "source": "ghcr.io/stephdl/cryptpad",
      "stars": 0,
-     "pushed_at": "2026-12-03T15:47:22Z",
+     "pushed_at": "2026-12-05T14:00:35Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -3501,7 +3500,7 @@
      },
      "source": "ghcr.io/tebbiworld/cs2",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:56:29Z",
+     "pushed_at": "2026-12-05T12:33:04Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -4071,7 +4070,7 @@
      },
      "source": "ghcr.io/danb35/dnshelper",
      "stars": 0,
-     "pushed_at": "2026-12-04T14:13:59Z",
+     "pushed_at": "2026-12-05T13:33:26Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -4622,7 +4621,7 @@
      },
      "source": "ghcr.io/geniusdynamics/dolibarr",
      "stars": 0,
-     "pushed_at": "2026-11-13T15:12:06Z",
+     "pushed_at": "2026-12-05T19:59:49Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -4806,7 +4805,7 @@
      },
      "source": "ghcr.io/tebbiworld/ecodms",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:56:10Z",
+     "pushed_at": "2026-12-05T12:33:28Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -4965,7 +4964,7 @@
      },
      "source": "ghcr.io/tebbiworld/elabftw",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:55:19Z",
+     "pushed_at": "2026-12-05T12:33:33Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -5416,17 +5415,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.0.4",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.4",
+     "stable": "1.1.0",
      "testing": null,
-     "min_core": null,
+     "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "mrmarkuz/fetchmail-binary:1.0.4"
+       "mrmarkuz/fetchmail-binary:1.1.0"
       ],
       "authorizations": [
        "mail@any:mailadm"
@@ -5437,7 +5436,7 @@
      },
      "source": "ghcr.io/mrmarkuz/fetchmail",
      "stars": 0,
-     "pushed_at": "2026-11-29T12:30:37Z",
+     "pushed_at": "2026-12-05T17:18:36Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -5447,10 +5446,10 @@
       "description": true,
       "translations": true,
       "docs": true,
-      "min_core": false,
+      "min_core": true,
       "license": true
      },
-     "released_at": "2026-10-31T15:48:54Z"
+     "released_at": "2026-12-05T17:18:37Z"
     }
    ]
   },
@@ -5924,7 +5923,7 @@
      },
      "source": "ghcr.io/tebbiworld/foundryvtt",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:55:58Z",
+     "pushed_at": "2026-12-05T12:35:08Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -6259,7 +6258,7 @@
      },
      "source": "ghcr.io/platypuschan/gitea-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-04T09:46:16Z",
+     "pushed_at": "2026-12-05T20:49:00Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -6684,7 +6683,7 @@
      },
      "source": "ghcr.io/tebbiworld/gophish",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:54:49Z",
+     "pushed_at": "2026-12-05T12:38:36Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -7083,7 +7082,7 @@
      },
      "source": "ghcr.io/tebbiworld/hashtopolis",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:55:52Z",
+     "pushed_at": "2026-12-05T12:37:01Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -7579,7 +7578,7 @@
      },
      "source": "ghcr.io/tebbiworld/huginn",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:55:12Z",
+     "pushed_at": "2026-12-05T12:34:27Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -7658,7 +7657,7 @@
      },
      "source": "ghcr.io/tebbiworld/idevice-backup",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:54:55Z",
+     "pushed_at": "2026-12-05T12:33:51Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -7745,7 +7744,7 @@
      },
      "source": "ghcr.io/platypuschan/idp-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-04T20:39:33Z",
+     "pushed_at": "2026-12-05T20:31:37Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -8219,7 +8218,7 @@
      },
      "source": "ghcr.io/mrmarkuz/jellyfin",
      "stars": 0,
-     "pushed_at": "2026-11-28T11:13:04Z",
+     "pushed_at": "2026-12-05T16:34:12Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -8277,21 +8276,21 @@
      ],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.1.2",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.1.2",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "jitsi/web:stable-11509-1",
-       "jitsi/prosody:stable-11509-1",
-       "jitsi/jicofo:stable-11509-1",
-       "jitsi/jvb:stable-11509-1",
-       "jitsi/jibri:stable-11509-1"
+       "jitsi/web:stable-11509-2",
+       "jitsi/prosody:stable-11509-2",
+       "jitsi/jicofo:stable-11509-2",
+       "jitsi/jvb:stable-11509-2",
+       "jitsi/jibri:stable-11509-2"
       ],
       "authorizations": [
        "node:fwadm",
@@ -8304,7 +8303,7 @@
      },
      "source": "ghcr.io/mrmarkuz/jitsi",
      "stars": 0,
-     "pushed_at": "2026-12-02T18:58:35Z",
+     "pushed_at": "2026-12-05T17:09:10Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -8317,7 +8316,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-26T21:27:24Z"
+     "released_at": "2026-12-05T17:09:11Z"
     }
    ]
   },
@@ -8621,7 +8620,7 @@
      },
      "source": "ghcr.io/mrmarkuz/kimai",
      "stars": 0,
-     "pushed_at": "2026-11-29T17:51:01Z",
+     "pushed_at": "2026-12-05T16:49:55Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -11212,7 +11211,7 @@
      },
      "source": "ghcr.io/tebbiworld/minecraft",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:56:17Z",
+     "pushed_at": "2026-12-05T12:33:40Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -11527,7 +11526,7 @@
      },
      "source": "ghcr.io/nethserver/n8n",
      "stars": 0,
-     "pushed_at": "2026-12-02T17:44:16Z",
+     "pushed_at": "2026-12-05T11:18:43Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -11742,7 +11741,7 @@
      },
      "source": "ghcr.io/tebbiworld/netbootxyz",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:56:34Z",
+     "pushed_at": "2026-12-05T12:37:14Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -11989,7 +11988,7 @@
      },
      "source": "ghcr.io/nethserver/nethsecurity-controller",
      "stars": 1,
-     "pushed_at": "2026-12-04T07:52:23Z",
+     "pushed_at": "2026-12-05T15:02:33Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -12088,7 +12087,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice",
      "stars": 9,
-     "pushed_at": "2026-12-05T03:10:06Z",
+     "pushed_at": "2026-12-05T13:26:22Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -13016,7 +13015,7 @@
      },
      "source": "ghcr.io/tebbiworld/odoo",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:55:24Z",
+     "pushed_at": "2026-12-05T12:35:26Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -13657,7 +13656,7 @@
      },
      "source": "ghcr.io/mrmarkuz/openvpn",
      "stars": 0,
-     "pushed_at": "2026-11-28T21:23:21Z",
+     "pushed_at": "2026-12-05T16:57:51Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -13735,7 +13734,7 @@
      },
      "source": "ghcr.io/tebbiworld/openwebui",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:55:38Z",
+     "pushed_at": "2026-12-05T12:35:39Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -14307,7 +14306,7 @@
      },
      "source": "ghcr.io/tebbiworld/passbolt-export",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:55:07Z",
+     "pushed_at": "2026-12-05T12:33:41Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -14656,7 +14655,7 @@
      },
      "source": "ghcr.io/dz00te/pegaprox",
      "stars": 0,
-     "pushed_at": "2026-12-05T08:05:47Z",
+     "pushed_at": "2026-12-05T08:57:01Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -15025,7 +15024,7 @@
      },
      "source": "ghcr.io/tebbiworld/plex",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:56:23Z",
+     "pushed_at": "2026-12-05T12:36:25Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -15652,6 +15651,86 @@
    ]
   },
   {
+   "id": "proxmox",
+   "categories": [
+    "administration",
+    "network"
+   ],
+   "official": false,
+   "stars": 0,
+   "variants": [
+    {
+     "module_id": "proxmox",
+     "forges": [
+      "BLS-ISP"
+     ],
+     "kind": "community",
+     "developer": "BLS-ISP",
+     "name": "Proxmox VE",
+     "description": {
+      "en": "1-click Proxmox VE 9 KVM/LXC hypervisor with NS8 infrastructure control center (Host-LAN-Bridge, ZFS, WireGuard Multi-Node, AD/LDAP sync, and Backup Guard)",
+      "de": "1-Klick Proxmox-VE-9-KVM/LXC-Hypervisor mit NS8-Infrastruktur-Schaltzentrale (Host-LAN-Bridge, ZFS, WireGuard-Multi-Node, AD/LDAP-Sync und Backup-Warnampel)"
+     },
+     "about": null,
+     "authors": [
+      "BLS-ISP"
+     ],
+     "categories": [
+      "administration",
+      "network"
+     ],
+     "code_url": "https://github.com/BLS-ISP/ns8-proxmox",
+     "docs": {
+      "documentation_url": "https://github.com/BLS-ISP/ns8-proxmox#readme",
+      "bug_url": "https://github.com/BLS-ISP/ns8-proxmox/issues",
+      "terms_url": "https://github.com/BLS-ISP/ns8-proxmox/blob/main/LICENSE",
+      "relnotes_url": "https://github.com/BLS-ISP/ns8-proxmox/releases"
+     },
+     "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/proxmox/logo.png",
+     "screenshots": [],
+     "versions": [
+      {
+       "tag": "1.2.0",
+       "testing": false
+      }
+     ],
+     "stable": "1.2.0",
+     "testing": null,
+     "min_core": "3.0.0",
+     "tech": {
+      "rootfull": true,
+      "images": [
+       "bls-isp/proxmox-ve:1.2.0"
+      ],
+      "authorizations": [
+       "traefik@node:routeadm",
+       "node:fwadm",
+       "cluster:accountconsumer"
+      ],
+      "tcp_ports": 1,
+      "udp_ports": 0,
+      "volumes": []
+     },
+     "source": "ghcr.io/bls-isp/proxmox",
+     "stars": 0,
+     "pushed_at": "2026-12-05T21:03:32Z",
+     "archived": false,
+     "checks": {
+      "topic": false,
+      "categories": false,
+      "logo": true,
+      "screenshots": false,
+      "description": true,
+      "translations": true,
+      "docs": true,
+      "min_core": true,
+      "license": true
+     },
+     "released_at": null
+    }
+   ]
+  },
+  {
    "id": "proxmox-datacenter-manager",
    "categories": [
     "system_administration"
@@ -15774,17 +15853,17 @@
      ],
      "versions": [
       {
-       "tag": "1.2.3",
+       "tag": "1.2.4",
        "testing": false
       }
      ],
-     "stable": "1.2.3",
+     "stable": "1.2.4",
      "testing": null,
-     "min_core": "3.12.4-0",
+     "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "rcourtman/pulse:6.9.0"
+       "rcourtman/pulse:6.10.0"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -15795,7 +15874,7 @@
      },
      "source": "ghcr.io/mrmarkuz/pulse",
      "stars": 0,
-     "pushed_at": "2026-12-02T22:30:22Z",
+     "pushed_at": "2026-12-05T17:24:51Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -15808,7 +15887,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-27T09:12:29Z"
+     "released_at": "2026-12-05T17:24:51Z"
     }
    ]
   },
@@ -16386,7 +16465,7 @@
      },
      "source": "ghcr.io/mrmarkuz/rustdesk",
      "stars": 0,
-     "pushed_at": "2026-12-03T00:07:19Z",
+     "pushed_at": "2026-12-05T17:58:24Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -16543,7 +16622,7 @@
      },
      "source": "ghcr.io/tebbiworld/sagemath",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:56:04Z",
+     "pushed_at": "2026-12-05T12:33:23Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -17150,7 +17229,7 @@
      },
      "source": "ghcr.io/tebbiworld/snipeit",
      "stars": 1,
-     "pushed_at": "2026-12-02T07:56:45Z",
+     "pushed_at": "2026-12-05T12:35:28Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -18152,7 +18231,7 @@
      },
      "source": "ghcr.io/danb35/theme",
      "stars": 1,
-     "pushed_at": "2026-12-03T09:59:43Z",
+     "pushed_at": "2026-12-05T13:06:20Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -18304,7 +18383,7 @@
      },
      "source": "ghcr.io/tebbiworld/tsa",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:55:46Z",
+     "pushed_at": "2026-12-05T12:36:57Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -18441,17 +18520,17 @@
      ],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.1.2",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.1.2",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "linuxserver/unifi-network-application:10.6.109-ls156",
+       "linuxserver/unifi-network-application:10.6.109-ls157",
        "mongo:8.0.38"
       ],
       "authorizations": [
@@ -18464,7 +18543,7 @@
      },
      "source": "ghcr.io/mrmarkuz/unifi-network",
      "stars": 0,
-     "pushed_at": "2026-11-28T21:46:07Z",
+     "pushed_at": "2026-12-05T17:45:49Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -18477,7 +18556,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-27T16:56:03Z"
+     "released_at": "2026-12-05T17:45:50Z"
     }
    ]
   },
@@ -19017,7 +19096,7 @@
      },
      "source": "ghcr.io/platypuschan/vaultwarden-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-04T19:12:39Z",
+     "pushed_at": "2026-12-05T14:12:20Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -19812,7 +19891,7 @@
      },
      "source": "ghcr.io/tebbiworld/wesnoth",
      "stars": 0,
-     "pushed_at": "2026-12-02T07:56:52Z",
+     "pushed_at": "2026-12-05T12:33:34Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -20549,11 +20628,11 @@
      ],
      "versions": [
       {
-       "tag": "1.1.3",
+       "tag": "1.1.4",
        "testing": false
       }
      ],
-     "stable": "1.1.3",
+     "stable": "1.1.4",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
@@ -20561,9 +20640,9 @@
       "images": [
        "postgres:17.12-alpine",
        "elasticsearch:9.5.7",
-       "zammad/zammad:7.3.0-0001",
-       "memcached:1.6.45-alpine",
-       "redis:8.10.3-alpine"
+       "zammad/zammad:7.3.1-0001",
+       "memcached:1.6.46-alpine",
+       "redis:8.10.4-alpine"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -20574,7 +20653,7 @@
      },
      "source": "ghcr.io/mrmarkuz/zammad",
      "stars": 0,
-     "pushed_at": "2026-11-28T22:01:47Z",
+     "pushed_at": "2026-12-05T17:36:52Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -20587,7 +20666,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-27T17:40:51Z"
+     "released_at": "2026-12-05T17:36:52Z"
     }
    ]
   },
