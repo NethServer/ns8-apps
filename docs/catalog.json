@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T21:21:06+00:00",
+ "generated_at": "2026-12-05T08:43:21+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -27,7 +27,7 @@
    "alt_url": null,
    "kind": "community",
    "repo": "BLS-ISP/ns8-nethforge",
-   "app_count": 8,
+   "app_count": 9,
    "homepage": "https://github.com/BLS-ISP/ns8-nethforge"
   },
   {
@@ -77,7 +77,7 @@
    "alt_url": "https://raw.githubusercontent.com/geniusdynamics/ns8-genforge/repomd/ns8/updates/",
    "kind": "community",
    "repo": "geniusdynamics/ns8-genforge",
-   "app_count": 101,
+   "app_count": 102,
    "homepage": "https://forge.genius.ke/"
   },
   {
@@ -2465,6 +2465,92 @@
    ]
   },
   {
+   "id": "checkdmarc",
+   "categories": [
+    "communication",
+    "monitoring",
+    "security"
+   ],
+   "official": false,
+   "stars": 0,
+   "variants": [
+    {
+     "module_id": "checkdmarc",
+     "forges": [
+      "geniusdynamics"
+     ],
+     "kind": "community",
+     "developer": "geniusdynamics",
+     "name": "CheckDMARC",
+     "description": {
+      "en": "Checks email-domain DNS records, including SPF, DMARC, DNSSEC, MX, MTA-STS, TLS-RPT and BIMI. Includes a web interface, an HTTP API, scheduled monitoring and NS8 cluster metrics.",
+      "it": "Verifica i record DNS dei domini di posta, inclusi SPF, DMARC, DNSSEC, MX, MTA-STS, TLS-RPT e BIMI. Include un'interfaccia web, un'API HTTP, il monitoraggio pianificato e le metriche del cluster NS8."
+     },
+     "about": null,
+     "authors": [
+      "Genius Dynamics"
+     ],
+     "categories": [
+      "communication",
+      "monitoring",
+      "security"
+     ],
+     "code_url": "https://github.com/geniusdynamics/ns8-checkdmarc",
+     "docs": {
+      "documentation_url": "https://github.com/geniusdynamics/ns8-checkdmarc#readme",
+      "bug_url": "https://github.com/geniusdynamics/ns8-checkdmarc/issues",
+      "relnotes_url": "https://github.com/geniusdynamics/ns8-checkdmarc/releases"
+     },
+     "logo": "https://forge.genius.ke/ns8/updates/checkdmarc/logo.png",
+     "screenshots": [],
+     "versions": [
+      {
+       "tag": "1.0.0",
+       "testing": false
+      }
+     ],
+     "stable": "1.0.0",
+     "testing": null,
+     "min_core": "3.20.1",
+     "tech": {
+      "rootfull": false,
+      "images": [
+       "geniusdynamics/checkdmarc-app:1.0.0"
+      ],
+      "authorizations": [
+       "traefik@node:routeadm",
+       "kumomta@any:reader",
+       "parsedmarc@any:reader",
+       "mail@any:reader",
+       "mailcow@any:reader",
+       "carbonio@any:reader",
+       "postal@any:reader",
+       "dnshelper@cluster:dnsreader"
+      ],
+      "tcp_ports": 2,
+      "udp_ports": 0,
+      "volumes": []
+     },
+     "source": "ghcr.io/geniusdynamics/checkdmarc",
+     "stars": 0,
+     "pushed_at": "2026-12-03T11:46:20Z",
+     "archived": false,
+     "checks": {
+      "topic": true,
+      "categories": true,
+      "logo": true,
+      "screenshots": false,
+      "description": true,
+      "translations": true,
+      "docs": true,
+      "min_core": true,
+      "license": true
+     },
+     "released_at": "2026-12-03T11:45:59Z"
+    }
+   ]
+  },
+  {
    "id": "checkmk",
    "categories": [
     "monitoring"
@@ -4059,7 +4145,7 @@
      },
      "source": "ghcr.io/nethserver/dnsmasq",
      "stars": 1,
-     "pushed_at": "2026-12-04T13:08:43Z",
+     "pushed_at": "2026-12-05T01:30:37Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -6235,11 +6321,11 @@
      ],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.2.1",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.2.1",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
@@ -6269,7 +6355,7 @@
      },
      "source": "ghcr.io/bls-isp/gitlab",
      "stars": 1,
-     "pushed_at": "2026-11-29T21:45:37Z",
+     "pushed_at": "2026-12-05T03:04:23Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -6282,7 +6368,86 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-29T21:45:44Z"
+     "released_at": "2026-12-05T03:04:40Z"
+    }
+   ]
+  },
+  {
+   "id": "gitlab-runner",
+   "categories": [
+    "development"
+   ],
+   "official": false,
+   "stars": 0,
+   "variants": [
+    {
+     "module_id": "gitlab-runner",
+     "forges": [
+      "BLS-ISP"
+     ],
+     "kind": "community",
+     "developer": "BLS-ISP",
+     "name": "GitLab Runner",
+     "description": {
+      "en": "Isolated rootless GitLab CI/CD Runner with Podman executor for multi-instance and multi-node scaling",
+      "de": "Isolierter Rootless-GitLab-CI/CD-Runner mit Podman-Executor zur Multi-Instanz- und Multi-Node-Skalierung"
+     },
+     "about": null,
+     "authors": [
+      "BLS-ISP"
+     ],
+     "categories": [
+      "development"
+     ],
+     "code_url": "https://github.com/BLS-ISP/NS8-GitLab-Runner",
+     "docs": {
+      "documentation_url": "https://github.com/BLS-ISP/NS8-GitLab-Runner",
+      "bug_url": "https://github.com/BLS-ISP/NS8-GitLab-Runner/issues",
+      "terms_url": "https://github.com/BLS-ISP/NS8-GitLab-Runner#data-privacy--terms",
+      "relnotes_url": "https://github.com/BLS-ISP/NS8-GitLab-Runner/releases"
+     },
+     "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/gitlab-runner/logo.png",
+     "screenshots": [],
+     "versions": [
+      {
+       "tag": "1.0.3",
+       "testing": false
+      }
+     ],
+     "stable": "1.0.3",
+     "testing": null,
+     "min_core": "3.0.0",
+     "tech": {
+      "rootfull": false,
+      "images": [
+       "gitlab/gitlab-runner:v19.6.1"
+      ],
+      "authorizations": [
+       "gitlab@any:runneradm"
+      ],
+      "tcp_ports": 0,
+      "udp_ports": 0,
+      "volumes": [
+       "gitlab-runner-config",
+       "gitlab-runner-cache"
+      ]
+     },
+     "source": "ghcr.io/bls-isp/gitlab-runner",
+     "stars": 0,
+     "pushed_at": "2026-12-05T04:20:15Z",
+     "archived": false,
+     "checks": {
+      "topic": false,
+      "categories": true,
+      "logo": true,
+      "screenshots": false,
+      "description": true,
+      "translations": true,
+      "docs": true,
+      "min_core": true,
+      "license": true
+     },
+     "released_at": "2026-12-05T04:20:23Z"
     }
    ]
   },
@@ -10376,17 +10541,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "3.4.0",
+       "tag": "3.4.1",
        "testing": false
       }
      ],
-     "stable": "3.4.0",
+     "stable": "3.4.1",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "geniusdynamics/matomo-app:3.4.0",
+       "geniusdynamics/matomo-app:3.4.1",
        "mariadb:10.11.19"
       ],
       "authorizations": [
@@ -10399,7 +10564,7 @@
      },
      "source": "ghcr.io/geniusdynamics/matomo",
      "stars": 0,
-     "pushed_at": "2026-11-14T03:37:44Z",
+     "pushed_at": "2026-12-05T01:20:03Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -10412,7 +10577,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-14T03:37:44Z"
+     "released_at": "2026-12-05T01:20:04Z"
     }
    ]
   },
@@ -11923,7 +12088,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice",
      "stars": 9,
-     "pushed_at": "2026-12-04T19:24:35Z",
+     "pushed_at": "2026-12-05T03:10:06Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -14413,6 +14578,10 @@
      ],
      "versions": [
       {
+       "tag": "0.3.0",
+       "testing": false
+      },
+      {
        "tag": "0.2.2",
        "testing": false
       },
@@ -14467,19 +14636,15 @@
       {
        "tag": "0.0.5",
        "testing": false
-      },
-      {
-       "tag": "0.0.4",
-       "testing": false
       }
      ],
-     "stable": "0.2.2",
+     "stable": "0.3.0",
      "testing": null,
-     "min_core": null,
+     "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "pegaprox/pegaprox:1.5.0"
+       "pegaprox/pegaprox:1.5.1"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -14491,7 +14656,7 @@
      },
      "source": "ghcr.io/dz00te/pegaprox",
      "stars": 0,
-     "pushed_at": "2026-12-04T20:48:01Z",
+     "pushed_at": "2026-12-05T08:05:47Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -14501,10 +14666,10 @@
       "description": true,
       "translations": true,
       "docs": true,
-      "min_core": false,
+      "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-21T18:14:07Z"
+     "released_at": "2026-12-05T08:05:48Z"
     }
    ]
   },
@@ -20038,7 +20203,7 @@
      },
      "source": "ghcr.io/nethserver/wordpress",
      "stars": 0,
-     "pushed_at": "2026-12-04T19:12:14Z",
+     "pushed_at": "2026-12-05T01:23:05Z",
      "archived": false,
      "checks": {
       "topic": false,
