@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T08:29:23+00:00",
+ "generated_at": "2026-12-06T21:03:40+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -27,7 +27,7 @@
    "alt_url": null,
    "kind": "community",
    "repo": "BLS-ISP/ns8-nethforge",
-   "app_count": 10,
+   "app_count": 11,
    "homepage": "https://github.com/BLS-ISP/ns8-nethforge"
   },
   {
@@ -1575,8 +1575,8 @@
      },
      "logo": "https://francio87.github.io/ns8-repomd/borgbackupserver/logo.png",
      "screenshots": [
-      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-architecture.png",
-      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-gui.png"
+      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-gui.png",
+      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-architecture.png"
      ],
      "versions": [
       {
@@ -3428,7 +3428,7 @@
      },
      "source": "ghcr.io/stephdl/cryptpad",
      "stars": 0,
-     "pushed_at": "2026-12-06T04:52:04Z",
+     "pushed_at": "2026-12-06T17:50:08Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -3787,7 +3787,7 @@
      },
      "source": "ghcr.io/nethserver/dependencytrack",
      "stars": 0,
-     "pushed_at": "2026-12-06T03:42:35Z",
+     "pushed_at": "2026-12-06T11:36:24Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -4056,11 +4056,11 @@
      ],
      "versions": [
       {
-       "tag": "0.8.1",
+       "tag": "0.8.2",
        "testing": false
       }
      ],
-     "stable": "0.8.1",
+     "stable": "0.8.2",
      "testing": null,
      "min_core": "3.23.0",
      "tech": {
@@ -4075,7 +4075,7 @@
      },
      "source": "ghcr.io/danb35/dnshelper",
      "stars": 0,
-     "pushed_at": "2026-12-06T05:01:40Z",
+     "pushed_at": "2026-12-06T18:43:21Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -4088,7 +4088,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-29T20:59:12Z"
+     "released_at": "2026-12-06T11:46:02Z"
     }
    ]
   },
@@ -6100,7 +6100,7 @@
      },
      "source": "ghcr.io/stephdl/freshrss",
      "stars": 0,
-     "pushed_at": "2026-12-03T14:06:58Z",
+     "pushed_at": "2026-12-06T15:43:16Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -6238,11 +6238,11 @@
      ],
      "versions": [
       {
-       "tag": "0.4.27",
+       "tag": "0.4.29",
        "testing": false
       }
      ],
-     "stable": "0.4.27",
+     "stable": "0.4.29",
      "testing": null,
      "min_core": "3.2.2",
      "tech": {
@@ -6263,7 +6263,7 @@
      },
      "source": "ghcr.io/platypuschan/gitea-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-06T04:34:42Z",
+     "pushed_at": "2026-12-06T15:24:48Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -6276,7 +6276,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-04T09:46:17Z"
+     "released_at": "2026-12-06T15:24:49Z"
     }
    ]
   },
@@ -7720,7 +7720,7 @@
      ],
      "versions": [
       {
-       "tag": "0.1.4-rc.4",
+       "tag": "0.1.4-rc.5",
        "testing": true
       },
       {
@@ -7729,7 +7729,7 @@
       }
      ],
      "stable": "0.1.3",
-     "testing": "0.1.4-rc.4",
+     "testing": "0.1.4-rc.5",
      "min_core": "3.23.2",
      "tech": {
       "rootfull": false,
@@ -7749,7 +7749,7 @@
      },
      "source": "ghcr.io/platypuschan/idp-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-06T06:34:09Z",
+     "pushed_at": "2026-12-06T10:49:47Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -8980,7 +8980,7 @@
      },
      "source": "ghcr.io/mrmarkuz/uptime-kuma",
      "stars": 0,
-     "pushed_at": "2026-12-06T05:22:04Z",
+     "pushed_at": "2026-12-06T13:15:33Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -9075,7 +9075,7 @@
      },
      "source": "ghcr.io/stephdl/kuma",
      "stars": 0,
-     "pushed_at": "2026-12-03T03:39:07Z",
+     "pushed_at": "2026-12-06T13:56:40Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -9156,7 +9156,7 @@
      },
      "source": "ghcr.io/geniusdynamics/kumomta",
      "stars": 0,
-     "pushed_at": "2026-12-03T12:18:14Z",
+     "pushed_at": "2026-12-06T20:52:58Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -10744,7 +10744,7 @@
      },
      "source": "ghcr.io/nethserver/mattermost",
      "stars": 0,
-     "pushed_at": "2026-12-03T03:01:09Z",
+     "pushed_at": "2026-12-06T15:29:01Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -11531,7 +11531,7 @@
      },
      "source": "ghcr.io/nethserver/n8n",
      "stars": 0,
-     "pushed_at": "2026-12-06T04:07:29Z",
+     "pushed_at": "2026-12-06T11:45:57Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -11993,7 +11993,7 @@
      },
      "source": "ghcr.io/nethserver/nethsecurity-controller",
      "stars": 1,
-     "pushed_at": "2026-12-06T07:07:40Z",
+     "pushed_at": "2026-12-06T19:43:44Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -12092,7 +12092,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice",
      "stars": 9,
-     "pushed_at": "2026-12-06T04:49:21Z",
+     "pushed_at": "2026-12-06T17:02:05Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -12859,7 +12859,7 @@
      },
      "source": "ghcr.io/platypuschan/obsidian-livesync",
      "stars": 0,
-     "pushed_at": "2026-12-04T09:47:07Z",
+     "pushed_at": "2026-12-06T17:36:14Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -13034,6 +13034,97 @@
       "license": true
      },
      "released_at": "2026-11-20T17:31:10Z"
+    }
+   ]
+  },
+  {
+   "id": "okd",
+   "categories": [
+    "development",
+    "system_administration"
+   ],
+   "official": false,
+   "stars": 0,
+   "variants": [
+    {
+     "module_id": "okd",
+     "forges": [
+      "BLS-ISP"
+     ],
+     "kind": "community",
+     "developer": "BLS-ISP",
+     "name": "OKD",
+     "description": {
+      "en": "Lightweight containerized Kubernetes (k3s) with the OKD Web Console, OLM OperatorHub, Helm, and 1-click multi-node scaling over NethServer 8 WireGuard.",
+      "de": "Leichtgewichtiges containerisiertes Kubernetes (k3s) mit echter OKD Web Console, OLM OperatorHub, Helm und 1-Klick-Multi-Node-Erweiterung über NethServer 8 WireGuard.",
+      "fr": "Kubernetes conteneurisé léger (k3s) avec la console Web OKD, OLM OperatorHub, Helm et l'extension multi-nœuds en 1 clic sur le maillage WireGuard de NethServer 8.",
+      "it": "Kubernetes containerizzato leggero (k3s) con OKD Web Console, OLM OperatorHub, Helm e scalabilità multi-nodo in 1 clic sulla rete WireGuard di NethServer 8.",
+      "es": "Kubernetes ligero en contenedores (k3s) con la consola web OKD, OLM OperatorHub, Helm y escalado multinodo en 1 clic sobre la red WireGuard de NethServer 8."
+     },
+     "about": null,
+     "authors": [
+      "BLS-ISP"
+     ],
+     "categories": [
+      "development",
+      "system_administration"
+     ],
+     "code_url": "https://github.com/BLS-ISP/ns8-okd",
+     "docs": {
+      "documentation_url": "https://github.com/BLS-ISP/ns8-okd/blob/main/docs/user-guide.md",
+      "bug_url": "https://github.com/BLS-ISP/ns8-okd/issues",
+      "terms_url": "https://github.com/BLS-ISP/ns8-okd/blob/main/LICENSE",
+      "relnotes_url": "https://github.com/BLS-ISP/ns8-okd/releases"
+     },
+     "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/logo.png",
+     "screenshots": [
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen3-settings.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen2-nodes.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen1-status.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen4-architecture.png"
+     ],
+     "versions": [
+      {
+       "tag": "1.0.4",
+       "testing": false
+      }
+     ],
+     "stable": "1.0.4",
+     "testing": null,
+     "min_core": "3.0.0",
+     "tech": {
+      "rootfull": true,
+      "images": [
+       "rancher/k3s:v1.31.4-k3s1",
+       "openshift/origin-console:4.17",
+       "dexidp/dex:v2.41.1",
+       "izdock/nfs-ganesha:15.12-23"
+      ],
+      "authorizations": [
+       "traefik@any:routeadm",
+       "node:fwadm",
+       "cluster:accountconsumer"
+      ],
+      "tcp_ports": 5,
+      "udp_ports": 0,
+      "volumes": []
+     },
+     "source": "ghcr.io/bls-isp/okd",
+     "stars": 0,
+     "pushed_at": "2026-12-06T13:17:30Z",
+     "archived": false,
+     "checks": {
+      "topic": false,
+      "categories": true,
+      "logo": true,
+      "screenshots": true,
+      "description": true,
+      "translations": true,
+      "docs": true,
+      "min_core": true,
+      "license": true
+     },
+     "released_at": "2026-12-06T13:17:28Z"
     }
    ]
   },
@@ -15800,7 +15891,7 @@
      },
      "source": "ghcr.io/platypuschan/proxmox-datacenter-manager",
      "stars": 0,
-     "pushed_at": "2026-12-03T10:49:32Z",
+     "pushed_at": "2026-12-06T17:45:01Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -16756,7 +16847,7 @@
      },
      "source": "ghcr.io/stephdl/sam",
      "stars": 0,
-     "pushed_at": "2026-12-04T04:53:01Z",
+     "pushed_at": "2026-12-06T17:05:14Z",
      "archived": false,
      "checks": {
       "topic": false,
@@ -16840,7 +16931,7 @@
      },
      "source": "ghcr.io/nethserver/samba",
      "stars": 0,
-     "pushed_at": "2026-12-06T03:59:13Z",
+     "pushed_at": "2026-12-06T19:38:55Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -18215,11 +18306,11 @@
      ],
      "versions": [
       {
-       "tag": "0.1.5",
+       "tag": "0.1.6",
        "testing": false
       }
      ],
-     "stable": "0.1.5",
+     "stable": "0.1.6",
      "testing": null,
      "min_core": null,
      "tech": {
@@ -18236,7 +18327,7 @@
      },
      "source": "ghcr.io/danb35/theme",
      "stars": 1,
-     "pushed_at": "2026-12-06T06:35:53Z",
+     "pushed_at": "2026-12-06T12:24:50Z",
      "archived": false,
      "checks": {
       "topic": true,
@@ -18249,7 +18340,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-12-02T10:46:59Z"
+     "released_at": "2026-12-06T12:24:34Z"
     }
    ]
   },
