@@ -22,7 +22,10 @@ def forge_owner(forge):
 
 def snapshot(catalog):
     forges = {f["id"]: f for f in catalog.get("forges") or []}
-    apps = catalog.get("apps") or []
+    # Keep only variants a forge serves; a malformed one must not stop the count.
+    apps = [{**a, "variants": [v for v in a.get("variants") or [] if v.get("forges")]}
+            for a in catalog.get("apps") or []]
+    apps = [a for a in apps if a["variants"]]
     total, own, primary, developers = Counter(), Counter(), Counter(), Counter()
     for app in apps:
         for v in app["variants"]:
@@ -55,7 +58,7 @@ def merge(stats, catalog):
     stats["points"] = sorted(points, key=lambda p: p["date"])
     # Keyed by developer and app: the same software from a second developer is a new module.
     for app in catalog.get("apps") or []:
-        for v in app["variants"]:
+        for v in app.get("variants") or []:
             stats["first_seen"].setdefault(f'{v.get("developer") or "unknown"}/{app["id"]}', point["date"])
     stats["generated_at"] = catalog["generated_at"]
     return stats
@@ -74,7 +77,11 @@ def backfill():
         except (subprocess.CalledProcessError, json.JSONDecodeError) as e:
             log.warning("skip %s: %s", sha[:7], e)
             continue
-        merge(stats, catalog)
+        # Old catalogs had other shapes; one odd commit must not stop the rebuild.
+        try:
+            merge(stats, catalog)
+        except (KeyError, IndexError, TypeError, AttributeError) as e:
+            log.warning("skip %s: unexpected catalog shape (%r)", sha[:7], e)
     log.info("backfilled %d days from %d commits", len(stats["points"]), len(shas))
     return stats
 
