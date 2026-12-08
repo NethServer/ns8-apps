@@ -223,9 +223,18 @@ pre {
 .stat-table .col-trend { text-align: right; }
 .spark { width: 120px; height: 28px; display: block; margin-left: auto; }
 .spark path { fill: none; stroke: var(--accent); stroke-width: 1.5; }
-.arrivals { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 6px 24px; }
-.arrivals li { display: flex; gap: 12px; }
-.arrivals li > span { color: var(--text-faint); min-width: 56px; font-variant-numeric: tabular-nums; }
+.section-head h2 small { margin-left: 8px; font-size: 13px; font-weight: 400; color: var(--text-faint); }
+.arrival-day { padding: 6px 0; border-top: 1px solid var(--border); font-size: 14px; }
+.arrival-day > summary { cursor: pointer; list-style: none; }
+.arrival-day > summary::after { content: "▸"; color: var(--text-faint); }
+.arrival-day[open] > summary::after { content: "▾"; }
+.arrival-day > summary, .arrival-day:not(details) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.arrival-day .day { min-width: 56px; color: var(--text-faint); font-variant-numeric: tabular-nums; }
+.arrival-day b { font-weight: 500; }
+.arrival-day .devs { color: var(--text-dim); }
+details.arrival-day .arrivals { margin: 8px 0 4px 68px; }
+.arrivals { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.arrival-day:not(details) .arrivals { flex: 1; }
 .arrivals small { color: var(--text-faint); }
 
 @media (max-width: 900px) {
