@@ -56,9 +56,14 @@ a:hover { text-decoration: underline; }
   font: inherit;
 }
 .search input:focus, select:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
-.nav-link { margin-left: auto; color: var(--text-dim); white-space: nowrap; }
-.nav-link:hover { color: var(--text); text-decoration: none; }
-#lang { width: auto; }
+.tabs { display: flex; gap: 4px; padding: 3px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-raised); }
+.tabs a { display: flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 7px; color: var(--text-dim); font-weight: 500; white-space: nowrap; }
+.tabs a:hover { color: var(--text); text-decoration: none; }
+.tabs a[aria-current] { background: var(--accent-soft); color: var(--accent); }
+.tabs svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.stats-cta { align-self: center; padding: 8px 14px; border: 1px solid var(--accent); border-radius: var(--radius); color: var(--accent); font-weight: 500; }
+.stats-cta:hover { background: var(--accent-soft); text-decoration: none; }
+#lang { width: auto; margin-left: auto; }
 
 main { max-width: 1240px; margin: 0 auto; padding: 24px; min-height: 70vh; }
 

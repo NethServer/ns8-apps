@@ -28,7 +28,7 @@ const UI = {
     altUrl: "Alternative URL, if the first one does not work:",
     copy: "Copy", copied: "Copied", minCore: "Needs core", sortLabel: "Sort", archived: "archived",
     footer: (d) => `Data crawled from GitHub on ${d}. Stars are the stars of each app's source repository.`,
-    statsNav: "Statistics", statsTitle: "Statistics", statsIntro: (d) => `How the catalog grew since ${d}, one point per day.`, variantsLabel: "variants", growth: "Apps in the catalog", perRepo: "Per repository", perDev: "Per developer", arrivals: "New apps", last30: "30 days", trend: "Trend", inDays: (n) => `${n} in 30 days`, removed: "removed", community: "community", statsError: "Could not load stats.json",
+    statsNav: "Statistics", catalogNav: "Catalog", seeStats: "See the statistics", statsTitle: "Statistics", statsIntro: (d) => `How the catalog grew since ${d}, one point per day.`, variantsLabel: "variants", growth: "Apps in the catalog", perRepo: "Per repository", perDev: "Per developer", arrivals: "New apps", last30: "30 days", trend: "Trend", inDays: (n) => `${n} in 30 days`, removed: "removed", community: "community", statsError: "Could not load stats.json",
   },
   fr: {
     search: "Chercher une app, un développeur, une catégorie…",
@@ -57,7 +57,7 @@ const UI = {
     altUrl: "URL alternative, si la première ne fonctionne pas :",
     copy: "Copier", copied: "Copié", minCore: "Core requis", sortLabel: "Trier", archived: "archivé",
     footer: (d) => `Données collectées sur GitHub le ${d}. Les étoiles sont celles du dépôt de code de chaque app.`,
-    statsNav: "Statistiques", statsTitle: "Statistiques", statsIntro: (d) => `L'évolution du catalogue depuis le ${d}, un point par jour.`, variantsLabel: "variantes", growth: "Apps dans le catalogue", perRepo: "Par dépôt", perDev: "Par développeur", arrivals: "Nouvelles apps", last30: "30 jours", trend: "Tendance", inDays: (n) => `${n} en 30 jours`, removed: "retirée", community: "communauté", statsError: "Impossible de charger stats.json",
+    statsNav: "Statistiques", catalogNav: "Catalogue", seeStats: "Voir les statistiques", statsTitle: "Statistiques", statsIntro: (d) => `L'évolution du catalogue depuis le ${d}, un point par jour.`, variantsLabel: "variantes", growth: "Apps dans le catalogue", perRepo: "Par dépôt", perDev: "Par développeur", arrivals: "Nouvelles apps", last30: "30 jours", trend: "Tendance", inDays: (n) => `${n} en 30 jours`, removed: "retirée", community: "communauté", statsError: "Impossible de charger stats.json",
   },
   it: {
     search: "Cerca app, sviluppatori, categorie…",
@@ -86,7 +86,7 @@ const UI = {
     altUrl: "URL alternativo, se il primo non funziona:",
     copy: "Copia", copied: "Copiato", minCore: "Core richiesto", sortLabel: "Ordina",
     footer: (d) => `Dati raccolti da GitHub il ${d}. Le stelle sono quelle del repository sorgente di ogni app.`,
-    statsNav: "Statistiche", statsTitle: "Statistiche", statsIntro: (d) => `Come è cresciuto il catalogo dal ${d}, un punto al giorno.`, variantsLabel: "varianti", growth: "App nel catalogo", perRepo: "Per repository", perDev: "Per sviluppatore", arrivals: "Nuove app", last30: "30 giorni", trend: "Andamento", inDays: (n) => `${n} in 30 giorni`, removed: "rimossa", community: "community", statsError: "Impossibile caricare stats.json",
+    statsNav: "Statistiche", catalogNav: "Catalogo", seeStats: "Vedi le statistiche", statsTitle: "Statistiche", statsIntro: (d) => `Come è cresciuto il catalogo dal ${d}, un punto al giorno.`, variantsLabel: "varianti", growth: "App nel catalogo", perRepo: "Per repository", perDev: "Per sviluppatore", arrivals: "Nuove app", last30: "30 giorni", trend: "Andamento", inDays: (n) => `${n} in 30 giorni`, removed: "rimossa", community: "community", statsError: "Impossibile caricare stats.json",
   },
   de: {
     search: "Apps, Entwickler, Kategorien suchen…",
@@ -115,7 +115,7 @@ const UI = {
     altUrl: "Alternative URL, falls die erste nicht funktioniert:",
     copy: "Kopieren", copied: "Kopiert", minCore: "Benötigt Core", sortLabel: "Sortieren",
     footer: (d) => `Daten am ${d} von GitHub gesammelt. Die Sterne sind die des Quell-Repositorys jeder App.`,
-    statsNav: "Statistiken", statsTitle: "Statistiken", statsIntro: (d) => `Wie der Katalog seit dem ${d} gewachsen ist, ein Punkt pro Tag.`, variantsLabel: "Varianten", growth: "Apps im Katalog", perRepo: "Pro Repository", perDev: "Pro Entwickler", arrivals: "Neue Apps", last30: "30 Tage", trend: "Verlauf", inDays: (n) => `${n} in 30 Tagen`, removed: "entfernt", community: "Community", statsError: "stats.json konnte nicht geladen werden",
+    statsNav: "Statistiken", catalogNav: "Katalog", seeStats: "Statistiken ansehen", statsTitle: "Statistiken", statsIntro: (d) => `Wie der Katalog seit dem ${d} gewachsen ist, ein Punkt pro Tag.`, variantsLabel: "Varianten", growth: "Apps im Katalog", perRepo: "Pro Repository", perDev: "Pro Entwickler", arrivals: "Neue Apps", last30: "30 Tage", trend: "Verlauf", inDays: (n) => `${n} in 30 Tagen`, removed: "entfernt", community: "Community", statsError: "stats.json konnte nicht geladen werden",
   },
   es: {
     search: "Buscar apps, desarrolladores, categorías…",
@@ -144,7 +144,7 @@ const UI = {
     altUrl: "URL alternativa, si la primera no funciona:",
     copy: "Copiar", copied: "Copiado", minCore: "Requiere core", sortLabel: "Ordenar",
     footer: (d) => `Datos recopilados de GitHub el ${d}. Las estrellas son las del repositorio de código de cada app.`,
-    statsNav: "Estadísticas", statsTitle: "Estadísticas", statsIntro: (d) => `Cómo creció el catálogo desde el ${d}, un punto por día.`, variantsLabel: "variantes", growth: "Apps en el catálogo", perRepo: "Por repositorio", perDev: "Por desarrollador", arrivals: "Apps nuevas", last30: "30 días", trend: "Tendencia", inDays: (n) => `${n} en 30 días`, removed: "retirada", community: "comunidad", statsError: "No se pudo cargar stats.json",
+    statsNav: "Estadísticas", catalogNav: "Catálogo", seeStats: "Ver las estadísticas", statsTitle: "Estadísticas", statsIntro: (d) => `Cómo creció el catálogo desde el ${d}, un punto por día.`, variantsLabel: "variantes", growth: "Apps en el catálogo", perRepo: "Por repositorio", perDev: "Por desarrollador", arrivals: "Apps nuevas", last30: "30 días", trend: "Tendencia", inDays: (n) => `${n} en 30 días`, removed: "retirada", community: "comunidad", statsError: "No se pudo cargar stats.json",
   },
 };
 
@@ -325,6 +325,8 @@ function renderFooter() {
 function render() {
   const { path, q } = parseHash();
   renderFooter();
+  $("#nav-stats").toggleAttribute("aria-current", path === "/stats");
+  $("#nav-apps").toggleAttribute("aria-current", path !== "/stats");
   $("#search").value = q.q || "";
   if (path.startsWith("/app/")) renderApp(decodeURIComponent(path.slice(5)));
   else if (path === "/apps") renderBrowse(q);
@@ -393,6 +395,7 @@ function renderHome() {
         <div class="stat"><b>${devs.length}</b><span>${t("developers")}</span></div>
         <div class="stat"><b>${forges.length}</b><span>${t("repositories")}</span></div>
         <div class="stat"><b>${relDate(generated_at)}</b><span>${t("updated")}</span></div>
+        <a class="stats-cta" href="#/stats">${t("seeStats")} →</a>
       </div>
     </section>
     <section class="section">
@@ -780,7 +783,8 @@ function setLang(lang) {
   document.documentElement.lang = lang;
   $("#lang").value = lang;
   $("#search").placeholder = t("search");
-  $("#nav-stats").textContent = t("statsNav");
+  $("#nav-apps").textContent = t("catalogNav");
+  $("#nav-stats span").textContent = t("statsNav");
   try { localStorage.setItem("lang", lang); } catch (e) { /* private mode */ }
 }
 
