@@ -53,8 +53,10 @@ def merge(stats, catalog):
     points = [p for p in stats["points"] if p["date"] != point["date"]]
     points.append(point)
     stats["points"] = sorted(points, key=lambda p: p["date"])
+    # Keyed by developer and app: the same software from a second developer is a new module.
     for app in catalog.get("apps") or []:
-        stats["first_seen"].setdefault(app["id"], point["date"])
+        for v in app["variants"]:
+            stats["first_seen"].setdefault(f'{v.get("developer") or "unknown"}/{app["id"]}', point["date"])
     stats["generated_at"] = catalog["generated_at"]
     return stats
 
