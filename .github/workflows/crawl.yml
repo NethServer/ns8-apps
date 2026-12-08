@@ -36,17 +36,33 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # The stats step needs today's catalog even when nothing changed.
+          cp docs/catalog.json "$RUNNER_TEMP/catalog.json"
           # generated_at changes every run, so compare the apps only.
           if git diff --quiet -I '"generated_at"' -- docs/catalog.json; then
             echo "catalog unchanged"
             git checkout -- docs/catalog.json
             exit 0
           fi
-          python crawler/stats.py
-          git add docs/catalog.json docs/stats.json
+          git add docs/catalog.json
           git commit -m "chore(catalog): update app catalog"
           # main may have moved during the crawl; keep this run's catalog on top of it.
           git pull --rebase -X theirs origin main
+          git push
+      # Stats are a side product: a failure here must not block the catalog or the deploy.
+      - name: Update stats
+        continue-on-error: true
+        run: |
+          # Start from main's stats.json, so a file pushed during the crawl is kept.
+          git pull --rebase origin main
+          python crawler/stats.py --catalog "$RUNNER_TEMP/catalog.json"
+          if git diff --quiet -I '"generated_at"' -- docs/stats.json; then
+            echo "stats unchanged"
+            git checkout -- docs/stats.json
+            exit 0
+          fi
+          git add docs/stats.json
+          git commit -m "chore(stats): update daily stats"
           git push
       - uses: actions/upload-pages-artifact@v5
         with:
