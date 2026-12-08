@@ -204,6 +204,12 @@ pre {
 .chart text { fill: var(--text-faint); font-size: 12px; }
 .chart .ytick { text-anchor: end; }
 .chart .xtick { text-anchor: middle; }
+.chart .xmark { stroke: var(--border); }
+.range { display: flex; gap: 2px; padding: 2px; border: 1px solid var(--border); border-radius: 8px; }
+.range button { padding: 4px 10px; border: 0; border-radius: 6px; background: none; color: var(--text-dim); font: inherit; font-size: 13px; cursor: pointer; }
+.range button:hover:not(:disabled) { color: var(--text); }
+.range button[aria-pressed] { background: var(--accent-soft); color: var(--accent); }
+.range button:disabled { opacity: 0.4; cursor: default; }
 .chart .line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
 .chart .cross { stroke: var(--text-faint); stroke-width: 1; }
 .chart .dot { fill: var(--accent); stroke: var(--bg-raised); stroke-width: 2; }

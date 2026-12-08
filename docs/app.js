@@ -28,7 +28,7 @@ const UI = {
     altUrl: "Alternative URL, if the first one does not work:",
     copy: "Copy", copied: "Copied", minCore: "Needs core", sortLabel: "Sort", archived: "archived",
     footer: (d) => `Data crawled from GitHub on ${d}. Stars are the stars of each app's source repository.`,
-    modulesCount: (n) => `${n} module${n > 1 ? "s" : ""}`, teamName: "NethServer team", orgBadge: "organization", statsNav: "Statistics", catalogNav: "Catalog", seeStats: "See the statistics", statsTitle: "Statistics", statsIntro: (d) => `How the catalog grew since ${d}, one point per day.`, modules: "modules", distinctApps: "distinct apps", growth: "Modules in the catalog", perSource: "Where modules are published", srcCommunity: "Community repositories", perDev: "Per developer", arrivals: "New modules", last30: "30 days", trend: "Trend", inDays: (n) => `${n} in 30 days`, removed: "removed", statsError: "Could not load stats.json",
+    rangeAll: "All", lastDays: (n) => `${n} days`, perDay: "one point per day", modulesCount: (n) => `${n} module${n > 1 ? "s" : ""}`, teamName: "NethServer team", orgBadge: "organization", statsNav: "Statistics", catalogNav: "Catalog", seeStats: "See the statistics", statsTitle: "Statistics", statsIntro: (d) => `How the catalog grew since ${d}, one point per day.`, modules: "modules", distinctApps: "distinct apps", growth: "Modules in the catalog", perSource: "Where modules are published", srcCommunity: "Community repositories", perDev: "Per developer", arrivals: "New modules", last30: "30 days", trend: "Trend", inDays: (n) => `${n} in 30 days`, removed: "removed", statsError: "Could not load stats.json",
   },
   fr: {
     search: "Chercher une app, un développeur, une catégorie…",
@@ -57,7 +57,7 @@ const UI = {
     altUrl: "URL alternative, si la première ne fonctionne pas :",
     copy: "Copier", copied: "Copié", minCore: "Core requis", sortLabel: "Trier", archived: "archivé",
     footer: (d) => `Données collectées sur GitHub le ${d}. Les étoiles sont celles du dépôt de code de chaque app.`,
-    modulesCount: (n) => `${n} module${n > 1 ? "s" : ""}`, teamName: "Équipe NethServer", orgBadge: "organisation", statsNav: "Statistiques", catalogNav: "Catalogue", seeStats: "Voir les statistiques", statsTitle: "Statistiques", statsIntro: (d) => `L'évolution du catalogue depuis le ${d}, un point par jour.`, modules: "modules", distinctApps: "apps distinctes", growth: "Modules dans le catalogue", perSource: "Où les modules sont publiés", srcCommunity: "Dépôts communautaires", perDev: "Par développeur", arrivals: "Nouveaux modules", last30: "30 jours", trend: "Tendance", inDays: (n) => `${n} en 30 jours`, removed: "retirée", statsError: "Impossible de charger stats.json",
+    rangeAll: "Tout", lastDays: (n) => `${n} jours`, perDay: "un point par jour", modulesCount: (n) => `${n} module${n > 1 ? "s" : ""}`, teamName: "Équipe NethServer", orgBadge: "organisation", statsNav: "Statistiques", catalogNav: "Catalogue", seeStats: "Voir les statistiques", statsTitle: "Statistiques", statsIntro: (d) => `L'évolution du catalogue depuis le ${d}, un point par jour.`, modules: "modules", distinctApps: "apps distinctes", growth: "Modules dans le catalogue", perSource: "Où les modules sont publiés", srcCommunity: "Dépôts communautaires", perDev: "Par développeur", arrivals: "Nouveaux modules", last30: "30 jours", trend: "Tendance", inDays: (n) => `${n} en 30 jours`, removed: "retirée", statsError: "Impossible de charger stats.json",
   },
   it: {
     search: "Cerca app, sviluppatori, categorie…",
@@ -86,7 +86,7 @@ const UI = {
     altUrl: "URL alternativo, se il primo non funziona:",
     copy: "Copia", copied: "Copiato", minCore: "Core richiesto", sortLabel: "Ordina",
     footer: (d) => `Dati raccolti da GitHub il ${d}. Le stelle sono quelle del repository sorgente di ogni app.`,
-    modulesCount: (n) => `${n} modul${n > 1 ? "i" : "o"}`, teamName: "Team NethServer", orgBadge: "organizzazione", statsNav: "Statistiche", catalogNav: "Catalogo", seeStats: "Vedi le statistiche", statsTitle: "Statistiche", statsIntro: (d) => `Come è cresciuto il catalogo dal ${d}, un punto al giorno.`, modules: "moduli", distinctApps: "app distinte", growth: "Moduli nel catalogo", perSource: "Dove sono pubblicati i moduli", srcCommunity: "Repository della community", perDev: "Per sviluppatore", arrivals: "Nuovi moduli", last30: "30 giorni", trend: "Andamento", inDays: (n) => `${n} in 30 giorni`, removed: "rimossa", statsError: "Impossibile caricare stats.json",
+    rangeAll: "Tutto", lastDays: (n) => `${n} giorni`, perDay: "un punto al giorno", modulesCount: (n) => `${n} modul${n > 1 ? "i" : "o"}`, teamName: "Team NethServer", orgBadge: "organizzazione", statsNav: "Statistiche", catalogNav: "Catalogo", seeStats: "Vedi le statistiche", statsTitle: "Statistiche", statsIntro: (d) => `Come è cresciuto il catalogo dal ${d}, un punto al giorno.`, modules: "moduli", distinctApps: "app distinte", growth: "Moduli nel catalogo", perSource: "Dove sono pubblicati i moduli", srcCommunity: "Repository della community", perDev: "Per sviluppatore", arrivals: "Nuovi moduli", last30: "30 giorni", trend: "Andamento", inDays: (n) => `${n} in 30 giorni`, removed: "rimossa", statsError: "Impossibile caricare stats.json",
   },
   de: {
     search: "Apps, Entwickler, Kategorien suchen…",
@@ -115,7 +115,7 @@ const UI = {
     altUrl: "Alternative URL, falls die erste nicht funktioniert:",
     copy: "Kopieren", copied: "Kopiert", minCore: "Benötigt Core", sortLabel: "Sortieren",
     footer: (d) => `Daten am ${d} von GitHub gesammelt. Die Sterne sind die des Quell-Repositorys jeder App.`,
-    modulesCount: (n) => `${n} Modul${n > 1 ? "e" : ""}`, teamName: "NethServer-Team", orgBadge: "Organisation", statsNav: "Statistiken", catalogNav: "Katalog", seeStats: "Statistiken ansehen", statsTitle: "Statistiken", statsIntro: (d) => `Wie der Katalog seit dem ${d} gewachsen ist, ein Punkt pro Tag.`, modules: "Module", distinctApps: "verschiedene Apps", growth: "Module im Katalog", perSource: "Wo die Module veröffentlicht werden", srcCommunity: "Community-Repositorys", perDev: "Pro Entwickler", arrivals: "Neue Module", last30: "30 Tage", trend: "Verlauf", inDays: (n) => `${n} in 30 Tagen`, removed: "entfernt", statsError: "stats.json konnte nicht geladen werden",
+    rangeAll: "Alle", lastDays: (n) => `${n} Tage`, perDay: "ein Punkt pro Tag", modulesCount: (n) => `${n} Modul${n > 1 ? "e" : ""}`, teamName: "NethServer-Team", orgBadge: "Organisation", statsNav: "Statistiken", catalogNav: "Katalog", seeStats: "Statistiken ansehen", statsTitle: "Statistiken", statsIntro: (d) => `Wie der Katalog seit dem ${d} gewachsen ist, ein Punkt pro Tag.`, modules: "Module", distinctApps: "verschiedene Apps", growth: "Module im Katalog", perSource: "Wo die Module veröffentlicht werden", srcCommunity: "Community-Repositorys", perDev: "Pro Entwickler", arrivals: "Neue Module", last30: "30 Tage", trend: "Verlauf", inDays: (n) => `${n} in 30 Tagen`, removed: "entfernt", statsError: "stats.json konnte nicht geladen werden",
   },
   es: {
     search: "Buscar apps, desarrolladores, categorías…",
@@ -144,7 +144,7 @@ const UI = {
     altUrl: "URL alternativa, si la primera no funciona:",
     copy: "Copiar", copied: "Copiado", minCore: "Requiere core", sortLabel: "Ordenar",
     footer: (d) => `Datos recopilados de GitHub el ${d}. Las estrellas son las del repositorio de código de cada app.`,
-    modulesCount: (n) => `${n} módulo${n > 1 ? "s" : ""}`, teamName: "Equipo NethServer", orgBadge: "organización", statsNav: "Estadísticas", catalogNav: "Catálogo", seeStats: "Ver las estadísticas", statsTitle: "Estadísticas", statsIntro: (d) => `Cómo creció el catálogo desde el ${d}, un punto por día.`, modules: "módulos", distinctApps: "apps distintas", growth: "Módulos en el catálogo", perSource: "Dónde se publican los módulos", srcCommunity: "Repositorios de la comunidad", perDev: "Por desarrollador", arrivals: "Módulos nuevos", last30: "30 días", trend: "Tendencia", inDays: (n) => `${n} en 30 días`, removed: "retirada", statsError: "No se pudo cargar stats.json",
+    rangeAll: "Todo", lastDays: (n) => `${n} días`, perDay: "un punto por día", modulesCount: (n) => `${n} módulo${n > 1 ? "s" : ""}`, teamName: "Equipo NethServer", orgBadge: "organización", statsNav: "Estadísticas", catalogNav: "Catálogo", seeStats: "Ver las estadísticas", statsTitle: "Estadísticas", statsIntro: (d) => `Cómo creció el catálogo desde el ${d}, un punto por día.`, modules: "módulos", distinctApps: "apps distintas", growth: "Módulos en el catálogo", perSource: "Dónde se publican los módulos", srcCommunity: "Repositorios de la comunidad", perDev: "Por desarrollador", arrivals: "Módulos nuevos", last30: "30 días", trend: "Tendencia", inDays: (n) => `${n} en 30 días`, removed: "retirada", statsError: "No se pudo cargar stats.json",
   },
 };
 
@@ -662,11 +662,13 @@ function growthChart(points) {
   for (let v = lo; v <= hi; v += step) {
     grid.push(`<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(v)}" y2="${y(v)}"/><text class="ytick" x="${pad.l - 6}" y="${y(v) + 4}">${v}</text>`);
   }
+  // Weekly ticks while they stay readable, monthly ones for a longer history.
+  const weekly = t1 - t0 <= 120 * DAY;
   const months = [];
   for (let d = new Date(t0); d <= t1; d.setUTCDate(d.getUTCDate() + 1)) {
-    if (d.getUTCDate() === 1) {
-      const label = new Intl.DateTimeFormat(state.lang, { month: "short", timeZone: "UTC" }).format(d);
-      months.push(`<text class="xtick" x="${x(d)}" y="${H - 6}">${label}</text>`);
+    if (weekly ? d.getUTCDay() === 1 : d.getUTCDate() === 1) {
+      const label = weekly ? shortDate(d) : new Intl.DateTimeFormat(state.lang, { month: "short", timeZone: "UTC" }).format(d);
+      months.push(`<line class="xmark" x1="${x(d)}" x2="${x(d)}" y1="${H - pad.b}" y2="${H - pad.b + 4}"/><text class="xtick" x="${x(d)}" y="${H - 6}">${label}</text>`);
     }
   }
   const line = points.map((p, i) => `${i ? "L" : "M"}${x(p.date).toFixed(1)},${y(p.variants).toFixed(1)}`).join("");
@@ -680,6 +682,27 @@ function growthChart(points) {
     </svg>
     <div class="chart-tip" hidden></div>
   </div>`;
+}
+
+const RANGES = [30, 90, 0];
+
+function drawGrowth(all, bySource) {
+  const span = (new Date(all.at(-1).date) - new Date(all[0].date)) / DAY;
+  const range = state.range ?? 0;
+  const start = range ? new Date(new Date(all.at(-1).date) - range * DAY).toISOString().slice(0, 10) : all[0].date;
+  const points = all.filter((p) => p.date >= start);
+  // A range at least as long as the history would show the same chart as "all".
+  $("#growth-range").innerHTML = RANGES.map((r) => `<button type="button" data-range="${r}"
+    ${r === range ? 'aria-pressed="true"' : ""} ${r && r >= span ? "disabled" : ""}>${r ? t("lastDays")(r) : t("rangeAll")}</button>`).join("");
+  $("#growth-period").textContent = `${shortDate(points[0].date, true)} → ${shortDate(points.at(-1).date, true)} · ${t("perDay")}`;
+  $("#growth-wrap").innerHTML = growthChart(points);
+  bindGrowth(points, bySource);
+  $("#growth-range").onclick = (e) => {
+    const btn = e.target.closest("button[data-range]");
+    if (!btn || btn.disabled) return;
+    state.range = Number(btn.dataset.range);
+    drawGrowth(all, bySource);
+  };
 }
 
 function bindGrowth(points, bySource) {
@@ -805,8 +828,9 @@ async function renderStats() {
       </div>
     </section>
     <section class="section">
-      <div class="section-head"><h2>${t("growth")}</h2></div>
-      ${growthChart(points)}
+      <div class="section-head"><h2>${t("growth")} <small id="growth-period"></small></h2>
+        <div class="range" id="growth-range" role="group"></div></div>
+      <div id="growth-wrap"></div>
     </section>
     <div class="stats-cols">
       <div>
@@ -820,7 +844,7 @@ async function renderStats() {
         // The counts include apps that only have a testing release, so the list must show them too.
         (k) => link({ dev: k === TEAM[0] ? TEAM.join(",") : k, testing: "1" }))}
     </div>`;
-  bindGrowth(points, bySource);
+  drawGrowth(points, bySource);
 }
 
 /* Startup */
