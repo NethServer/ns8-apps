@@ -188,6 +188,7 @@ def enrich(catalog, gh, http):
             v["stars"] = repo.get("stargazers_count", 0)
             v["pushed_at"] = repo.get("pushed_at")
             v["archived"] = repo.get("archived", False)
+            v["owner_type"] = (repo.get("owner") or {}).get("type")
         full_name = github_full_name(v["code_url"])
         tag = v["stable"] or v["testing"]
         if full_name and tag:

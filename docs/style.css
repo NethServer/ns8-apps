@@ -217,12 +217,13 @@ pre {
 .stat-table th { text-align: right; white-space: nowrap; text-transform: capitalize; font-weight: 500; font-size: 12px; color: var(--text-faint); padding: 0 8px 6px; }
 .stat-table td { padding: 6px 8px; border-top: 1px solid var(--border); }
 .stat-table td:first-child { max-width: 0; width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.stat-table .badge.org { margin-left: 6px; color: var(--text-dim); background: var(--bg); border: 1px solid var(--border); }
 .stat-table .num { text-align: right; font-variant-numeric: tabular-nums; }
 .stat-table .delta { color: var(--text-dim); }
 .stat-table .col-trend { text-align: right; }
 .spark { width: 120px; height: 28px; display: block; margin-left: auto; }
 .spark path { fill: none; stroke: var(--accent); stroke-width: 1.5; }
-.arrivals { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px 24px; }
+.arrivals { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 6px 24px; }
 .arrivals li { display: flex; gap: 12px; }
 .arrivals li > span { color: var(--text-faint); min-width: 56px; font-variant-numeric: tabular-nums; }
 .arrivals small { color: var(--text-faint); }

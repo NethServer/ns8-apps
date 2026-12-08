@@ -28,7 +28,7 @@ const UI = {
     altUrl: "Alternative URL, if the first one does not work:",
     copy: "Copy", copied: "Copied", minCore: "Needs core", sortLabel: "Sort", archived: "archived",
     footer: (d) => `Data crawled from GitHub on ${d}. Stars are the stars of each app's source repository.`,
-    statsNav: "Statistics", catalogNav: "Catalog", seeStats: "See the statistics", statsTitle: "Statistics", statsIntro: (d) => `How the catalog grew since ${d}, one point per day.`, variantsLabel: "variants", growth: "Apps in the catalog", perRepo: "Per repository", perDev: "Per developer", arrivals: "New apps", last30: "30 days", trend: "Trend", inDays: (n) => `${n} in 30 days`, removed: "removed", community: "community", statsError: "Could not load stats.json",
+    teamName: "NethServer team", orgBadge: "organization", statsNav: "Statistics", catalogNav: "Catalog", seeStats: "See the statistics", statsTitle: "Statistics", statsIntro: (d) => `How the catalog grew since ${d}, one point per day.`, variantsLabel: "variants", growth: "Apps in the catalog", perSource: "Where apps are published", srcCommunity: "Community repositories", perDev: "Per developer", arrivals: "New apps", last30: "30 days", trend: "Trend", inDays: (n) => `${n} in 30 days`, removed: "removed", community: "community", statsError: "Could not load stats.json",
   },
   fr: {
     search: "Chercher une app, un développeur, une catégorie…",
@@ -57,7 +57,7 @@ const UI = {
     altUrl: "URL alternative, si la première ne fonctionne pas :",
     copy: "Copier", copied: "Copié", minCore: "Core requis", sortLabel: "Trier", archived: "archivé",
     footer: (d) => `Données collectées sur GitHub le ${d}. Les étoiles sont celles du dépôt de code de chaque app.`,
-    statsNav: "Statistiques", catalogNav: "Catalogue", seeStats: "Voir les statistiques", statsTitle: "Statistiques", statsIntro: (d) => `L'évolution du catalogue depuis le ${d}, un point par jour.`, variantsLabel: "variantes", growth: "Apps dans le catalogue", perRepo: "Par dépôt", perDev: "Par développeur", arrivals: "Nouvelles apps", last30: "30 jours", trend: "Tendance", inDays: (n) => `${n} en 30 jours`, removed: "retirée", community: "communauté", statsError: "Impossible de charger stats.json",
+    teamName: "Équipe NethServer", orgBadge: "organisation", statsNav: "Statistiques", catalogNav: "Catalogue", seeStats: "Voir les statistiques", statsTitle: "Statistiques", statsIntro: (d) => `L'évolution du catalogue depuis le ${d}, un point par jour.`, variantsLabel: "variantes", growth: "Apps dans le catalogue", perSource: "Où les apps sont publiées", srcCommunity: "Dépôts communautaires", perDev: "Par développeur", arrivals: "Nouvelles apps", last30: "30 jours", trend: "Tendance", inDays: (n) => `${n} en 30 jours`, removed: "retirée", community: "communauté", statsError: "Impossible de charger stats.json",
   },
   it: {
     search: "Cerca app, sviluppatori, categorie…",
@@ -86,7 +86,7 @@ const UI = {
     altUrl: "URL alternativo, se il primo non funziona:",
     copy: "Copia", copied: "Copiato", minCore: "Core richiesto", sortLabel: "Ordina",
     footer: (d) => `Dati raccolti da GitHub il ${d}. Le stelle sono quelle del repository sorgente di ogni app.`,
-    statsNav: "Statistiche", catalogNav: "Catalogo", seeStats: "Vedi le statistiche", statsTitle: "Statistiche", statsIntro: (d) => `Come è cresciuto il catalogo dal ${d}, un punto al giorno.`, variantsLabel: "varianti", growth: "App nel catalogo", perRepo: "Per repository", perDev: "Per sviluppatore", arrivals: "Nuove app", last30: "30 giorni", trend: "Andamento", inDays: (n) => `${n} in 30 giorni`, removed: "rimossa", community: "community", statsError: "Impossibile caricare stats.json",
+    teamName: "Team NethServer", orgBadge: "organizzazione", statsNav: "Statistiche", catalogNav: "Catalogo", seeStats: "Vedi le statistiche", statsTitle: "Statistiche", statsIntro: (d) => `Come è cresciuto il catalogo dal ${d}, un punto al giorno.`, variantsLabel: "varianti", growth: "App nel catalogo", perSource: "Dove sono pubblicate le app", srcCommunity: "Repository della community", perDev: "Per sviluppatore", arrivals: "Nuove app", last30: "30 giorni", trend: "Andamento", inDays: (n) => `${n} in 30 giorni`, removed: "rimossa", community: "community", statsError: "Impossibile caricare stats.json",
   },
   de: {
     search: "Apps, Entwickler, Kategorien suchen…",
@@ -115,7 +115,7 @@ const UI = {
     altUrl: "Alternative URL, falls die erste nicht funktioniert:",
     copy: "Kopieren", copied: "Kopiert", minCore: "Benötigt Core", sortLabel: "Sortieren",
     footer: (d) => `Daten am ${d} von GitHub gesammelt. Die Sterne sind die des Quell-Repositorys jeder App.`,
-    statsNav: "Statistiken", catalogNav: "Katalog", seeStats: "Statistiken ansehen", statsTitle: "Statistiken", statsIntro: (d) => `Wie der Katalog seit dem ${d} gewachsen ist, ein Punkt pro Tag.`, variantsLabel: "Varianten", growth: "Apps im Katalog", perRepo: "Pro Repository", perDev: "Pro Entwickler", arrivals: "Neue Apps", last30: "30 Tage", trend: "Verlauf", inDays: (n) => `${n} in 30 Tagen`, removed: "entfernt", community: "Community", statsError: "stats.json konnte nicht geladen werden",
+    teamName: "NethServer-Team", orgBadge: "Organisation", statsNav: "Statistiken", catalogNav: "Katalog", seeStats: "Statistiken ansehen", statsTitle: "Statistiken", statsIntro: (d) => `Wie der Katalog seit dem ${d} gewachsen ist, ein Punkt pro Tag.`, variantsLabel: "Varianten", growth: "Apps im Katalog", perSource: "Wo die Apps veröffentlicht werden", srcCommunity: "Community-Repositorys", perDev: "Pro Entwickler", arrivals: "Neue Apps", last30: "30 Tage", trend: "Verlauf", inDays: (n) => `${n} in 30 Tagen`, removed: "entfernt", community: "Community", statsError: "stats.json konnte nicht geladen werden",
   },
   es: {
     search: "Buscar apps, desarrolladores, categorías…",
@@ -144,7 +144,7 @@ const UI = {
     altUrl: "URL alternativa, si la primera no funciona:",
     copy: "Copiar", copied: "Copiado", minCore: "Requiere core", sortLabel: "Ordenar",
     footer: (d) => `Datos recopilados de GitHub el ${d}. Las estrellas son las del repositorio de código de cada app.`,
-    statsNav: "Estadísticas", catalogNav: "Catálogo", seeStats: "Ver las estadísticas", statsTitle: "Estadísticas", statsIntro: (d) => `Cómo creció el catálogo desde el ${d}, un punto por día.`, variantsLabel: "variantes", growth: "Apps en el catálogo", perRepo: "Por repositorio", perDev: "Por desarrollador", arrivals: "Apps nuevas", last30: "30 días", trend: "Tendencia", inDays: (n) => `${n} en 30 días`, removed: "retirada", community: "comunidad", statsError: "No se pudo cargar stats.json",
+    teamName: "Equipo NethServer", orgBadge: "organización", statsNav: "Estadísticas", catalogNav: "Catálogo", seeStats: "Ver las estadísticas", statsTitle: "Estadísticas", statsIntro: (d) => `Cómo creció el catálogo desde el ${d}, un punto por día.`, variantsLabel: "variantes", growth: "Apps en el catálogo", perSource: "Dónde se publican las apps", srcCommunity: "Repositorios de la comunidad", perDev: "Por desarrollador", arrivals: "Apps nuevas", last30: "30 días", trend: "Tendencia", inDays: (n) => `${n} en 30 días`, removed: "retirada", community: "comunidad", statsError: "No se pudo cargar stats.json",
   },
 };
 
@@ -289,6 +289,7 @@ function filterApps(q) {
     words.every((w) => searchText(app).includes(w)) &&
     (!q.cat || app.categories.includes(q.cat)) &&
     (!q.repo || app.variants.some((v) => repoOf(v) === q.repo)) &&
+    (!q.dev || app.variants.some((v) => q.dev.split(",").includes(v.developer))) &&
     (!q.official || app.official) &&
     (q.testing || app.variants.some((v) => v.stable) || !app.variants.some((v) => v.testing))
   );
@@ -304,7 +305,7 @@ function sortApps(apps, by) {
   return [...apps].sort(cmp);
 }
 
-/* Routing: #/, #/apps?cat=office&repo=stephdl, #/app/<id>, #/repos */
+/* Routing: #/, #/apps?cat=office&repo=stephdl&dev=stephdl, #/app/<id>, #/repos, #/stats */
 
 function parseHash() {
   const [path, query = ""] = location.hash.replace(/^#/, "").split("?");
@@ -430,6 +431,7 @@ function renderBrowse(q) {
   const without = (key) => filterApps({ ...q, [key]: "" });
   const chips = [
     q.q && `“${esc(q.q)}”`, q.cat && catName(q.cat), q.repo && repoLabel(q.repo),
+    q.dev && esc(q.dev === TEAM.join(",") ? t("teamName") : q.dev),
   ].filter(Boolean);
 
   const wide = matchMedia("(min-width: 901px)").matches;
@@ -706,6 +708,9 @@ function bindGrowth(points) {
   hit.addEventListener("pointerleave", hide);
 }
 
+// NethServer and nethesis are the same team under two GitHub organizations.
+const TEAM = ["NethServer", "nethesis"];
+
 function seriesTable(points, title, keys, valueOf, labelFn, hrefFn) {
   const base = monthAgo(points), last = points.at(-1);
   const rows = keys.map((k) => ({ k, now: valueOf(last, k) ?? 0, before: valueOf(base, k) ?? 0 }))
@@ -716,7 +721,7 @@ function seriesTable(points, title, keys, valueOf, labelFn, hrefFn) {
     <table class="stat-table">
       <thead><tr><th></th><th>${t("apps")}</th><th>${t("last30")}</th><th class="col-trend">${t("trend")}</th></tr></thead>
       <tbody>${rows.map((r) => `<tr>
-        <td><a href="${hrefFn(r.k)}">${esc(labelFn(r.k))}</a></td>
+        <td><a href="${hrefFn(r.k)}">${labelFn(r.k)}</a></td>
         <td class="num">${r.now}</td>
         <td class="num delta">${signed(r.now - r.before)}</td>
         <td class="col-trend">${sparkline(points.map((p) => valueOf(p, r.k)))}</td></tr>`).join("")}</tbody>
@@ -743,6 +748,20 @@ async function renderStats() {
   const kpi = (n, before, label) => `<div class="stat"><b>${n}</b><span>${label}</span>
     <small>${esc(t("inDays")(signed(n - before)))}</small></div>`;
 
+  // Forges that left the catalog have no kind anymore; they were all community forges.
+  const kindOf = Object.fromEntries(state.catalog.forges.map((f) => [f.id, f.kind]));
+  const bySource = (p, kind) => Object.entries(p.forges)
+    .reduce((n, [id, f]) => n + ((kindOf[id] || "community") === kind ? f.primary : 0), 0);
+  const sourceLabel = (kind) => esc({ official: "NethServer", nethforge: "NethForge", community: t("srcCommunity") }[kind]);
+  const orgs = new Set(state.catalog.apps.flatMap((a) => a.variants)
+    .filter((v) => v.owner_type === "Organization").map((v) => v.developer));
+  const devValue = (p, k) => (k === TEAM[0] ? TEAM.reduce((n, d) => n + (p.developers[d] || 0), 0) || undefined : p.developers[k]);
+  const devLabel = (k) => {
+    const org = k === TEAM[0] || orgs.has(k);
+    return `${esc(k === TEAM[0] ? t("teamName") : k)}${org ? ` <span class="badge org">${t("orgBadge")}</span>` : ""}`;
+  };
+  const officialForge = state.catalog.forges.find((f) => f.kind === "official")?.id;
+  const sourceHref = (kind) => (kind === "community" ? "#/repos" : link({ repo: kind === "official" ? officialForge : "nethforge" }));
   const allKeys = (field) => [...new Set(points.flatMap((p) => Object.keys(p[field])))];
   const known = new Set(state.catalog.apps.map((a) => a.id));
   // Apps present on the first day were already there before the history starts, they did not arrive.
@@ -765,14 +784,18 @@ async function renderStats() {
       ${growthChart(points)}
     </section>
     <div class="stats-cols">
-      ${seriesTable(points, t("perRepo"), allKeys("forges"), (p, k) => p.forges[k]?.primary, repoLabel, (k) => link({ repo: k }))}
-      ${seriesTable(points, t("perDev"), allKeys("developers"), (p, k) => p.developers[k], (k) => k, (k) => link({ q: k }))}
-    </div>
-    <section class="section">
-      <div class="section-head"><h2>${t("arrivals")}</h2></div>
-      <ul class="arrivals">${arrivals.map(([id, d]) => `<li><span>${shortDate(d)}</span>
-        ${known.has(id) ? `<a href="#/app/${encodeURIComponent(id)}">${esc(id)}</a>` : `${esc(id)} <small>${t("removed")}</small>`}</li>`).join("")}</ul>
-    </section>`;
+      <div>
+        ${seriesTable(points, t("perSource"), ["official", "nethforge", "community"], bySource, sourceLabel, sourceHref)}
+        <section class="section">
+          <div class="section-head"><h2>${t("arrivals")}</h2></div>
+          <ul class="arrivals">${arrivals.map(([id, d]) => `<li><span>${shortDate(d)}</span>
+            ${known.has(id) ? `<a href="#/app/${encodeURIComponent(id)}">${esc(id)}</a>` : `${esc(id)} <small>${t("removed")}</small>`}</li>`).join("")}</ul>
+        </section>
+      </div>
+      ${seriesTable(points, t("perDev"), allKeys("developers").filter((k) => !TEAM.slice(1).includes(k)), devValue, devLabel,
+        // The counts include apps that only have a testing release, so the list must show them too.
+        (k) => link({ dev: k === TEAM[0] ? TEAM.join(",") : k, testing: "1" }))}
+    </div>`;
   bindGrowth(points);
 }
 
