@@ -28,6 +28,7 @@ const UI = {
     altUrl: "Alternative URL, if the first one does not work:",
     copy: "Copy", copied: "Copied", minCore: "Needs core", sortLabel: "Sort", archived: "archived",
     footer: (d) => `Data crawled from GitHub on ${d}. Stars are the stars of each app's source repository.`,
+    statsNav: "Statistics", statsTitle: "Statistics", statsIntro: (d) => `How the catalog grew since ${d}, one point per day.`, variantsLabel: "variants", growth: "Apps in the catalog", perRepo: "Per repository", perDev: "Per developer", arrivals: "New apps", last30: "30 days", trend: "Trend", inDays: (n) => `${n} in 30 days`, removed: "removed", community: "community", statsError: "Could not load stats.json",
   },
   fr: {
     search: "Chercher une app, un développeur, une catégorie…",
@@ -56,6 +57,7 @@ const UI = {
     altUrl: "URL alternative, si la première ne fonctionne pas :",
     copy: "Copier", copied: "Copié", minCore: "Core requis", sortLabel: "Trier", archived: "archivé",
     footer: (d) => `Données collectées sur GitHub le ${d}. Les étoiles sont celles du dépôt de code de chaque app.`,
+    statsNav: "Statistiques", statsTitle: "Statistiques", statsIntro: (d) => `L'évolution du catalogue depuis le ${d}, un point par jour.`, variantsLabel: "variantes", growth: "Apps dans le catalogue", perRepo: "Par dépôt", perDev: "Par développeur", arrivals: "Nouvelles apps", last30: "30 jours", trend: "Tendance", inDays: (n) => `${n} en 30 jours`, removed: "retirée", community: "communauté", statsError: "Impossible de charger stats.json",
   },
   it: {
     search: "Cerca app, sviluppatori, categorie…",
@@ -84,6 +86,7 @@ const UI = {
     altUrl: "URL alternativo, se il primo non funziona:",
     copy: "Copia", copied: "Copiato", minCore: "Core richiesto", sortLabel: "Ordina",
     footer: (d) => `Dati raccolti da GitHub il ${d}. Le stelle sono quelle del repository sorgente di ogni app.`,
+    statsNav: "Statistiche", statsTitle: "Statistiche", statsIntro: (d) => `Come è cresciuto il catalogo dal ${d}, un punto al giorno.`, variantsLabel: "varianti", growth: "App nel catalogo", perRepo: "Per repository", perDev: "Per sviluppatore", arrivals: "Nuove app", last30: "30 giorni", trend: "Andamento", inDays: (n) => `${n} in 30 giorni`, removed: "rimossa", community: "community", statsError: "Impossibile caricare stats.json",
   },
   de: {
     search: "Apps, Entwickler, Kategorien suchen…",
@@ -112,6 +115,7 @@ const UI = {
     altUrl: "Alternative URL, falls die erste nicht funktioniert:",
     copy: "Kopieren", copied: "Kopiert", minCore: "Benötigt Core", sortLabel: "Sortieren",
     footer: (d) => `Daten am ${d} von GitHub gesammelt. Die Sterne sind die des Quell-Repositorys jeder App.`,
+    statsNav: "Statistiken", statsTitle: "Statistiken", statsIntro: (d) => `Wie der Katalog seit dem ${d} gewachsen ist, ein Punkt pro Tag.`, variantsLabel: "Varianten", growth: "Apps im Katalog", perRepo: "Pro Repository", perDev: "Pro Entwickler", arrivals: "Neue Apps", last30: "30 Tage", trend: "Verlauf", inDays: (n) => `${n} in 30 Tagen`, removed: "entfernt", community: "Community", statsError: "stats.json konnte nicht geladen werden",
   },
   es: {
     search: "Buscar apps, desarrolladores, categorías…",
@@ -140,6 +144,7 @@ const UI = {
     altUrl: "URL alternativa, si la primera no funciona:",
     copy: "Copiar", copied: "Copiado", minCore: "Requiere core", sortLabel: "Ordenar",
     footer: (d) => `Datos recopilados de GitHub el ${d}. Las estrellas son las del repositorio de código de cada app.`,
+    statsNav: "Estadísticas", statsTitle: "Estadísticas", statsIntro: (d) => `Cómo creció el catálogo desde el ${d}, un punto por día.`, variantsLabel: "variantes", growth: "Apps en el catálogo", perRepo: "Por repositorio", perDev: "Por desarrollador", arrivals: "Apps nuevas", last30: "30 días", trend: "Tendencia", inDays: (n) => `${n} en 30 días`, removed: "retirada", community: "comunidad", statsError: "No se pudo cargar stats.json",
   },
 };
 
@@ -324,8 +329,10 @@ function render() {
   if (path.startsWith("/app/")) renderApp(decodeURIComponent(path.slice(5)));
   else if (path === "/apps") renderBrowse(q);
   else if (path === "/repos") renderRepos();
+  else if (path === "/stats") renderStats();
   else renderHome();
-  document.title = path.startsWith("/app/") ? `${$("h1")?.textContent} · NS8 App Index` : "NS8 App Index";
+  document.title = path.startsWith("/app/") ? `${$("h1")?.textContent} · NS8 App Index`
+    : path === "/stats" ? `${t("statsTitle")} · NS8 App Index` : "NS8 App Index";
 }
 
 /* Views */
@@ -609,6 +616,163 @@ function renderApp(id) {
     </div>`;
 }
 
+/* Statistics */
+
+const DAY = 86400000;
+
+function shortDate(date, withYear = false) {
+  const opts = { day: "numeric", month: "short", ...(withYear && { year: "numeric" }), timeZone: "UTC" };
+  return new Intl.DateTimeFormat(state.lang, opts).format(new Date(date));
+}
+
+// The point a month before the last one, or the first point when the history is shorter.
+function monthAgo(points) {
+  const limit = new Date(points.at(-1).date) - 30 * DAY;
+  return [...points].reverse().find((p) => new Date(p.date) <= limit) || points[0];
+}
+
+function signed(n) {
+  return n > 0 ? `+${n}` : n < 0 ? `−${-n}` : "0";
+}
+
+function sparkline(values) {
+  const w = 120, h = 28, max = Math.max(...values.filter((v) => v != null), 1);
+  const x = (i) => (values.length > 1 ? (i / (values.length - 1)) * w : w);
+  const y = (v) => h - 2 - (v / max) * (h - 4);
+  // A day without the series breaks the line, so a forge that was down is not drawn as zero.
+  const path = values.map((v, i) => (v == null ? "" : `${i && values[i - 1] != null ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`)).join("");
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${path}"/></svg>`;
+}
+
+function growthChart(points) {
+  const W = 800, H = 240, pad = { l: 40, r: 12, t: 12, b: 26 };
+  const t0 = +new Date(points[0].date), t1 = +new Date(points.at(-1).date) || t0 + DAY;
+  const vals = points.map((p) => p.apps);
+  // Round the scale to tens so the growth is readable; a zero baseline would flatten it.
+  const lo = Math.floor(Math.min(...vals) * 0.9 / 10) * 10, hi = Math.ceil(Math.max(...vals) * 1.05 / 10) * 10;
+  const x = (d) => pad.l + ((new Date(d) - t0) / Math.max(t1 - t0, 1)) * (W - pad.l - pad.r);
+  const y = (v) => H - pad.b - ((v - lo) / (hi - lo)) * (H - pad.t - pad.b);
+  const step = Math.max(10, Math.ceil((hi - lo) / 4 / 10) * 10);
+  const grid = [];
+  for (let v = lo; v <= hi; v += step) {
+    grid.push(`<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(v)}" y2="${y(v)}"/><text class="ytick" x="${pad.l - 6}" y="${y(v) + 4}">${v}</text>`);
+  }
+  const months = [];
+  for (let d = new Date(t0); d <= t1; d.setUTCDate(d.getUTCDate() + 1)) {
+    if (d.getUTCDate() === 1) {
+      const label = new Intl.DateTimeFormat(state.lang, { month: "short", timeZone: "UTC" }).format(d);
+      months.push(`<text class="xtick" x="${x(d)}" y="${H - 6}">${label}</text>`);
+    }
+  }
+  const line = points.map((p, i) => `${i ? "L" : "M"}${x(p.date).toFixed(1)},${y(p.apps).toFixed(1)}`).join("");
+  return `<div class="chart" id="growth">
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("growth"))}">
+      <g class="grid">${grid.join("")}</g>${months.join("")}
+      <path class="line" d="${line}"/>
+      <line class="cross" y1="${pad.t}" y2="${H - pad.b}" visibility="hidden"/>
+      <circle class="dot" r="4" visibility="hidden"/>
+      <rect class="hit" x="${pad.l}" y="0" width="${W - pad.l - pad.r}" height="${H}"/>
+    </svg>
+    <div class="chart-tip" hidden></div>
+  </div>`;
+}
+
+function bindGrowth(points) {
+  const box = $("#growth"), svg = $("svg", box), tip = $(".chart-tip", box);
+  const cross = $(".cross", svg), dot = $(".dot", svg), path = $(".line", svg);
+  const coords = path.getAttribute("d").slice(1).split(/L/).map((c) => c.split(",").map(Number));
+  const show = (e) => {
+    const pt = svg.createSVGPoint();
+    pt.x = e.clientX; pt.y = e.clientY;
+    const { x } = pt.matrixTransform(svg.getScreenCTM().inverse());
+    let i = 0;
+    coords.forEach(([cx], j) => { if (Math.abs(cx - x) < Math.abs(coords[i][0] - x)) i = j; });
+    const [cx, cy] = coords[i], p = points[i];
+    cross.setAttribute("x1", cx); cross.setAttribute("x2", cx); dot.setAttribute("cx", cx); dot.setAttribute("cy", cy);
+    cross.setAttribute("visibility", "visible"); dot.setAttribute("visibility", "visible");
+    tip.innerHTML = `<b>${shortDate(p.date, true)}</b><span>${p.apps} ${t("apps")}</span>
+      <span>${p.official} ${t("officialBadge").toLowerCase()} · ${p.community} ${t("community")}</span>`;
+    tip.hidden = false;
+    const scale = box.clientWidth / svg.viewBox.baseVal.width;
+    tip.style.left = `${Math.min(cx * scale + 12, box.clientWidth - tip.offsetWidth)}px`;
+    tip.style.top = `${Math.max(cy * scale - tip.offsetHeight - 10, 0)}px`;
+  };
+  const hide = () => { tip.hidden = true; cross.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); };
+  const hit = $(".hit", svg);
+  hit.addEventListener("pointermove", show);
+  hit.addEventListener("pointerleave", hide);
+}
+
+function seriesTable(points, title, keys, valueOf, labelFn, hrefFn) {
+  const base = monthAgo(points), last = points.at(-1);
+  const rows = keys.map((k) => ({ k, now: valueOf(last, k) ?? 0, before: valueOf(base, k) ?? 0 }))
+    .filter((r) => r.now || r.before)
+    .sort((a, b) => b.now - a.now || String(a.k).localeCompare(b.k));
+  return `<section class="section">
+    <div class="section-head"><h2>${title}</h2></div>
+    <table class="stat-table">
+      <thead><tr><th></th><th>${t("apps")}</th><th>${t("last30")}</th><th class="col-trend">${t("trend")}</th></tr></thead>
+      <tbody>${rows.map((r) => `<tr>
+        <td><a href="${hrefFn(r.k)}">${esc(labelFn(r.k))}</a></td>
+        <td class="num">${r.now}</td>
+        <td class="num delta">${signed(r.now - r.before)}</td>
+        <td class="col-trend">${sparkline(points.map((p) => valueOf(p, r.k)))}</td></tr>`).join("")}</tbody>
+    </table></section>`;
+}
+
+async function renderStats() {
+  if (!state.stats) {
+    try {
+      const res = await fetch("stats.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error(res.status);
+      state.stats = await res.json();
+    } catch (err) {
+      $("#view").innerHTML = `<div class="empty">${t("statsError")}: ${esc(err.message)}</div>`;
+      return;
+    }
+    // The user may have left the page while the file was loading.
+    if (parseHash().path !== "/stats") return;
+  }
+  const { points, first_seen } = state.stats;
+  const last = points.at(-1), base = monthAgo(points);
+  const devCount = (p) => Object.keys(p.developers).length;
+  const forgeCount = (p) => Object.keys(p.forges).length;
+  const kpi = (n, before, label) => `<div class="stat"><b>${n}</b><span>${label}</span>
+    <small>${esc(t("inDays")(signed(n - before)))}</small></div>`;
+
+  const allKeys = (field) => [...new Set(points.flatMap((p) => Object.keys(p[field])))];
+  const known = new Set(state.catalog.apps.map((a) => a.id));
+  // Apps present on the first day were already there before the history starts, they did not arrive.
+  const arrivals = Object.entries(first_seen).filter(([, d]) => d > points[0].date)
+    .sort((a, b) => b[1].localeCompare(a[1]) || a[0].localeCompare(b[0])).slice(0, 12);
+
+  $("#view").innerHTML = `
+    <section class="hero">
+      <h1>${t("statsTitle")}</h1>
+      <p>${esc(t("statsIntro")(shortDate(points[0].date, true)))}</p>
+      <div class="stats">
+        ${kpi(last.apps, base.apps, t("apps"))}
+        ${kpi(last.variants, base.variants, t("variantsLabel"))}
+        ${kpi(devCount(last), devCount(base), t("developers"))}
+        ${kpi(forgeCount(last), forgeCount(base), t("repositories"))}
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-head"><h2>${t("growth")}</h2></div>
+      ${growthChart(points)}
+    </section>
+    <div class="stats-cols">
+      ${seriesTable(points, t("perRepo"), allKeys("forges"), (p, k) => p.forges[k]?.primary, repoLabel, (k) => link({ repo: k }))}
+      ${seriesTable(points, t("perDev"), allKeys("developers"), (p, k) => p.developers[k], (k) => k, (k) => link({ q: k }))}
+    </div>
+    <section class="section">
+      <div class="section-head"><h2>${t("arrivals")}</h2></div>
+      <ul class="arrivals">${arrivals.map(([id, d]) => `<li><span>${shortDate(d)}</span>
+        ${known.has(id) ? `<a href="#/app/${encodeURIComponent(id)}">${esc(id)}</a>` : `${esc(id)} <small>${t("removed")}</small>`}</li>`).join("")}</ul>
+    </section>`;
+  bindGrowth(points);
+}
+
 /* Startup */
 
 function setLang(lang) {
@@ -616,6 +780,7 @@ function setLang(lang) {
   document.documentElement.lang = lang;
   $("#lang").value = lang;
   $("#search").placeholder = t("search");
+  $("#nav-stats").textContent = t("statsNav");
   try { localStorage.setItem("lang", lang); } catch (e) { /* private mode */ }
 }
 
