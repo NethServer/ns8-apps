@@ -42,7 +42,8 @@ jobs:
             git checkout -- docs/catalog.json
             exit 0
           fi
-          git add docs/catalog.json
+          python crawler/stats.py
+          git add docs/catalog.json docs/stats.json
           git commit -m "chore(catalog): update app catalog"
           # main may have moved during the crawl; keep this run's catalog on top of it.
           git pull --rebase -X theirs origin main

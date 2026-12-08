@@ -160,3 +160,5 @@ python -m http.server -d docs
 `--cache` stores HTTP answers in `.cache/`, so a rerun is fast. Delete that folder to fetch fresh data. A topic you just added is seen only without the cache.
 
 The GitHub Action in `.github/workflows/crawl.yml` runs the crawler four times a day, at 00:55, 06:55, 12:55 and 18:55 UTC. That is half an hour after the forges rebuild their `repodata.json`. It commits `docs/catalog.json` when it changes and deploys `docs/` to GitHub Pages.
+
+When the catalog changes, `crawler/stats.py` also adds the day to `docs/stats.json`. That file holds one point per day: app and variant counts, counts per forge and per developer, and the first day each app was seen. Per forge, `total` counts every app it serves, `own` leaves out apps it only republishes from another developer, and `primary` matches the count shown on the site, where an app sits under its first forge only. To rebuild the file from the git history of `docs/catalog.json`, run `python crawler/stats.py --backfill`.
