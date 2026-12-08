@@ -900,7 +900,14 @@ async function init() {
     btn.textContent = t("copied");
     setTimeout(() => (btn.textContent = t("copy")), 1500);
   });
-  window.addEventListener("hashchange", render);
+  let lastPath = parseHash().path;
+window.addEventListener("hashchange", () => {
+  const { path } = parseHash();
+  // Hash links keep the scroll position; start a new page at the top, but not a filter change on the same page.
+  if (path !== lastPath) window.scrollTo(0, 0);
+  lastPath = path;
+  render();
+});
   render();
 }
 
