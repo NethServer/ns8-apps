@@ -172,6 +172,7 @@ def make_variant(meta, *, app_id, forge, kind, versions, asset_base=None, code_u
         "stars": None,
         "pushed_at": None,
         "archived": False,
+        "owner_type": None,
     }
 
 

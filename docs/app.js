@@ -28,6 +28,7 @@ const UI = {
     altUrl: "Alternative URL, if the first one does not work:",
     copy: "Copy", copied: "Copied", minCore: "Needs core", sortLabel: "Sort", archived: "archived",
     footer: (d) => `Data crawled from GitHub on ${d}. Stars are the stars of each app's source repository.`,
+    rangeAll: "All", lastDays: (n) => `${n} days`, perDay: "one point per day", modulesCount: (n) => `${n} module${n > 1 ? "s" : ""}`, teamName: "NethServer team", orgBadge: "organization", statsNav: "Statistics", catalogNav: "Catalog", statsTitle: "Statistics", statsIntro: (d) => `How the catalog grew since ${d}, one point per day.`, modules: "modules", distinctApps: "distinct apps", growth: "Modules in the catalog", perSource: "Where modules are published", srcCommunity: "Community repositories", perDev: "Per developer", arrivals: "New modules", trend: "Trend", inDays: (n, d) => `${n} in ${d} days`, removed: "removed", statsError: "Could not load stats.json",
   },
   fr: {
     search: "Chercher une app, un développeur, une catégorie…",
@@ -56,6 +57,7 @@ const UI = {
     altUrl: "URL alternative, si la première ne fonctionne pas :",
     copy: "Copier", copied: "Copié", minCore: "Core requis", sortLabel: "Trier", archived: "archivé",
     footer: (d) => `Données collectées sur GitHub le ${d}. Les étoiles sont celles du dépôt de code de chaque app.`,
+    rangeAll: "Tout", lastDays: (n) => `${n} jours`, perDay: "un point par jour", modulesCount: (n) => `${n} module${n > 1 ? "s" : ""}`, teamName: "Équipe NethServer", orgBadge: "organisation", statsNav: "Statistiques", catalogNav: "Catalogue", statsTitle: "Statistiques", statsIntro: (d) => `L'évolution du catalogue depuis le ${d}, un point par jour.`, modules: "modules", distinctApps: "apps distinctes", growth: "Modules dans le catalogue", perSource: "Où les modules sont publiés", srcCommunity: "Dépôts communautaires", perDev: "Par développeur", arrivals: "Nouveaux modules", trend: "Tendance", inDays: (n, d) => `${n} en ${d} jours`, removed: "retirée", statsError: "Impossible de charger stats.json",
   },
   it: {
     search: "Cerca app, sviluppatori, categorie…",
@@ -84,6 +86,7 @@ const UI = {
     altUrl: "URL alternativo, se il primo non funziona:",
     copy: "Copia", copied: "Copiato", minCore: "Core richiesto", sortLabel: "Ordina",
     footer: (d) => `Dati raccolti da GitHub il ${d}. Le stelle sono quelle del repository sorgente di ogni app.`,
+    rangeAll: "Tutto", lastDays: (n) => `${n} giorni`, perDay: "un punto al giorno", modulesCount: (n) => `${n} modul${n > 1 ? "i" : "o"}`, teamName: "Team NethServer", orgBadge: "organizzazione", statsNav: "Statistiche", catalogNav: "Catalogo", statsTitle: "Statistiche", statsIntro: (d) => `Come è cresciuto il catalogo dal ${d}, un punto al giorno.`, modules: "moduli", distinctApps: "app distinte", growth: "Moduli nel catalogo", perSource: "Dove sono pubblicati i moduli", srcCommunity: "Repository della community", perDev: "Per sviluppatore", arrivals: "Nuovi moduli", trend: "Andamento", inDays: (n, d) => `${n} in ${d} giorni`, removed: "rimossa", statsError: "Impossibile caricare stats.json",
   },
   de: {
     search: "Apps, Entwickler, Kategorien suchen…",
@@ -112,6 +115,7 @@ const UI = {
     altUrl: "Alternative URL, falls die erste nicht funktioniert:",
     copy: "Kopieren", copied: "Kopiert", minCore: "Benötigt Core", sortLabel: "Sortieren",
     footer: (d) => `Daten am ${d} von GitHub gesammelt. Die Sterne sind die des Quell-Repositorys jeder App.`,
+    rangeAll: "Alle", lastDays: (n) => `${n} Tage`, perDay: "ein Punkt pro Tag", modulesCount: (n) => `${n} Modul${n > 1 ? "e" : ""}`, teamName: "NethServer-Team", orgBadge: "Organisation", statsNav: "Statistiken", catalogNav: "Katalog", statsTitle: "Statistiken", statsIntro: (d) => `Wie der Katalog seit dem ${d} gewachsen ist, ein Punkt pro Tag.`, modules: "Module", distinctApps: "verschiedene Apps", growth: "Module im Katalog", perSource: "Wo die Module veröffentlicht werden", srcCommunity: "Community-Repositorys", perDev: "Pro Entwickler", arrivals: "Neue Module", trend: "Verlauf", inDays: (n, d) => `${n} in ${d} Tagen`, removed: "entfernt", statsError: "stats.json konnte nicht geladen werden",
   },
   es: {
     search: "Buscar apps, desarrolladores, categorías…",
@@ -140,6 +144,7 @@ const UI = {
     altUrl: "URL alternativa, si la primera no funciona:",
     copy: "Copiar", copied: "Copiado", minCore: "Requiere core", sortLabel: "Ordenar",
     footer: (d) => `Datos recopilados de GitHub el ${d}. Las estrellas son las del repositorio de código de cada app.`,
+    rangeAll: "Todo", lastDays: (n) => `${n} días`, perDay: "un punto por día", modulesCount: (n) => `${n} módulo${n > 1 ? "s" : ""}`, teamName: "Equipo NethServer", orgBadge: "organización", statsNav: "Estadísticas", catalogNav: "Catálogo", statsTitle: "Estadísticas", statsIntro: (d) => `Cómo creció el catálogo desde el ${d}, un punto por día.`, modules: "módulos", distinctApps: "apps distintas", growth: "Módulos en el catálogo", perSource: "Dónde se publican los módulos", srcCommunity: "Repositorios de la comunidad", perDev: "Por desarrollador", arrivals: "Módulos nuevos", trend: "Tendencia", inDays: (n, d) => `${n} en ${d} días`, removed: "retirada", statsError: "No se pudo cargar stats.json",
   },
 };
 
@@ -284,6 +289,7 @@ function filterApps(q) {
     words.every((w) => searchText(app).includes(w)) &&
     (!q.cat || app.categories.includes(q.cat)) &&
     (!q.repo || app.variants.some((v) => repoOf(v) === q.repo)) &&
+    (!q.dev || app.variants.some((v) => q.dev.split(",").includes(v.developer))) &&
     (!q.official || app.official) &&
     (q.testing || app.variants.some((v) => v.stable) || !app.variants.some((v) => v.testing))
   );
@@ -299,7 +305,7 @@ function sortApps(apps, by) {
   return [...apps].sort(cmp);
 }
 
-/* Routing: #/, #/apps?cat=office&repo=stephdl, #/app/<id>, #/repos */
+/* Routing: #/, #/apps?cat=office&repo=stephdl&dev=stephdl, #/app/<id>, #/repos, #/stats */
 
 function parseHash() {
   const [path, query = ""] = location.hash.replace(/^#/, "").split("?");
@@ -320,12 +326,18 @@ function renderFooter() {
 function render() {
   const { path, q } = parseHash();
   renderFooter();
+  $("#nav-stats").toggleAttribute("aria-current", path === "/stats");
+  $("#nav-apps").toggleAttribute("aria-current", path !== "/stats");
   $("#search").value = q.q || "";
   if (path.startsWith("/app/")) renderApp(decodeURIComponent(path.slice(5)));
   else if (path === "/apps") renderBrowse(q);
   else if (path === "/repos") renderRepos();
+  else if (path === "/stats") renderStats().catch((err) => {
+    $("#view").innerHTML = `<div class="empty">${t("statsError")}: ${esc(err.message)}</div>`;
+  });
   else renderHome();
-  document.title = path.startsWith("/app/") ? `${$("h1")?.textContent} · NS8 App Index` : "NS8 App Index";
+  document.title = path.startsWith("/app/") ? `${$("h1")?.textContent} · NS8 App Index`
+    : path === "/stats" ? `${t("statsTitle")} · NS8 App Index` : "NS8 App Index";
 }
 
 /* Views */
@@ -420,6 +432,7 @@ function renderBrowse(q) {
   const without = (key) => filterApps({ ...q, [key]: "" });
   const chips = [
     q.q && `“${esc(q.q)}”`, q.cat && catName(q.cat), q.repo && repoLabel(q.repo),
+    q.dev && esc(q.dev === TEAM.join(",") ? t("teamName") : q.dev),
   ].filter(Boolean);
 
   const wide = matchMedia("(min-width: 901px)").matches;
@@ -609,6 +622,242 @@ function renderApp(id) {
     </div>`;
 }
 
+/* Statistics */
+
+const DAY = 86400000;
+
+function shortDate(date, withYear = false) {
+  const opts = { day: "numeric", month: "short", ...(withYear && { year: "numeric" }), timeZone: "UTC" };
+  return new Intl.DateTimeFormat(state.lang, opts).format(new Date(date));
+}
+
+// The point a month before the last one, or the first point when the history is shorter.
+// Days covered by the 30-day deltas; shorter while the history is young.
+function deltaDays(points) {
+  return Math.round((new Date(points.at(-1).date) - new Date(monthAgo(points).date)) / DAY);
+}
+
+function monthAgo(points) {
+  const limit = new Date(points.at(-1).date) - 30 * DAY;
+  return [...points].reverse().find((p) => new Date(p.date) <= limit) || points[0];
+}
+
+function signed(n) {
+  return n > 0 ? `+${n}` : n < 0 ? `−${-n}` : "0";
+}
+
+function sparkline(values) {
+  const w = 120, h = 28, max = Math.max(...values.filter((v) => v != null), 1);
+  const x = (i) => (values.length > 1 ? (i / (values.length - 1)) * w : w);
+  const y = (v) => h - 2 - (v / max) * (h - 4);
+  // A day without the series breaks the line, so a forge that was down is not drawn as zero.
+  const path = values.map((v, i) => (v == null ? "" : `${i && values[i - 1] != null ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`)).join("");
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}" aria-hidden="true"><path d="${path}"/></svg>`;
+}
+
+function growthChart(points) {
+  const W = 800, H = 240, pad = { l: 40, r: 12, t: 12, b: 26 };
+  const t0 = +new Date(points[0].date), t1 = +new Date(points.at(-1).date) || t0 + DAY;
+  const vals = points.map((p) => p.variants);
+  // Round the scale to tens so the growth is readable; a zero baseline would flatten it.
+  const lo = Math.floor(Math.min(...vals) * 0.9 / 10) * 10, hi = Math.ceil(Math.max(...vals) * 1.05 / 10) * 10;
+  const x = (d) => pad.l + ((new Date(d) - t0) / Math.max(t1 - t0, 1)) * (W - pad.l - pad.r);
+  const y = (v) => H - pad.b - ((v - lo) / (hi - lo)) * (H - pad.t - pad.b);
+  const step = Math.max(10, Math.ceil((hi - lo) / 4 / 10) * 10);
+  const grid = [];
+  for (let v = lo; v <= hi; v += step) {
+    grid.push(`<line x1="${pad.l}" x2="${W - pad.r}" y1="${y(v)}" y2="${y(v)}"/><text class="ytick" x="${pad.l - 6}" y="${y(v) + 4}">${v}</text>`);
+  }
+  // Weekly ticks while they stay readable, monthly ones for a longer history.
+  const weekly = t1 - t0 <= 120 * DAY;
+  const months = [];
+  for (let d = new Date(t0); d <= t1; d.setUTCDate(d.getUTCDate() + 1)) {
+    if (weekly ? d.getUTCDay() === 1 : d.getUTCDate() === 1) {
+      const label = weekly ? shortDate(d) : new Intl.DateTimeFormat(state.lang, { month: "short", timeZone: "UTC" }).format(d);
+      months.push(`<line class="xmark" x1="${x(d)}" x2="${x(d)}" y1="${H - pad.b}" y2="${H - pad.b + 4}"/><text class="xtick" x="${x(d)}" y="${H - 6}">${label}</text>`);
+    }
+  }
+  const line = points.map((p, i) => `${i ? "L" : "M"}${x(p.date).toFixed(1)},${y(p.variants).toFixed(1)}`).join("");
+  return `<div class="chart" id="growth">
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("growth"))}">
+      <g class="grid">${grid.join("")}</g>${months.join("")}
+      <path class="line" d="${line}"/>
+      <line class="cross" y1="${pad.t}" y2="${H - pad.b}" visibility="hidden"/>
+      <circle class="dot" r="4" visibility="hidden"/>
+      <rect class="hit" x="${pad.l}" y="0" width="${W - pad.l - pad.r}" height="${H}"/>
+    </svg>
+    <div class="chart-tip" hidden></div>
+  </div>`;
+}
+
+const RANGES = [30, 90, 0];
+
+function drawGrowth(all, bySource) {
+  const span = (new Date(all.at(-1).date) - new Date(all[0].date)) / DAY;
+  const range = state.range ?? 0;
+  const start = range ? new Date(new Date(all.at(-1).date) - range * DAY).toISOString().slice(0, 10) : all[0].date;
+  const points = all.filter((p) => p.date >= start);
+  // A range at least as long as the history would show the same chart as "all".
+  $("#growth-range").innerHTML = RANGES.map((r) => `<button type="button" data-range="${r}"
+    ${r === range ? 'aria-pressed="true"' : ""} ${r && r >= span ? "disabled" : ""}>${r ? t("lastDays")(r) : t("rangeAll")}</button>`).join("");
+  $("#growth-period").textContent = `${shortDate(points[0].date, true)} → ${shortDate(points.at(-1).date, true)} · ${t("perDay")}`;
+  $("#growth-wrap").innerHTML = growthChart(points);
+  bindGrowth(points, bySource);
+  $("#growth-range").onclick = (e) => {
+    const btn = e.target.closest("button[data-range]");
+    if (!btn || btn.disabled) return;
+    state.range = Number(btn.dataset.range);
+    drawGrowth(all, bySource);
+  };
+}
+
+function bindGrowth(points, bySource) {
+  const box = $("#growth"), svg = $("svg", box), tip = $(".chart-tip", box);
+  const cross = $(".cross", svg), dot = $(".dot", svg), path = $(".line", svg);
+  const coords = path.getAttribute("d").slice(1).split(/L/).map((c) => c.split(",").map(Number));
+  const show = (e) => {
+    const pt = svg.createSVGPoint();
+    pt.x = e.clientX; pt.y = e.clientY;
+    const { x } = pt.matrixTransform(svg.getScreenCTM().inverse());
+    let i = 0;
+    coords.forEach(([cx], j) => { if (Math.abs(cx - x) < Math.abs(coords[i][0] - x)) i = j; });
+    const [cx, cy] = coords[i], p = points[i];
+    cross.setAttribute("x1", cx); cross.setAttribute("x2", cx); dot.setAttribute("cx", cx); dot.setAttribute("cy", cy);
+    cross.setAttribute("visibility", "visible"); dot.setAttribute("visibility", "visible");
+    tip.innerHTML = `<b>${shortDate(p.date, true)}</b><span>${t("modulesCount")(p.variants)}</span>
+      <span>${bySource(p, "official")} NethServer · ${bySource(p, "nethforge")} NethForge · ${bySource(p, "community")} ${t("srcCommunity").toLowerCase()}</span>`;
+    tip.hidden = false;
+    const scale = box.clientWidth / svg.viewBox.baseVal.width;
+    tip.style.left = `${Math.max(0, Math.min(cx * scale + 12, box.clientWidth - tip.offsetWidth))}px`;
+    tip.style.top = `${Math.max(cy * scale - tip.offsetHeight - 10, 0)}px`;
+  };
+  const hide = () => { tip.hidden = true; cross.setAttribute("visibility", "hidden"); dot.setAttribute("visibility", "hidden"); };
+  const hit = $(".hit", svg);
+  hit.addEventListener("pointermove", show);
+  hit.addEventListener("pointerleave", hide);
+}
+
+// NethServer and nethesis are the same team under two GitHub organizations.
+const TEAM = ["NethServer", "nethesis"];
+
+function seriesTable(points, title, keys, valueOf, labelFn, hrefFn) {
+  const base = monthAgo(points), last = points.at(-1);
+  const rows = keys.map((k) => ({ k, now: valueOf(last, k) ?? 0, before: valueOf(base, k) ?? 0 }))
+    .filter((r) => r.now || r.before)
+    .sort((a, b) => b.now - a.now || String(a.k).localeCompare(b.k));
+  return `<section class="section">
+    <div class="section-head"><h2>${title}</h2></div>
+    <table class="stat-table">
+      <thead><tr><th></th><th>${t("modules")}</th><th>${t("lastDays")(deltaDays(points))}</th><th class="col-trend">${t("trend")}</th></tr></thead>
+      <tbody>${rows.map((r) => `<tr>
+        <td><a href="${hrefFn(r.k)}">${labelFn(r.k)}</a></td>
+        <td class="num">${r.now}</td>
+        <td class="num delta">${signed(r.now - r.before)}</td>
+        <td class="col-trend">${sparkline(points.map((p) => valueOf(p, r.k)))}</td></tr>`).join("")}</tbody>
+    </table></section>`;
+}
+
+// Map.groupBy and Object.groupBy are missing on Safari before 17.4.
+function groupBy(list, keyFn) {
+  return list.reduce((m, x) => m.set(keyFn(x), [...(m.get(keyFn(x)) || []), x]), new Map());
+}
+
+// A day with many arrivals is usually a new repository joining the catalog; fold it so it does not hide the rest.
+const FOLD = 6;
+
+function arrivalDays(days, byId) {
+  if (!days.size) return "—";
+  const moduleLink = (key) => {
+    const [dev, id] = key.split("/");
+    const app = byId.get(id), v = app?.variants.find((x) => (x.developer || "unknown") === dev);
+    if (!v) return `${esc(id)} <small>${t("removed")}</small>`;
+    // Name the developer when the app has several, so the new module is not mistaken for the existing one.
+    const who = app.variants.length > 1 ? ` <small>${esc(dev)}</small>` : "";
+    return `<a href="#/app/${encodeURIComponent(id)}">${esc(v.name)}</a>${who}`;
+  };
+  return [...days].sort((a, b) => b[0].localeCompare(a[0])).map(([d, list]) => {
+    const keys = list.map(([key]) => key).sort((a, b) => a.split("/")[1].localeCompare(b.split("/")[1]));
+    const devs = [...groupBy(keys, (key) => key.split("/")[0])]
+      .sort((a, b) => b[1].length - a[1].length).map(([dev, l]) => `${esc(dev)} ${l.length}`).join(", ");
+    const items = `<ul class="arrivals">${keys.map((key) => `<li>${moduleLink(key)}</li>`).join("")}</ul>`;
+    const day = `<span class="day">${shortDate(d)}</span>`;
+    return keys.length > FOLD
+      ? `<details class="arrival-day"><summary>${day}<b>${t("modulesCount")(keys.length)}</b><span class="devs">${devs}</span></summary>${items}</details>`
+      : `<div class="arrival-day">${day}${items}</div>`;
+  }).join("");
+}
+
+async function renderStats() {
+  if (!state.stats) {
+    try {
+      const res = await fetch("stats.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error(res.status);
+      state.stats = await res.json();
+    } catch (err) {
+      // The user may have left the page while the file was loading.
+      if (parseHash().path === "/stats") $("#view").innerHTML = `<div class="empty">${t("statsError")}: ${esc(err.message)}</div>`;
+      return;
+    }
+    if (parseHash().path !== "/stats") return;
+  }
+  const { points, first_seen } = state.stats;
+  const last = points.at(-1), base = monthAgo(points);
+  const devCount = (p) => Object.keys(p.developers).length;
+  const forgeCount = (p) => Object.keys(p.forges).length;
+  const kpi = (n, before, label) => `<div class="stat"><b>${n}</b><span>${label}</span>
+    <small>${esc(t("inDays")(signed(n - before), deltaDays(points)))}</small></div>`;
+
+  // Forges that left the catalog have no kind anymore; they were all community forges.
+  const kindOf = Object.fromEntries(state.catalog.forges.map((f) => [f.id, f.kind]));
+  const bySource = (p, kind) => Object.entries(p.forges)
+    .reduce((n, [id, f]) => n + ((kindOf[id] || "community") === kind ? f.primary : 0), 0);
+  const sourceLabel = (kind) => esc({ official: "NethServer", nethforge: "NethForge", community: t("srcCommunity") }[kind]);
+  const orgs = new Set(state.catalog.apps.flatMap((a) => a.variants)
+    .filter((v) => v.owner_type === "Organization").map((v) => v.developer));
+  const devValue = (p, k) => (k === TEAM[0] ? TEAM.reduce((n, d) => n + (p.developers[d] || 0), 0) || undefined : p.developers[k]);
+  const devLabel = (k) => {
+    const org = k === TEAM[0] || orgs.has(k);
+    return `${esc(k === TEAM[0] ? t("teamName") : k)}${org ? ` <span class="badge org">${t("orgBadge")}</span>` : ""}`;
+  };
+  const officialForge = state.catalog.forges.find((f) => f.kind === "official")?.id;
+  const sourceHref = (kind) => (kind === "community" ? "#/repos" : link({ repo: kind === "official" ? officialForge : "nethforge" }));
+  const allKeys = (field) => [...new Set(points.flatMap((p) => Object.keys(p[field])))];
+  const byId = new Map(state.catalog.apps.map((a) => [a.id, a]));
+  // Apps present on the first day were already there before the history starts, they did not arrive.
+  const arrivals = Object.entries(first_seen).filter(([, d]) => d > points[0].date && d > base.date);
+  const days = groupBy(arrivals, ([, d]) => d);
+
+  $("#view").innerHTML = `
+    <section class="hero">
+      <h1>${t("statsTitle")}</h1>
+      <p>${esc(t("statsIntro")(shortDate(points[0].date, true)))}</p>
+      <div class="stats">
+        ${kpi(last.variants, base.variants, t("modules"))}
+        ${kpi(last.apps, base.apps, t("distinctApps"))}
+        ${kpi(devCount(last), devCount(base), t("developers"))}
+        ${kpi(forgeCount(last), forgeCount(base), t("repositories"))}
+      </div>
+    </section>
+    <section class="section">
+      <div class="section-head"><h2>${t("growth")} <small id="growth-period"></small></h2>
+        <div class="range" id="growth-range" role="group"></div></div>
+      <div id="growth-wrap"></div>
+    </section>
+    <div class="stats-cols">
+      <div>
+        ${seriesTable(points, t("perSource"), ["official", "nethforge", "community"], bySource, sourceLabel, sourceHref)}
+        <section class="section">
+          <div class="section-head"><h2>${t("arrivals")} <small>${t("lastDays")(deltaDays(points))} · ${arrivals.length}</small></h2></div>
+          ${arrivalDays(days, byId)}
+        </section>
+      </div>
+      ${seriesTable(points, t("perDev"), allKeys("developers").filter((k) => !TEAM.slice(1).includes(k)), devValue, devLabel,
+        // The counts include apps that only have a testing release, so the list must show them too.
+        (k) => link({ dev: k === TEAM[0] ? TEAM.join(",") : k, testing: "1" }))}
+    </div>`;
+  drawGrowth(points, bySource);
+}
+
 /* Startup */
 
 function setLang(lang) {
@@ -616,6 +865,8 @@ function setLang(lang) {
   document.documentElement.lang = lang;
   $("#lang").value = lang;
   $("#search").placeholder = t("search");
+  $("#nav-apps").textContent = t("catalogNav");
+  $("#nav-stats span").textContent = t("statsNav");
   try { localStorage.setItem("lang", lang); } catch (e) { /* private mode */ }
 }
 
@@ -649,7 +900,14 @@ async function init() {
     btn.textContent = t("copied");
     setTimeout(() => (btn.textContent = t("copy")), 1500);
   });
-  window.addEventListener("hashchange", render);
+  let lastPath = parseHash().path;
+window.addEventListener("hashchange", () => {
+  const { path } = parseHash();
+  // Hash links keep the scroll position; start a new page at the top, but not a filter change on the same page.
+  if (path !== lastPath) window.scrollTo(0, 0);
+  lastPath = path;
+  render();
+});
   render();
 }
 
