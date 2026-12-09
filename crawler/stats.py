@@ -7,6 +7,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from model import version_key
+
 ROOT = Path(__file__).resolve().parent.parent
 CATALOG = ROOT / "docs" / "catalog.json"
 OUTPUT = ROOT / "docs" / "stats.json"
@@ -53,26 +55,36 @@ def snapshot(catalog):
 
 def releases(stats, catalog, date):
     """Count the tags first seen on this date, as [releases, testing releases] per developer."""
-    developers = {}
+    found = {}
     for app in catalog.get("apps") or []:
         for v in app.get("variants") or []:
             key = f'{v.get("developer") or "unknown"}/{app["id"]}'
             # A new module brings its whole tag history; that is an arrival, not a release.
             if not v.get("forges") or stats["first_seen"][key] >= date:
                 continue
+            tags = stats["tags"][key]
+            known = [version_key(t) for t, d in tags.items() if d < date]
             for t in v.get("versions") or []:
-                if stats["tags"][key].get(t["tag"]) == date:
-                    n = developers.setdefault(v.get("developer") or "unknown", [0, 0])
-                    n[0] += 1
-                    n[1] += bool(t.get("testing"))
+                # The catalog keeps only the newest tags, so an old one can come back into view;
+                # only a tag newer than all known ones is a release.
+                if tags.get(t["tag"]) == date and (not known or version_key(t["tag"]) > max(known)):
+                    # Keyed by module and tag, so two variants listing the same tag count it once.
+                    found[(key, t["tag"])] = bool(t.get("testing"))
+    developers = {}
+    for (key, _), testing in found.items():
+        n = developers.setdefault(key.split("/", 1)[0], [0, 0])
+        n[0] += 1
+        n[1] += testing
     return dict(sorted(developers.items(), key=lambda d: d[0].lower()))
 
 
 def merge(stats, catalog):
     point = snapshot(catalog)
     date = point["date"]
-    # Without a tag history, every existing tag would look new today.
-    counting = "tags" in stats and stats["points"] and date > stats["points"][0]["date"]
+    # The first day of tag tracking only records the existing tags, or all of them would look new.
+    # Later runs on that same day must not count them either.
+    counting = "tags_since" in stats and date > stats["tags_since"]
+    stats.setdefault("tags_since", date)
     stats.setdefault("tags", {})
     # Keyed by developer and app: the same software from a second developer is a new module.
     # The same tag on two forges is one release, so tags share that key.
@@ -122,6 +134,7 @@ def dump(stats):
             for k, v in sorted(stats.get("tags", {}).items())]
     return ("{\n"
             f' "generated_at": {json.dumps(stats["generated_at"])},\n'
+            f' "tags_since": {json.dumps(stats.get("tags_since"))},\n'
             ' "points": [\n  ' + ",\n  ".join(lines) + "\n ],\n"
             f' "first_seen": {json.dumps(dict(sorted(stats["first_seen"].items())), ensure_ascii=False, indent=1)},\n'
             ' "tags": {\n  ' + ",\n  ".join(tags) + "\n }\n"
