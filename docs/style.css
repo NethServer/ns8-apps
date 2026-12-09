@@ -225,6 +225,8 @@ pre {
 .stat-table .num { text-align: right; font-variant-numeric: tabular-nums; }
 .stat-table .delta { color: var(--text-dim); }
 .stat-table .col-trend { text-align: right; }
+/* Separates the module columns from the release ones. */
+.stat-table .group { border-left: 1px solid var(--border); }
 .spark { width: 120px; height: 28px; display: block; margin-left: auto; }
 .spark path { fill: none; stroke: var(--accent); stroke-width: 1.5; }
 .section-head h2 small { margin-left: 8px; font-size: 13px; font-weight: 400; color: var(--text-faint); }
@@ -260,7 +262,7 @@ details.arrival-day .arrivals { margin: 8px 0 4px 68px; }
   .search { order: 3; flex-basis: 100%; max-width: none; }
   main { padding: 16px; }
   .hero h1 { font-size: 24px; }
-  .col-trend { display: none; }
+  .col-trend, .stat-table .col-wide { display: none; }
 }
 
 .steps { margin: 0; padding-left: 20px; color: var(--text-dim); display: grid; gap: 8px; }
