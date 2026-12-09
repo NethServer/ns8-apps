@@ -216,7 +216,10 @@ pre {
   border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text-dim); }
 .chart-tip[hidden] { display: none; }
 .chart-tip b { color: var(--text); }
-.stats-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+/* The growth chart takes the room it needs; the short sources table fills the space beside it. */
+.stats-top { display: grid; grid-template-columns: 2fr 1fr; gap: 0 32px; align-items: start; }
+/* The chart beside it already draws the trend, and the column would cut the source names. */
+.stats-top .col-trend { display: none; }
 .stat-table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .stat-table th { text-align: right; white-space: nowrap; text-transform: capitalize; font-weight: 500; font-size: 12px; color: var(--text-faint); padding: 0 8px 6px; }
 .stat-table td { padding: 6px 8px; border-top: 1px solid var(--border); }
@@ -244,7 +247,7 @@ details.arrival-day .arrivals { margin: 8px 0 4px 68px; }
 .arrivals small { color: var(--text-faint); }
 
 @media (max-width: 900px) {
-  .stats-cols { grid-template-columns: 1fr; }
+  .stats-top { grid-template-columns: 1fr; }
   .browse { grid-template-columns: 1fr; }
   .filters-box { position: static; }
   .filters-box > summary { display: block; padding: 8px 14px; border: 1px solid var(--border); border-radius: 8px;

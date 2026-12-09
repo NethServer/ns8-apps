@@ -885,21 +885,21 @@ async function renderStats() {
           <small>${esc(t("lastDays")(deltaDays(points)))}</small></div>
       </div>
     </section>
-    <section class="section">
-      <div class="section-head"><h2>${t("growth")} <small id="growth-period"></small></h2>
-        <div class="range" id="growth-range" role="group"></div></div>
-      <div id="growth-wrap"></div>
-    </section>
-    <div class="stats-cols">
-      ${seriesTable(points, t("perSource"), ["official", "nethforge", "community"], bySource, sourceLabel, sourceHref)}
+    <div class="stats-top">
       <section class="section">
-        <div class="section-head"><h2>${t("arrivals")} <small>${t("lastDays")(deltaDays(points))} · ${arrivals.length}</small></h2></div>
-        ${arrivalDays(days, byId)}
+        <div class="section-head"><h2>${t("growth")} <small id="growth-period"></small></h2>
+          <div class="range" id="growth-range" role="group"></div></div>
+        <div id="growth-wrap"></div>
       </section>
+      ${seriesTable(points, t("perSource"), ["official", "nethforge", "community"], bySource, sourceLabel, sourceHref)}
     </div>
     ${devTable(points, devKeys, devValue, relOf, devLabel,
       // The counts include apps that only have a testing release, so the list must show them too.
-      (k) => link({ dev: k === TEAM[0] ? TEAM.join(",") : k, testing: "1" }))}`;
+      (k) => link({ dev: k === TEAM[0] ? TEAM.join(",") : k, testing: "1" }))}
+    <section class="section">
+      <div class="section-head"><h2>${t("arrivals")} <small>${t("lastDays")(deltaDays(points))} · ${arrivals.length}</small></h2></div>
+      ${arrivalDays(days, byId)}
+    </section>`;
   drawGrowth(points, bySource);
 }
 
