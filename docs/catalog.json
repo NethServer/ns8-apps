@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:17:06+00:00",
+ "generated_at": "2026-12-09T20:01:06+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -27,7 +27,7 @@
    "alt_url": null,
    "kind": "community",
    "repo": "BLS-ISP/ns8-nethforge",
-   "app_count": 11,
+   "app_count": 12,
    "homepage": "https://github.com/BLS-ISP/ns8-nethforge"
   },
   {
@@ -77,7 +77,7 @@
    "alt_url": "https://raw.githubusercontent.com/geniusdynamics/ns8-genforge/repomd/ns8/updates/",
    "kind": "community",
    "repo": "geniusdynamics/ns8-genforge",
-   "app_count": 110,
+   "app_count": 111,
    "homepage": "https://forge.genius.ke/"
   },
   {
@@ -211,7 +211,7 @@
      },
      "source": "ghcr.io/geniusdynamics/2fauth",
      "stars": 0,
-     "pushed_at": "2026-11-14T04:21:15Z",
+     "pushed_at": "2026-12-09T18:24:16Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -599,23 +599,23 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/01-policy-builder.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/03-agent-rollout.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/01-policy-builder.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/02-policy-simulator.png"
      ],
      "versions": [
       {
-       "tag": "1.2.0",
+       "tag": "1.2.1",
        "testing": false
       }
      ],
-     "stable": "1.2.0",
+     "stable": "1.2.1",
      "testing": null,
      "min_core": "3.0.0-0",
      "tech": {
       "rootfull": false,
       "images": [
-       "bls-isp/advancedpolicymanager-app:1.2.0"
+       "bls-isp/advancedpolicymanager-app:1.2.1"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -629,7 +629,7 @@
      },
      "source": "ghcr.io/bls-isp/advancedpolicymanager",
      "stars": 0,
-     "pushed_at": "2026-12-09T07:33:01Z",
+     "pushed_at": "2026-12-09T18:45:16Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -643,7 +643,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-09T07:36:51Z"
+     "released_at": "2026-12-09T18:55:37Z"
     }
    ]
   },
@@ -1238,7 +1238,7 @@
      },
      "source": "ghcr.io/danb35/automx",
      "stars": 0,
-     "pushed_at": "2026-12-08T04:59:13Z",
+     "pushed_at": "2026-12-09T15:46:18Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -1253,6 +1253,85 @@
       "license": true
      },
      "released_at": "2026-11-10T18:14:18Z"
+    }
+   ]
+  },
+  {
+   "id": "betterrepo",
+   "categories": [
+    "system_administration"
+   ],
+   "official": false,
+   "stars": 0,
+   "variants": [
+    {
+     "module_id": "betterrepo",
+     "forges": [
+      "BLS-ISP"
+     ],
+     "kind": "community",
+     "developer": "BLS-ISP",
+     "name": "BetterRepo",
+     "description": {
+      "en": "Community app marketplace, numeric repository priority resolver, lossless multi-repository subversion picker, and per-instance version track manager for NethServer 8.",
+      "de": "Community-App-Marktplatz, numerische Repository-Prioritäten, verlustfreie Multi-Repository-Subversionsauswahl und Version-Tracks pro Instanz für NethServer 8."
+     },
+     "about": null,
+     "authors": [
+      "BLS-ISP"
+     ],
+     "categories": [
+      "system_administration"
+     ],
+     "code_url": "https://github.com/BLS-ISP/ns8-betterrepo",
+     "docs": {
+      "documentation_url": "https://github.com/BLS-ISP/ns8-betterrepo#readme",
+      "bug_url": "https://github.com/BLS-ISP/ns8-betterrepo/issues",
+      "terms_url": "https://github.com/BLS-ISP/ns8-betterrepo/blob/main/LICENSE",
+      "relnotes_url": "https://github.com/BLS-ISP/ns8-betterrepo/releases"
+     },
+     "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/logo.png",
+     "screenshots": [
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/03-repositories.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/01-discover.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/04-quality-inspector.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/05-cve-inspector.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/02-installed-updates.png"
+     ],
+     "versions": [
+      {
+       "tag": "1.2.0",
+       "testing": false
+      }
+     ],
+     "stable": "1.2.0",
+     "testing": null,
+     "min_core": "3.0.0",
+     "tech": {
+      "rootfull": false,
+      "images": [],
+      "authorizations": [],
+      "tcp_ports": 0,
+      "udp_ports": 0,
+      "volumes": []
+     },
+     "source": "ghcr.io/bls-isp/betterrepo",
+     "stars": 0,
+     "pushed_at": "2026-12-09T18:11:39Z",
+     "archived": false,
+     "owner_type": "Organization",
+     "checks": {
+      "topic": true,
+      "categories": true,
+      "logo": true,
+      "screenshots": true,
+      "description": true,
+      "translations": true,
+      "docs": true,
+      "min_core": true,
+      "license": true
+     },
+     "released_at": "2026-12-09T18:10:07Z"
     }
    ]
   },
@@ -2309,18 +2388,18 @@
      ],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.2.0",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.2.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "grafana/alloy:v1.4.2",
-       "prompve/prometheus-pve-exporter:3.4.5"
+       "grafana/alloy:v1.22.0",
+       "prompve/prometheus-pve-exporter:3.12.0"
       ],
       "authorizations": [
        "node:fwadm",
@@ -2332,7 +2411,7 @@
      },
      "source": "ghcr.io/bls-isp/central-monitoring-collector",
      "stars": 0,
-     "pushed_at": "2026-12-09T07:49:51Z",
+     "pushed_at": "2026-12-09T18:53:36Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -2346,7 +2425,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-09T07:46:19Z"
+     "released_at": "2026-12-09T18:48:27Z"
     }
    ]
   },
@@ -2391,32 +2470,32 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/03-grafana-noc-executive.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/04-grafana-ns8-pods-restic.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/02-hub-settings-ad-multiselect.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/01-hub-tenants-portal.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/03-grafana-noc-executive.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/01-hub-tenants-portal.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/02-hub-settings-ad-multiselect.png"
      ],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.2.0",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.2.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "bls-isp/central-monitoring-hub-gateway:1.1.1",
-       "prometheus/prometheus:v2.54.1",
-       "prometheus/alertmanager:v0.27.0",
-       "grafana/loki:3.1.1",
-       "grafana/grafana-oss:11.2.2",
-       "prometheuscommunity/prom-label-proxy:v0.11.0",
-       "prometheus/blackbox-exporter:v0.25.0",
-       "prometheus/snmp-exporter:v0.26.0",
-       "thanos/thanos:v0.36.1"
+       "bls-isp/central-monitoring-hub-gateway:1.2.0",
+       "prometheus/prometheus:v3.13.7",
+       "prometheus/alertmanager:v0.35.1",
+       "grafana/loki:3.7.11",
+       "grafana/grafana:13.4.0-distroless-slim",
+       "prometheuscommunity/prom-label-proxy:v0.16.2",
+       "prometheus/blackbox-exporter:v0.30.0",
+       "prometheus/snmp-exporter:v0.31.0",
+       "thanos/thanos:v0.42.5"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -2434,7 +2513,7 @@
      },
      "source": "ghcr.io/bls-isp/central-monitoring-hub",
      "stars": 0,
-     "pushed_at": "2026-12-09T07:49:51Z",
+     "pushed_at": "2026-12-09T18:53:36Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -2448,7 +2527,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-09T07:46:19Z"
+     "released_at": "2026-12-09T18:48:27Z"
     }
    ]
   },
@@ -4251,7 +4330,7 @@
      },
      "source": "ghcr.io/danb35/dnshelper",
      "stars": 0,
-     "pushed_at": "2026-12-08T10:15:45Z",
+     "pushed_at": "2026-12-09T19:44:09Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -5570,7 +5649,7 @@
      },
      "source": "ghcr.io/mrmarkuz/euro-office",
      "stars": 0,
-     "pushed_at": "2026-12-08T04:57:46Z",
+     "pushed_at": "2026-12-09T19:55:53Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -6643,7 +6722,7 @@
      },
      "source": "ghcr.io/platypuschan/gitea-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-08T00:46:30Z",
+     "pushed_at": "2026-12-09T18:51:42Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -6706,18 +6785,18 @@
      ],
      "versions": [
       {
-       "tag": "1.2.1",
+       "tag": "1.2.2",
        "testing": false
       }
      ],
-     "stable": "1.2.1",
+     "stable": "1.2.2",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "gitlab/gitlab-ce:19.6.2-ce.0",
-       "gitlab/gitlab-runner:v19.6.1"
+       "gitlab/gitlab-ce:19.6.3-ce.0",
+       "gitlab/gitlab-runner:alpine-v19.6.2"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -6740,7 +6819,7 @@
      },
      "source": "ghcr.io/bls-isp/gitlab",
      "stars": 1,
-     "pushed_at": "2026-12-05T03:04:23Z",
+     "pushed_at": "2026-12-09T18:39:18Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -6754,7 +6833,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-05T03:04:40Z"
+     "released_at": "2026-12-09T18:40:22Z"
     }
    ]
   },
@@ -6997,7 +7076,7 @@
      },
      "source": "ghcr.io/stephdl/glpi",
      "stars": 0,
-     "pushed_at": "2026-12-09T07:32:13Z",
+     "pushed_at": "2026-12-09T19:57:55Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -7168,6 +7247,93 @@
       "license": true
      },
      "released_at": "2026-03-10T07:54:17Z"
+    }
+   ]
+  },
+  {
+   "id": "graylog",
+   "categories": [
+    "monitoring"
+   ],
+   "official": false,
+   "stars": 0,
+   "variants": [
+    {
+     "module_id": "graylog",
+     "forges": [
+      "geniusdynamics"
+     ],
+     "kind": "community",
+     "developer": "geniusdynamics",
+     "name": "Graylog",
+     "description": {
+      "en": "Graylog is a centralized logging platform: collect, index and search logs from your whole infrastructure in one place, with a web interface, dashboards and streams, backed by the Graylog Data Node (OpenSearch) and MongoDB.",
+      "it": "Graylog è una piattaforma centralizzata di gestione dei log: raccoglie, indicizza e cerca i log di tutta l'infrastruttura in un unico posto, con interfaccia web, dashboard e stream, supportata dal Graylog Data Node (OpenSearch) e da MongoDB."
+     },
+     "about": null,
+     "authors": [
+      "Genius Dynamics"
+     ],
+     "categories": [
+      "monitoring"
+     ],
+     "code_url": "https://github.com/geniusdynamics/ns8-graylog",
+     "docs": {
+      "documentation_url": "https://github.com/geniusdynamics/ns8-graylog#readme",
+      "bug_url": "https://github.com/geniusdynamics/ns8-graylog/issues",
+      "relnotes_url": "https://github.com/geniusdynamics/ns8-graylog/releases"
+     },
+     "logo": "https://forge.genius.ke/ns8/updates/graylog/logo.png",
+     "screenshots": [
+      "https://forge.genius.ke/ns8/updates/graylog/screenshots/02-streams.png",
+      "https://forge.genius.ke/ns8/updates/graylog/screenshots/01-search.png"
+     ],
+     "versions": [
+      {
+       "tag": "1.0.0",
+       "testing": false
+      }
+     ],
+     "stable": "1.0.0",
+     "testing": null,
+     "min_core": "3.20.1",
+     "tech": {
+      "rootfull": false,
+      "images": [
+       "graylog/graylog:6.1.16",
+       "graylog/graylog-datanode:6.1.16",
+       "mongo:7.0.48",
+       "oauth2-proxy/oauth2-proxy:v7.7.1"
+      ],
+      "authorizations": [
+       "traefik@node:routeadm",
+       "cluster:accountconsumer",
+       "opensearch@any:consumer",
+       "node:fwadm"
+      ],
+      "tcp_ports": 5,
+      "udp_ports": 2,
+      "volumes": [
+       "datanode-data"
+      ]
+     },
+     "source": "ghcr.io/geniusdynamics/graylog",
+     "stars": 0,
+     "pushed_at": "2026-12-09T12:03:39Z",
+     "archived": false,
+     "owner_type": "Organization",
+     "checks": {
+      "topic": true,
+      "categories": true,
+      "logo": true,
+      "screenshots": true,
+      "description": true,
+      "translations": true,
+      "docs": true,
+      "min_core": true,
+      "license": true
+     },
+     "released_at": "2026-12-09T12:03:22Z"
     }
    ]
   },
@@ -8147,7 +8313,7 @@
      },
      "source": "ghcr.io/platypuschan/idp-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-08T00:11:58Z",
+     "pushed_at": "2026-12-09T18:10:22Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10822,24 +10988,24 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/02-mailboxes-and-vacation.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/04-connectors-imapsync-bridge.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/03-signatures-and-tracking.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/01-status-dashboard.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/01-status-dashboard.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/02-mailboxes-and-vacation.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/04-connectors-imapsync-bridge.png"
      ],
      "versions": [
       {
-       "tag": "1.0.8",
+       "tag": "1.0.9",
        "testing": false
       }
      ],
-     "stable": "1.0.8",
+     "stable": "1.0.9",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "bls-isp/mail-toolbox-app:1.0.8"
+       "bls-isp/mail-toolbox-app:1.0.9"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -10853,7 +11019,7 @@
      },
      "source": "ghcr.io/bls-isp/mail-toolbox",
      "stars": 0,
-     "pushed_at": "2026-12-09T07:52:44Z",
+     "pushed_at": "2026-12-09T18:38:00Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -10867,7 +11033,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-09T07:52:45Z"
+     "released_at": "2026-12-09T18:38:01Z"
     }
    ]
   },
@@ -12632,7 +12798,7 @@
      },
      "source": "ghcr.io/nethserver/nethsecurity-controller",
      "stars": 1,
-     "pushed_at": "2026-12-09T09:15:49Z",
+     "pushed_at": "2026-12-09T16:44:14Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12732,7 +12898,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice",
      "stars": 9,
-     "pushed_at": "2026-12-09T11:38:13Z",
+     "pushed_at": "2026-12-09T17:56:08Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12816,7 +12982,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice-proxy",
      "stars": 4,
-     "pushed_at": "2026-12-09T11:59:41Z",
+     "pushed_at": "2026-12-09T15:43:19Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13730,27 +13896,27 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen1-status.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen4-architecture.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen3-settings.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen2-nodes.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen3-settings.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen1-status.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen4-architecture.png"
      ],
      "versions": [
       {
-       "tag": "1.0.9",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.9",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": true,
       "images": [
-       "rancher/k3s:v1.31.4-k3s1",
-       "openshift/origin-console:4.17",
-       "dexidp/dex:v2.41.1",
-       "izdock/nfs-ganesha:15.12-23"
+       "rancher/k3s:v1.37.3-k3s1",
+       "openshift/origin-console:4.22",
+       "dexidp/dex:v2.46.1-distroless",
+       "izdock/nfs-ganesha:15.12-25"
       ],
       "authorizations": [
        "traefik@any:routeadm",
@@ -13763,7 +13929,7 @@
      },
      "source": "ghcr.io/bls-isp/okd",
      "stars": 0,
-     "pushed_at": "2026-12-09T07:27:10Z",
+     "pushed_at": "2026-12-09T18:41:59Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13777,7 +13943,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-09T07:27:08Z"
+     "released_at": "2026-12-09T18:41:56Z"
     }
    ]
   },
@@ -13843,7 +14009,7 @@
      },
      "source": "ghcr.io/mrmarkuz/onlyoffice",
      "stars": 0,
-     "pushed_at": "2026-12-08T04:42:09Z",
+     "pushed_at": "2026-12-09T18:44:28Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -15648,7 +15814,7 @@
      },
      "source": "ghcr.io/stephdl/pihole",
      "stars": 0,
-     "pushed_at": "2026-12-09T08:50:20Z",
+     "pushed_at": "2026-12-09T15:03:44Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16315,7 +16481,7 @@
      },
      "source": "ghcr.io/danb35/powerdns",
      "stars": 0,
-     "pushed_at": "2026-12-09T11:41:46Z",
+     "pushed_at": "2026-12-09T19:32:03Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17113,7 +17279,7 @@
      },
      "source": "ghcr.io/stephdl/roadwarrior",
      "stars": 0,
-     "pushed_at": "2026-12-09T07:49:41Z",
+     "pushed_at": "2026-12-09T18:04:27Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17649,7 +17815,7 @@
      },
      "source": "ghcr.io/stephdl/sam",
      "stars": 0,
-     "pushed_at": "2026-12-08T09:36:51Z",
+     "pushed_at": "2026-12-09T16:51:16Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -18301,7 +18467,7 @@
      },
      "source": "ghcr.io/geniusdynamics/socfortress-copilot",
      "stars": 0,
-     "pushed_at": "2026-11-15T08:52:01Z",
+     "pushed_at": "2026-12-09T17:57:49Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -18362,13 +18528,13 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/01-admin-dashboard-dark.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/07-macos-homebrew-catalog.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/02-software-catalog-light.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/06-macos-mdm-rollout.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/04-reboot-grace-countdown.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/03-client-software-center.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/06-macos-mdm-rollout.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/05-fleet-bulk-controls.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/02-software-catalog-light.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/05-fleet-bulk-controls.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/07-macos-homebrew-catalog.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/01-admin-dashboard-dark.png"
      ],
      "versions": [
       {
@@ -18398,7 +18564,7 @@
      },
      "source": "ghcr.io/bls-isp/softwaremanager",
      "stars": 0,
-     "pushed_at": "2026-12-09T07:44:25Z",
+     "pushed_at": "2026-12-09T19:57:37Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -19339,7 +19505,7 @@
      },
      "source": "ghcr.io/danb35/theme",
      "stars": 1,
-     "pushed_at": "2026-12-08T22:53:15Z",
+     "pushed_at": "2026-12-09T15:04:51Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20135,18 +20301,18 @@
      ],
      "versions": [
       {
-       "tag": "1.0.7",
+       "tag": "1.0.8",
        "testing": false
       }
      ],
-     "stable": "1.0.7",
+     "stable": "1.0.8",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "vaultwarden/server:1.37.5",
-       "vividboarder/vaultwarden_ldap:2.2.1"
+       "bls-isp/vaultwarden-server:1.0.8",
+       "bls-isp/vaultwarden-ldap:1.0.8"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -20160,7 +20326,7 @@
      },
      "source": "ghcr.io/bls-isp/vaultwarden",
      "stars": 1,
-     "pushed_at": "2026-11-20T00:21:27Z",
+     "pushed_at": "2026-12-09T18:51:05Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -20174,7 +20340,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-20T00:20:00Z"
+     "released_at": "2026-12-09T18:37:37Z"
     },
     {
      "module_id": "vaultwarden",
@@ -20453,24 +20619,24 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/logo.png",
      "screenshots": [
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen3.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen4.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen1.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen2.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen3.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen2.png"
      ],
      "versions": [
       {
-       "tag": "1.0.5",
+       "tag": "1.0.6",
        "testing": false
       }
      ],
-     "stable": "1.0.5",
+     "stable": "1.0.6",
      "testing": null,
      "min_core": "3.2.0",
      "tech": {
       "rootfull": true,
       "images": [
-       "bls-isp/vpn-controller:1.0.5"
+       "bls-isp/vpn-controller:1.0.6"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -20483,7 +20649,7 @@
      },
      "source": "ghcr.io/bls-isp/vpnportal",
      "stars": 0,
-     "pushed_at": "2026-12-09T07:43:57Z",
+     "pushed_at": "2026-12-09T18:39:33Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -20497,7 +20663,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-09T07:44:33Z"
+     "released_at": "2026-12-09T18:42:41Z"
     }
    ]
   },
@@ -20968,7 +21134,7 @@
      },
      "source": "ghcr.io/nethserver/webtop",
      "stars": 0,
-     "pushed_at": "2026-12-08T07:14:40Z",
+     "pushed_at": "2026-12-09T17:08:46Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21988,7 +22154,7 @@
      },
      "source": "ghcr.io/geniusdynamics/zitadel",
      "stars": 1,
-     "pushed_at": "2026-12-07T20:15:10Z",
+     "pushed_at": "2026-12-09T17:45:35Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
