@@ -216,7 +216,10 @@ pre {
   border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--text-dim); }
 .chart-tip[hidden] { display: none; }
 .chart-tip b { color: var(--text); }
-.stats-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
+/* The growth chart takes the room it needs; the short sources table fills the space beside it. */
+.stats-top { display: grid; grid-template-columns: 2fr 1fr; gap: 0 32px; align-items: start; }
+/* The chart beside it already draws the trend, and the column would cut the source names. */
+.stats-top .col-trend { display: none; }
 .stat-table { width: 100%; border-collapse: collapse; font-size: 14px; }
 .stat-table th { text-align: right; white-space: nowrap; text-transform: capitalize; font-weight: 500; font-size: 12px; color: var(--text-faint); padding: 0 8px 6px; }
 .stat-table td { padding: 6px 8px; border-top: 1px solid var(--border); }
@@ -225,6 +228,13 @@ pre {
 .stat-table .num { text-align: right; font-variant-numeric: tabular-nums; }
 .stat-table .delta { color: var(--text-dim); }
 .stat-table .col-trend { text-align: right; }
+.stat-table th.col-name { text-align: left; }
+.stat-table th button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-transform: inherit; cursor: pointer; }
+.stat-table th button:hover, .stat-table th[aria-sort] { color: var(--text); }
+.stat-table th[aria-sort="descending"] button::after { content: " ↓"; }
+.stat-table th[aria-sort="ascending"] button::after { content: " ↑"; }
+/* Separates the module columns from the release ones. */
+.stat-table .group { border-left: 1px solid var(--border); }
 .spark { width: 120px; height: 28px; display: block; margin-left: auto; }
 .spark path { fill: none; stroke: var(--accent); stroke-width: 1.5; }
 .section-head h2 small { margin-left: 8px; font-size: 13px; font-weight: 400; color: var(--text-faint); }
@@ -242,7 +252,7 @@ details.arrival-day .arrivals { margin: 8px 0 4px 68px; }
 .arrivals small { color: var(--text-faint); }
 
 @media (max-width: 900px) {
-  .stats-cols { grid-template-columns: 1fr; }
+  .stats-top { grid-template-columns: 1fr; }
   .browse { grid-template-columns: 1fr; }
   .filters-box { position: static; }
   .filters-box > summary { display: block; padding: 8px 14px; border: 1px solid var(--border); border-radius: 8px;
@@ -260,7 +270,7 @@ details.arrival-day .arrivals { margin: 8px 0 4px 68px; }
   .search { order: 3; flex-basis: 100%; max-width: none; }
   main { padding: 16px; }
   .hero h1 { font-size: 24px; }
-  .col-trend { display: none; }
+  .col-trend, .stat-table .col-wide { display: none; }
 }
 
 .steps { margin: 0; padding-left: 20px; color: var(--text-dim); display: grid; gap: 8px; }
