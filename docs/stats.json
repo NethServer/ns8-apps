@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:17:06+00:00",
+ "generated_at": "2026-12-09T20:01:06+00:00",
  "tags_since": "2026-10-17",
  "points": [
   {"date":"2026-10-17","apps":157,"variants":160,"official":17,"community":140,"forges":{"Platypuschan":{"total":8,"own":8,"primary":8},"antonwantstosleep":{"total":1,"own":1,"primary":1},"danb35":{"total":2,"own":2,"primary":2},"dz00te":{"total":3,"own":3,"primary":3},"francio87":{"total":1,"own":1,"primary":1},"geniusdynamics":{"total":49,"own":48,"primary":49},"ksat-design":{"total":1,"own":1,"primary":1},"mrmarkuz":{"total":27,"own":27,"primary":27},"nethforge":{"total":20,"own":20,"primary":20},"nethserver":{"total":17,"own":17,"primary":17},"sipi58":{"total":1,"own":1,"primary":1},"stephdl":{"total":9,"own":9,"primary":9},"tebbiworld":{"total":21,"own":21,"primary":21}},"developers":{"antonwantstosleep":1,"compgeniuses":1,"danb35":2,"DavidePrincipi":1,"dz00te":3,"eniusdynamics":1,"francio87":1,"geniusdynamics":48,"ksat-design":1,"mrmarkuz":27,"nethesis":2,"NethServer":31,"Platypuschan":8,"sipi58":1,"stephdl":11,"tebbiworld":21}},
@@ -55,10 +55,11 @@
   {"date":"2026-12-06","apps":240,"variants":247,"official":17,"community":223,"forges":{"BLS-ISP":{"total":11,"own":11,"primary":9},"Platypuschan":{"total":14,"own":14,"primary":14},"antonwantstosleep":{"total":1,"own":1,"primary":1},"compgeniuses":{"total":24,"own":1,"primary":0},"danb35":{"total":3,"own":3,"primary":3},"dz00te":{"total":5,"own":5,"primary":5},"francio87":{"total":1,"own":1,"primary":1},"geniusdynamics":{"total":102,"own":102,"primary":102},"ksat-design":{"total":1,"own":1,"primary":1},"mrmarkuz":{"total":24,"own":24,"primary":24},"nethforge":{"total":24,"own":24,"primary":24},"nethserver":{"total":17,"own":17,"primary":17},"sipi58":{"total":1,"own":1,"primary":1},"stephdl":{"total":23,"own":23,"primary":23},"tebbiworld":{"total":22,"own":22,"primary":22}},"developers":{"antonwantstosleep":1,"BLS-ISP":11,"compgeniuses":1,"danb35":5,"DavidePrincipi":1,"dz00te":5,"francio87":1,"geniusdynamics":102,"ksat-design":1,"mrmarkuz":24,"nethesis":2,"NethServer":31,"Platypuschan":14,"sipi58":1,"stephdl":25,"tebbiworld":22},"releases":{"BLS-ISP":[1,0],"danb35":[2,0],"Platypuschan":[2,1],"stephdl":[1,0]}},
   {"date":"2026-12-07","apps":240,"variants":247,"official":17,"community":223,"forges":{"BLS-ISP":{"total":11,"own":11,"primary":9},"Platypuschan":{"total":14,"own":14,"primary":14},"antonwantstosleep":{"total":1,"own":1,"primary":1},"compgeniuses":{"total":24,"own":1,"primary":0},"danb35":{"total":3,"own":3,"primary":3},"dz00te":{"total":5,"own":5,"primary":5},"francio87":{"total":1,"own":1,"primary":1},"geniusdynamics":{"total":102,"own":102,"primary":102},"ksat-design":{"total":1,"own":1,"primary":1},"mrmarkuz":{"total":24,"own":24,"primary":24},"nethforge":{"total":24,"own":24,"primary":24},"nethserver":{"total":17,"own":17,"primary":17},"sipi58":{"total":1,"own":1,"primary":1},"stephdl":{"total":23,"own":23,"primary":23},"tebbiworld":{"total":22,"own":22,"primary":22}},"developers":{"antonwantstosleep":1,"BLS-ISP":11,"compgeniuses":1,"danb35":5,"DavidePrincipi":1,"dz00te":5,"francio87":1,"geniusdynamics":102,"ksat-design":1,"mrmarkuz":24,"nethesis":2,"NethServer":31,"Platypuschan":14,"sipi58":1,"stephdl":25,"tebbiworld":22},"releases":{"BLS-ISP":[1,0],"geniusdynamics":[2,0],"Platypuschan":[1,0]}},
   {"date":"2026-12-08","apps":247,"variants":254,"official":17,"community":230,"forges":{"BLS-ISP":{"total":11,"own":11,"primary":9},"Platypuschan":{"total":14,"own":14,"primary":14},"antonwantstosleep":{"total":1,"own":1,"primary":1},"compgeniuses":{"total":24,"own":1,"primary":0},"danb35":{"total":3,"own":3,"primary":3},"dz00te":{"total":5,"own":5,"primary":5},"francio87":{"total":1,"own":1,"primary":1},"geniusdynamics":{"total":109,"own":109,"primary":109},"ksat-design":{"total":1,"own":1,"primary":1},"mrmarkuz":{"total":24,"own":24,"primary":24},"nethforge":{"total":24,"own":24,"primary":24},"nethserver":{"total":17,"own":17,"primary":17},"sipi58":{"total":1,"own":1,"primary":1},"stephdl":{"total":23,"own":23,"primary":23},"tebbiworld":{"total":22,"own":22,"primary":22}},"developers":{"antonwantstosleep":1,"BLS-ISP":11,"compgeniuses":1,"danb35":5,"DavidePrincipi":1,"dz00te":5,"francio87":1,"geniusdynamics":109,"ksat-design":1,"mrmarkuz":24,"nethesis":2,"NethServer":31,"Platypuschan":14,"sipi58":1,"stephdl":25,"tebbiworld":22},"releases":{"danb35":[1,0],"francio87":[1,1],"geniusdynamics":[1,0],"nethesis":[2,2],"Platypuschan":[2,2],"stephdl":[11,0]}},
-  {"date":"2026-12-09","apps":249,"variants":256,"official":17,"community":232,"forges":{"BLS-ISP":{"total":11,"own":11,"primary":9},"Platypuschan":{"total":14,"own":14,"primary":14},"antonwantstosleep":{"total":1,"own":1,"primary":1},"compgeniuses":{"total":24,"own":1,"primary":0},"danb35":{"total":2,"own":2,"primary":2},"dz00te":{"total":5,"own":5,"primary":5},"francio87":{"total":1,"own":1,"primary":1},"geniusdynamics":{"total":110,"own":110,"primary":110},"ksat-design":{"total":1,"own":1,"primary":1},"mrmarkuz":{"total":24,"own":24,"primary":24},"nethforge":{"total":25,"own":25,"primary":25},"nethserver":{"total":17,"own":17,"primary":17},"sipi58":{"total":1,"own":1,"primary":1},"stephdl":{"total":24,"own":24,"primary":24},"tebbiworld":{"total":22,"own":22,"primary":22}},"developers":{"antonwantstosleep":1,"BLS-ISP":11,"compgeniuses":1,"danb35":5,"DavidePrincipi":1,"dz00te":5,"francio87":1,"geniusdynamics":110,"ksat-design":1,"mrmarkuz":24,"nethesis":2,"NethServer":31,"Platypuschan":14,"sipi58":1,"stephdl":26,"tebbiworld":22},"releases":{"BLS-ISP":[7,0],"geniusdynamics":[1,0],"nethesis":[2,2],"NethServer":[1,0]}}
+  {"date":"2026-12-09","apps":251,"variants":258,"official":17,"community":234,"forges":{"BLS-ISP":{"total":12,"own":12,"primary":10},"Platypuschan":{"total":14,"own":14,"primary":14},"antonwantstosleep":{"total":1,"own":1,"primary":1},"compgeniuses":{"total":24,"own":1,"primary":0},"danb35":{"total":2,"own":2,"primary":2},"dz00te":{"total":5,"own":5,"primary":5},"francio87":{"total":1,"own":1,"primary":1},"geniusdynamics":{"total":111,"own":111,"primary":111},"ksat-design":{"total":1,"own":1,"primary":1},"mrmarkuz":{"total":24,"own":24,"primary":24},"nethforge":{"total":25,"own":25,"primary":25},"nethserver":{"total":17,"own":17,"primary":17},"sipi58":{"total":1,"own":1,"primary":1},"stephdl":{"total":24,"own":24,"primary":24},"tebbiworld":{"total":22,"own":22,"primary":22}},"developers":{"antonwantstosleep":1,"BLS-ISP":12,"compgeniuses":1,"danb35":5,"DavidePrincipi":1,"dz00te":5,"francio87":1,"geniusdynamics":111,"ksat-design":1,"mrmarkuz":24,"nethesis":2,"NethServer":31,"Platypuschan":14,"sipi58":1,"stephdl":26,"tebbiworld":22},"releases":{"BLS-ISP":[9,0],"geniusdynamics":[1,0],"nethesis":[2,2],"NethServer":[1,0]}}
  ],
  "first_seen": {
  "BLS-ISP/advancedpolicymanager": "2026-11-24",
+ "BLS-ISP/betterrepo": "2026-12-09",
  "BLS-ISP/central-monitoring-collector": "2026-11-22",
  "BLS-ISP/central-monitoring-hub": "2026-11-22",
  "BLS-ISP/gitlab": "2026-10-22",
@@ -175,6 +176,7 @@
  "geniusdynamics/garage": "2026-12-08",
  "geniusdynamics/gitea": "2026-10-17",
  "geniusdynamics/glpi": "2026-10-17",
+ "geniusdynamics/graylog": "2026-12-09",
  "geniusdynamics/grist": "2026-11-13",
  "geniusdynamics/homarr": "2026-10-17",
  "geniusdynamics/infisical": "2026-11-13",
@@ -327,17 +329,18 @@
  "tebbiworld/windeploy": "2026-10-17"
 },
  "tags": {
-  "BLS-ISP/advancedpolicymanager": {"1.1.0":"2026-11-24","1.2.0":"2026-12-09"},
-  "BLS-ISP/central-monitoring-collector": {"1.0.0":"2026-11-22","1.1.0":"2026-11-24","1.1.1":"2026-12-09"},
-  "BLS-ISP/central-monitoring-hub": {"1.0.0":"2026-11-22","1.1.0":"2026-11-24","1.1.1":"2026-12-09"},
-  "BLS-ISP/gitlab": {"1.0.3":"2026-10-22","1.0.4":"2026-10-23","1.0.5":"2026-10-29","1.0.6":"2026-11-02","1.0.8":"2026-11-03","1.0.9":"2026-11-20","1.1.0":"2026-11-20","1.1.1":"2026-11-30","1.2.1":"2026-12-05"},
+  "BLS-ISP/advancedpolicymanager": {"1.1.0":"2026-11-24","1.2.0":"2026-12-09","1.2.1":"2026-12-09"},
+  "BLS-ISP/betterrepo": {"1.2.0":"2026-12-09"},
+  "BLS-ISP/central-monitoring-collector": {"1.0.0":"2026-11-22","1.1.0":"2026-11-24","1.1.1":"2026-12-09","1.2.0":"2026-12-09"},
+  "BLS-ISP/central-monitoring-hub": {"1.0.0":"2026-11-22","1.1.0":"2026-11-24","1.1.1":"2026-12-09","1.2.0":"2026-12-09"},
+  "BLS-ISP/gitlab": {"1.0.3":"2026-10-22","1.0.4":"2026-10-23","1.0.5":"2026-10-29","1.0.6":"2026-11-02","1.0.8":"2026-11-03","1.0.9":"2026-11-20","1.1.0":"2026-11-20","1.1.1":"2026-11-30","1.2.1":"2026-12-05","1.2.2":"2026-12-09"},
   "BLS-ISP/gitlab-runner": {"1.0.3":"2026-12-05"},
-  "BLS-ISP/mail-toolbox": {"1.0.4":"2026-11-20","1.0.5":"2026-11-22","1.0.7":"2026-11-24","1.0.8":"2026-12-09"},
-  "BLS-ISP/okd": {"1.0.4":"2026-12-06","1.0.8":"2026-12-07","1.0.9":"2026-12-09"},
+  "BLS-ISP/mail-toolbox": {"1.0.4":"2026-11-20","1.0.5":"2026-11-22","1.0.7":"2026-11-24","1.0.8":"2026-12-09","1.0.9":"2026-12-09"},
+  "BLS-ISP/okd": {"1.0.4":"2026-12-06","1.0.8":"2026-12-07","1.0.9":"2026-12-09","1.1.0":"2026-12-09"},
   "BLS-ISP/proxmox": {"1.2.0":"2026-12-05","1.2.3":"2026-12-06"},
   "BLS-ISP/softwaremanager": {"1.0.1":"2026-11-22","1.2.0":"2026-11-24","1.2.1":"2026-12-09"},
-  "BLS-ISP/vaultwarden": {"1.0.2":"2026-10-22","1.0.3":"2026-10-29","1.0.4":"2026-11-01","1.0.5":"2026-11-02","1.0.6":"2026-11-03","1.0.7":"2026-11-20"},
-  "BLS-ISP/vpnportal": {"1.0.4":"2026-11-20","1.0.5":"2026-12-09"},
+  "BLS-ISP/vaultwarden": {"1.0.2":"2026-10-22","1.0.3":"2026-10-29","1.0.4":"2026-11-01","1.0.5":"2026-11-02","1.0.6":"2026-11-03","1.0.7":"2026-11-20","1.0.8":"2026-12-09"},
+  "BLS-ISP/vpnportal": {"1.0.4":"2026-11-20","1.0.5":"2026-12-09","1.0.6":"2026-12-09"},
   "DavidePrincipi/scratchpad": {"1.0.0":"2026-10-17"},
   "NethServer/collabora": {"1.1.8":"2026-10-17","1.2.0":"2026-10-21","1.2.1":"2026-11-16"},
   "NethServer/core": {"3.23.1":"2026-10-17","2.9.6":"2026-10-17"},
@@ -444,6 +447,7 @@
   "geniusdynamics/garage": {"0.0.1-testing.1":"2026-12-08","1.0.0":"2026-12-09"},
   "geniusdynamics/gitea": {"1.0.0":"2026-10-17","2.0.1":"2026-11-14","2.1.0":"2026-11-14"},
   "geniusdynamics/glpi": {"2.0.0":"2026-10-17","2.1.0":"2026-11-13"},
+  "geniusdynamics/graylog": {"1.0.0":"2026-12-09"},
   "geniusdynamics/grist": {"1.0.0":"2026-11-13","1.0.1":"2026-11-13"},
   "geniusdynamics/homarr": {"1.1.0":"2026-10-17","2.0.0":"2026-11-13","2.0.1":"2026-11-13"},
   "geniusdynamics/infisical": {"1.0.0":"2026-11-13"},
