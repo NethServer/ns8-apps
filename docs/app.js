@@ -432,7 +432,7 @@ function renderBrowse(q) {
   const without = (key) => filterApps({ ...q, [key]: "" });
   const chips = [
     q.q && `“${esc(q.q)}”`, q.cat && catName(q.cat), q.repo && repoLabel(q.repo),
-    q.dev && esc(q.dev === TEAM.join(",") ? t("teamName") : q.dev),
+    q.dev && esc(isTeam(q.dev) ? t("teamName") : q.dev),
   ].filter(Boolean);
 
   const wide = matchMedia("(min-width: 901px)").matches;
@@ -739,6 +739,8 @@ function bindGrowth(points, bySource) {
 
 // NethServer and nethesis are the same team under two GitHub organizations; DavidePrincipi is a team member publishing from a personal account.
 const TEAM = ["NethServer", "nethesis", "DavidePrincipi"];
+// Links shared before a member joined the list still name the team.
+const isTeam = (dev) => dev.split(",").includes(TEAM[0]) && dev.split(",").every((d) => TEAM.includes(d));
 
 function seriesTable(points, title, keys, valueOf, labelFn, hrefFn) {
   const base = monthAgo(points), last = points.at(-1);
@@ -761,9 +763,10 @@ function seriesTable(points, title, keys, valueOf, labelFn, hrefFn) {
 function devTable(points, keys, modulesOf, releasesOf) {
   const base = monthAgo(points), last = points.at(-1);
   const monday = (date) => { const d = new Date(date); return +d - ((d.getUTCDay() + 6) % 7) * DAY; };
-  // Only full weeks: a partial one would always look like a drop in activity.
-  const first = monday(new Date(points[0].date)) + (new Date(points[0].date).getUTCDay() === 1 ? 0 : 7 * DAY);
-  const end = monday(new Date(points.at(-1).date)) + (new Date(points.at(-1).date).getUTCDay() === 0 ? 7 * DAY : 0);
+  // Only full weeks: a partial one would always look like a drop in activity. The first day never
+  // counts releases, and the last day is still being crawled, so both of their weeks are left out.
+  const first = monday(points[0].date) + 7 * DAY;
+  const end = monday(points.at(-1).date);
   const weeks = Math.max(0, Math.round((end - first) / (7 * DAY)));
   const recent = points.filter((p) => p.date > base.date);
   const rows = keys.map((k) => {
@@ -772,7 +775,7 @@ function devTable(points, keys, modulesOf, releasesOf) {
       const i = Math.round((monday(p.date) - first) / (7 * DAY));
       if (i >= 0 && i < weeks) trend[i] += releasesOf(p, k);
     });
-    const [prev, week] = trend.slice(-2);
+    const week = trend.at(-1), prev = trend.at(-2);
     return { k, trend, week, prev, now: modulesOf(last, k) ?? 0, before: modulesOf(base, k) ?? 0,
       releases: recent.reduce((n, p) => n + releasesOf(p, k), 0) };
   }).filter((r) => r.now || r.before || r.releases);
