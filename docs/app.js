@@ -737,8 +737,8 @@ function bindGrowth(points, bySource) {
   hit.addEventListener("pointerleave", hide);
 }
 
-// NethServer and nethesis are the same team under two GitHub organizations.
-const TEAM = ["NethServer", "nethesis"];
+// NethServer and nethesis are the same team under two GitHub organizations; DavidePrincipi is a team member publishing from a personal account.
+const TEAM = ["NethServer", "nethesis", "DavidePrincipi"];
 
 function seriesTable(points, title, keys, valueOf, labelFn, hrefFn) {
   const base = monthAgo(points), last = points.at(-1);
