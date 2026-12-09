@@ -28,7 +28,7 @@ const UI = {
     altUrl: "Alternative URL, if the first one does not work:",
     copy: "Copy", copied: "Copied", minCore: "Needs core", sortLabel: "Sort", archived: "archived",
     footer: (d) => `Data crawled from GitHub on ${d}. Stars are the stars of each app's source repository.`,
-    rangeAll: "All", lastDays: (n) => `${n} days`, perDay: "one point per day", modulesCount: (n) => `${n} module${n > 1 ? "s" : ""}`, teamName: "NethServer team", orgBadge: "organization", statsNav: "Statistics", catalogNav: "Catalog", statsTitle: "Statistics", statsIntro: (d) => `How the catalog grew since ${d}, one point per day.`, modules: "modules", distinctApps: "distinct apps", growth: "Modules in the catalog", perSource: "Where modules are published", srcCommunity: "Community repositories", perDev: "Per developer", arrivals: "New modules", trend: "Trend", inDays: (n, d) => `${n} in ${d} days`, removed: "removed", statsError: "Could not load stats.json",
+    rangeAll: "All", lastDays: (n) => `${n} days`, perDay: "one point per day", modulesCount: (n) => `${n} module${n > 1 ? "s" : ""}`, teamName: "NethServer team", orgBadge: "organization", statsNav: "Statistics", catalogNav: "Catalog", statsTitle: "Statistics", statsIntro: (d) => `How the catalog grew since ${d}, one point per day.`, modules: "modules", distinctApps: "distinct apps", growth: "Modules in the catalog", perSource: "Where modules are published", srcCommunity: "Community repositories", perDev: "Per developer", arrivals: "New modules", trend: "Trend", inDays: (n, d) => `${n} in ${d} days`, removed: "removed", releases: "releases", relPerDev: "Releases per developer", relTesting: "testing", relNote: "A release is a new version tag seen in the catalog, trend over full weeks, Monday to Sunday.", statsError: "Could not load stats.json",
   },
   fr: {
     search: "Chercher une app, un développeur, une catégorie…",
@@ -57,7 +57,7 @@ const UI = {
     altUrl: "URL alternative, si la première ne fonctionne pas :",
     copy: "Copier", copied: "Copié", minCore: "Core requis", sortLabel: "Trier", archived: "archivé",
     footer: (d) => `Données collectées sur GitHub le ${d}. Les étoiles sont celles du dépôt de code de chaque app.`,
-    rangeAll: "Tout", lastDays: (n) => `${n} jours`, perDay: "un point par jour", modulesCount: (n) => `${n} module${n > 1 ? "s" : ""}`, teamName: "Équipe NethServer", orgBadge: "organisation", statsNav: "Statistiques", catalogNav: "Catalogue", statsTitle: "Statistiques", statsIntro: (d) => `L'évolution du catalogue depuis le ${d}, un point par jour.`, modules: "modules", distinctApps: "apps distinctes", growth: "Modules dans le catalogue", perSource: "Où les modules sont publiés", srcCommunity: "Dépôts communautaires", perDev: "Par développeur", arrivals: "Nouveaux modules", trend: "Tendance", inDays: (n, d) => `${n} en ${d} jours`, removed: "retirée", statsError: "Impossible de charger stats.json",
+    rangeAll: "Tout", lastDays: (n) => `${n} jours`, perDay: "un point par jour", modulesCount: (n) => `${n} module${n > 1 ? "s" : ""}`, teamName: "Équipe NethServer", orgBadge: "organisation", statsNav: "Statistiques", catalogNav: "Catalogue", statsTitle: "Statistiques", statsIntro: (d) => `L'évolution du catalogue depuis le ${d}, un point par jour.`, modules: "modules", distinctApps: "apps distinctes", growth: "Modules dans le catalogue", perSource: "Où les modules sont publiés", srcCommunity: "Dépôts communautaires", perDev: "Par développeur", arrivals: "Nouveaux modules", trend: "Tendance", inDays: (n, d) => `${n} en ${d} jours`, removed: "retirée", releases: "releases", relPerDev: "Releases par développeur", relTesting: "testing", relNote: "Une release est un nouveau tag de version vu dans le catalogue, tendance par semaine complète, du lundi au dimanche.", statsError: "Impossible de charger stats.json",
   },
   it: {
     search: "Cerca app, sviluppatori, categorie…",
@@ -86,7 +86,7 @@ const UI = {
     altUrl: "URL alternativo, se il primo non funziona:",
     copy: "Copia", copied: "Copiato", minCore: "Core richiesto", sortLabel: "Ordina",
     footer: (d) => `Dati raccolti da GitHub il ${d}. Le stelle sono quelle del repository sorgente di ogni app.`,
-    rangeAll: "Tutto", lastDays: (n) => `${n} giorni`, perDay: "un punto al giorno", modulesCount: (n) => `${n} modul${n > 1 ? "i" : "o"}`, teamName: "Team NethServer", orgBadge: "organizzazione", statsNav: "Statistiche", catalogNav: "Catalogo", statsTitle: "Statistiche", statsIntro: (d) => `Come è cresciuto il catalogo dal ${d}, un punto al giorno.`, modules: "moduli", distinctApps: "app distinte", growth: "Moduli nel catalogo", perSource: "Dove sono pubblicati i moduli", srcCommunity: "Repository della community", perDev: "Per sviluppatore", arrivals: "Nuovi moduli", trend: "Andamento", inDays: (n, d) => `${n} in ${d} giorni`, removed: "rimossa", statsError: "Impossibile caricare stats.json",
+    rangeAll: "Tutto", lastDays: (n) => `${n} giorni`, perDay: "un punto al giorno", modulesCount: (n) => `${n} modul${n > 1 ? "i" : "o"}`, teamName: "Team NethServer", orgBadge: "organizzazione", statsNav: "Statistiche", catalogNav: "Catalogo", statsTitle: "Statistiche", statsIntro: (d) => `Come è cresciuto il catalogo dal ${d}, un punto al giorno.`, modules: "moduli", distinctApps: "app distinte", growth: "Moduli nel catalogo", perSource: "Dove sono pubblicati i moduli", srcCommunity: "Repository della community", perDev: "Per sviluppatore", arrivals: "Nuovi moduli", trend: "Andamento", inDays: (n, d) => `${n} in ${d} giorni`, removed: "rimossa", releases: "release", relPerDev: "Release per sviluppatore", relTesting: "testing", relNote: "Una release è un nuovo tag di versione visto nel catalogo, andamento per settimana completa, da lunedì a domenica.", statsError: "Impossibile caricare stats.json",
   },
   de: {
     search: "Apps, Entwickler, Kategorien suchen…",
@@ -115,7 +115,7 @@ const UI = {
     altUrl: "Alternative URL, falls die erste nicht funktioniert:",
     copy: "Kopieren", copied: "Kopiert", minCore: "Benötigt Core", sortLabel: "Sortieren",
     footer: (d) => `Daten am ${d} von GitHub gesammelt. Die Sterne sind die des Quell-Repositorys jeder App.`,
-    rangeAll: "Alle", lastDays: (n) => `${n} Tage`, perDay: "ein Punkt pro Tag", modulesCount: (n) => `${n} Modul${n > 1 ? "e" : ""}`, teamName: "NethServer-Team", orgBadge: "Organisation", statsNav: "Statistiken", catalogNav: "Katalog", statsTitle: "Statistiken", statsIntro: (d) => `Wie der Katalog seit dem ${d} gewachsen ist, ein Punkt pro Tag.`, modules: "Module", distinctApps: "verschiedene Apps", growth: "Module im Katalog", perSource: "Wo die Module veröffentlicht werden", srcCommunity: "Community-Repositorys", perDev: "Pro Entwickler", arrivals: "Neue Module", trend: "Verlauf", inDays: (n, d) => `${n} in ${d} Tagen`, removed: "entfernt", statsError: "stats.json konnte nicht geladen werden",
+    rangeAll: "Alle", lastDays: (n) => `${n} Tage`, perDay: "ein Punkt pro Tag", modulesCount: (n) => `${n} Modul${n > 1 ? "e" : ""}`, teamName: "NethServer-Team", orgBadge: "Organisation", statsNav: "Statistiken", catalogNav: "Katalog", statsTitle: "Statistiken", statsIntro: (d) => `Wie der Katalog seit dem ${d} gewachsen ist, ein Punkt pro Tag.`, modules: "Module", distinctApps: "verschiedene Apps", growth: "Module im Katalog", perSource: "Wo die Module veröffentlicht werden", srcCommunity: "Community-Repositorys", perDev: "Pro Entwickler", arrivals: "Neue Module", trend: "Verlauf", inDays: (n, d) => `${n} in ${d} Tagen`, removed: "entfernt", releases: "Releases", relPerDev: "Releases pro Entwickler", relTesting: "Testing", relNote: "Ein Release ist ein neuer Versions-Tag im Katalog, Verlauf pro vollständiger Woche, Montag bis Sonntag.", statsError: "stats.json konnte nicht geladen werden",
   },
   es: {
     search: "Buscar apps, desarrolladores, categorías…",
@@ -144,7 +144,7 @@ const UI = {
     altUrl: "URL alternativa, si la primera no funciona:",
     copy: "Copiar", copied: "Copiado", minCore: "Requiere core", sortLabel: "Ordenar",
     footer: (d) => `Datos recopilados de GitHub el ${d}. Las estrellas son las del repositorio de código de cada app.`,
-    rangeAll: "Todo", lastDays: (n) => `${n} días`, perDay: "un punto por día", modulesCount: (n) => `${n} módulo${n > 1 ? "s" : ""}`, teamName: "Equipo NethServer", orgBadge: "organización", statsNav: "Estadísticas", catalogNav: "Catálogo", statsTitle: "Estadísticas", statsIntro: (d) => `Cómo creció el catálogo desde el ${d}, un punto por día.`, modules: "módulos", distinctApps: "apps distintas", growth: "Módulos en el catálogo", perSource: "Dónde se publican los módulos", srcCommunity: "Repositorios de la comunidad", perDev: "Por desarrollador", arrivals: "Módulos nuevos", trend: "Tendencia", inDays: (n, d) => `${n} en ${d} días`, removed: "retirada", statsError: "No se pudo cargar stats.json",
+    rangeAll: "Todo", lastDays: (n) => `${n} días`, perDay: "un punto por día", modulesCount: (n) => `${n} módulo${n > 1 ? "s" : ""}`, teamName: "Equipo NethServer", orgBadge: "organización", statsNav: "Estadísticas", catalogNav: "Catálogo", statsTitle: "Estadísticas", statsIntro: (d) => `Cómo creció el catálogo desde el ${d}, un punto por día.`, modules: "módulos", distinctApps: "apps distintas", growth: "Módulos en el catálogo", perSource: "Dónde se publican los módulos", srcCommunity: "Repositorios de la comunidad", perDev: "Por desarrollador", arrivals: "Módulos nuevos", trend: "Tendencia", inDays: (n, d) => `${n} en ${d} días`, removed: "retirada", releases: "releases", relPerDev: "Releases por desarrollador", relTesting: "testing", relNote: "Una release es una nueva etiqueta de versión vista en el catálogo, tendencia por semana completa, de lunes a domingo.", statsError: "No se pudo cargar stats.json",
   },
 };
 
@@ -757,6 +757,35 @@ function seriesTable(points, title, keys, valueOf, labelFn, hrefFn) {
     </table></section>`;
 }
 
+// Releases of a developer in the last days, and a trend over the whole history, one point per Monday-to-Sunday week.
+function releaseTable(points, since, keys, valueOf, labelFn, hrefFn) {
+  const monday = (date) => { const d = new Date(date); return +d - ((d.getUTCDay() + 6) % 7) * DAY; };
+  // Only full weeks: a partial one would always look like a drop in activity.
+  const first = monday(new Date(points[0].date)) + (new Date(points[0].date).getUTCDay() === 1 ? 0 : 7 * DAY);
+  const end = monday(new Date(points.at(-1).date)) + (new Date(points.at(-1).date).getUTCDay() === 0 ? 7 * DAY : 0);
+  const weeks = Math.max(0, Math.round((end - first) / (7 * DAY)));
+  const recent = points.filter((p) => p.date > since);
+  const rows = keys.map((k) => {
+    const trend = Array(weeks).fill(0);
+    points.forEach((p) => {
+      const i = Math.round((monday(p.date) - first) / (7 * DAY));
+      if (i >= 0 && i < weeks) trend[i] += valueOf(p, k, 0);
+    });
+    return { k, trend, count: recent.reduce((n, p) => n + valueOf(p, k, 0), 0),
+      testing: recent.reduce((n, p) => n + valueOf(p, k, 1), 0) };
+  }).sort((a, b) => b.count - a.count || String(a.k).localeCompare(b.k));
+  return `<section class="section">
+    <div class="section-head"><h2>${t("relPerDev")} <small>${esc(t("relNote"))}</small></h2></div>
+    <table class="stat-table">
+      <thead><tr><th></th><th>${t("lastDays")(deltaDays(points))}</th><th>${t("relTesting")}</th><th class="col-trend">${t("trend")}</th></tr></thead>
+      <tbody>${rows.map((r) => `<tr>
+        <td><a href="${hrefFn(r.k)}">${labelFn(r.k)}</a></td>
+        <td class="num">${r.count}</td>
+        <td class="num delta">${r.testing}</td>
+        <td class="col-trend">${sparkline(r.trend)}</td></tr>`).join("")}</tbody>
+    </table></section>`;
+}
+
 // Map.groupBy and Object.groupBy are missing on Safari before 17.4.
 function groupBy(list, keyFn) {
   return list.reduce((m, x) => m.set(keyFn(x), [...(m.get(keyFn(x)) || []), x]), new Map());
@@ -826,6 +855,13 @@ async function renderStats() {
   // Apps present on the first day were already there before the history starts, they did not arrive.
   const arrivals = Object.entries(first_seen).filter(([, d]) => d > points[0].date && d > base.date);
   const days = groupBy(arrivals, ([, d]) => d);
+  // Each developer has [releases, testing releases] on the days they published.
+  const relOf = (p, k, i) => (k === TEAM[0] ? TEAM : [k]).reduce((n, d) => n + (p.releases?.[d]?.[i] || 0), 0);
+  // Developers of today's catalog are listed even without a release, a zero shows a module at rest.
+  const relKeys = [...new Set([...Object.keys(last.developers), ...points.flatMap((p) => Object.keys(p.releases || {}))])]
+    .filter((k) => !TEAM.slice(1).includes(k));
+  const relRecent = points.filter((p) => p.date > base.date)
+    .reduce((n, p) => n + Object.values(p.releases || {}).reduce((s, r) => s + r[0], 0), 0);
 
   $("#view").innerHTML = `
     <section class="hero">
@@ -836,6 +872,8 @@ async function renderStats() {
         ${kpi(last.apps, base.apps, t("distinctApps"))}
         ${kpi(devCount(last), devCount(base), t("developers"))}
         ${kpi(forgeCount(last), forgeCount(base), t("repositories"))}
+        <div class="stat"><b>${relRecent}</b><span>${t("releases")}</span>
+          <small>${esc(t("lastDays")(deltaDays(points)))}</small></div>
       </div>
     </section>
     <section class="section">
@@ -854,7 +892,8 @@ async function renderStats() {
       ${seriesTable(points, t("perDev"), allKeys("developers").filter((k) => !TEAM.slice(1).includes(k)), devValue, devLabel,
         // The counts include apps that only have a testing release, so the list must show them too.
         (k) => link({ dev: k === TEAM[0] ? TEAM.join(",") : k, testing: "1" }))}
-    </div>`;
+    </div>
+    ${releaseTable(points, base.date, relKeys, relOf, devLabel, (k) => link({ dev: k === TEAM[0] ? TEAM.join(",") : k, testing: "1" }))}`;
   drawGrowth(points, bySource);
 }
 

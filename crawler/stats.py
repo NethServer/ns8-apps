@@ -1,4 +1,4 @@
-"""Keep docs/stats.json, a daily time series of the catalog size, per forge and per developer."""
+"""Keep docs/stats.json, a daily time series of the catalog size and releases, per forge and per developer."""
 import argparse
 import json
 import logging
@@ -51,15 +51,44 @@ def snapshot(catalog):
     }
 
 
-def merge(stats, catalog):
-    point = snapshot(catalog)
-    points = [p for p in stats["points"] if p["date"] != point["date"]]
-    points.append(point)
-    stats["points"] = sorted(points, key=lambda p: p["date"])
-    # Keyed by developer and app: the same software from a second developer is a new module.
+def releases(stats, catalog, date):
+    """Count the tags first seen on this date, as [releases, testing releases] per developer."""
+    developers = {}
     for app in catalog.get("apps") or []:
         for v in app.get("variants") or []:
-            stats["first_seen"].setdefault(f'{v.get("developer") or "unknown"}/{app["id"]}', point["date"])
+            key = f'{v.get("developer") or "unknown"}/{app["id"]}'
+            # A new module brings its whole tag history; that is an arrival, not a release.
+            if not v.get("forges") or stats["first_seen"][key] >= date:
+                continue
+            for t in v.get("versions") or []:
+                if stats["tags"][key].get(t["tag"]) == date:
+                    n = developers.setdefault(v.get("developer") or "unknown", [0, 0])
+                    n[0] += 1
+                    n[1] += bool(t.get("testing"))
+    return dict(sorted(developers.items(), key=lambda d: d[0].lower()))
+
+
+def merge(stats, catalog):
+    point = snapshot(catalog)
+    date = point["date"]
+    # Without a tag history, every existing tag would look new today.
+    counting = "tags" in stats and stats["points"] and date > stats["points"][0]["date"]
+    stats.setdefault("tags", {})
+    # Keyed by developer and app: the same software from a second developer is a new module.
+    # The same tag on two forges is one release, so tags share that key.
+    for app in catalog.get("apps") or []:
+        for v in app.get("variants") or []:
+            key = f'{v.get("developer") or "unknown"}/{app["id"]}'
+            stats["first_seen"].setdefault(key, date)
+            tags = stats["tags"].setdefault(key, {})
+            for t in v.get("versions") or []:
+                tags.setdefault(t["tag"], date)
+    if counting:
+        if released := releases(stats, catalog, date):
+            point["releases"] = released
+    points = [p for p in stats["points"] if p["date"] != date]
+    points.append(point)
+    stats["points"] = sorted(points, key=lambda p: p["date"])
     stats["generated_at"] = catalog["generated_at"]
     return stats
 
@@ -69,7 +98,7 @@ def git(*args):
 
 
 def backfill():
-    stats = {"generated_at": None, "points": [], "first_seen": {}}
+    stats = {"generated_at": None, "points": [], "first_seen": {}, "tags": {}}
     shas = git("log", "--reverse", "--format=%H", "--", "docs/catalog.json").split()
     for sha in shas:
         try:
@@ -89,10 +118,13 @@ def backfill():
 def dump(stats):
     # One point per line keeps the file small and the daily git diff readable.
     lines = [json.dumps(p, ensure_ascii=False, separators=(",", ":")) for p in stats["points"]]
+    tags = [f'{json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False, separators=(",", ":"))}'
+            for k, v in sorted(stats.get("tags", {}).items())]
     return ("{\n"
             f' "generated_at": {json.dumps(stats["generated_at"])},\n'
             ' "points": [\n  ' + ",\n  ".join(lines) + "\n ],\n"
-            f' "first_seen": {json.dumps(dict(sorted(stats["first_seen"].items())), ensure_ascii=False, indent=1)}\n'
+            f' "first_seen": {json.dumps(dict(sorted(stats["first_seen"].items())), ensure_ascii=False, indent=1)},\n'
+            ' "tags": {\n  ' + ",\n  ".join(tags) + "\n }\n"
             "}\n")
 
 
@@ -108,7 +140,7 @@ def main():
         stats = backfill()
     else:
         stats = json.loads(args.output.read_text()) if args.output.exists() \
-            else {"generated_at": None, "points": [], "first_seen": {}}
+            else {"generated_at": None, "points": [], "first_seen": {}, "tags": {}}
     merge(stats, json.loads(args.catalog.read_text()))
     args.output.write_text(dump(stats))
     log.info("wrote %d points to %s", len(stats["points"]), args.output)
