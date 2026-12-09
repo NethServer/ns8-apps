@@ -758,7 +758,7 @@ function seriesTable(points, title, keys, valueOf, labelFn, hrefFn) {
 }
 
 // Modules and stable releases per developer. The trend is releases over full Monday-to-Sunday weeks.
-function devTable(points, keys, modulesOf, releasesOf, labelFn, hrefFn) {
+function devTable(points, keys, modulesOf, releasesOf) {
   const base = monthAgo(points), last = points.at(-1);
   const monday = (date) => { const d = new Date(date); return +d - ((d.getUTCDay() + 6) % 7) * DAY; };
   // Only full weeks: a partial one would always look like a drop in activity.
@@ -775,22 +775,55 @@ function devTable(points, keys, modulesOf, releasesOf, labelFn, hrefFn) {
     const [prev, week] = trend.slice(-2);
     return { k, trend, week, prev, now: modulesOf(last, k) ?? 0, before: modulesOf(base, k) ?? 0,
       releases: recent.reduce((n, p) => n + releasesOf(p, k), 0) };
-  }).filter((r) => r.now || r.before || r.releases)
-    .sort((a, b) => b.releases - a.releases || b.now - a.now || String(a.k).localeCompare(b.k));
+  }).filter((r) => r.now || r.before || r.releases);
   const days = t("lastDays")(deltaDays(points));
-  return `<section class="section">
+  return { rows, html: `<section class="section">
     <div class="section-head"><h2>${t("perDev")} <small>${esc(t("relNote"))}</small></h2></div>
-    <table class="stat-table">
-      <thead><tr><th></th><th>${t("modules")}</th><th class="col-wide">${days}</th>
-        <th class="group">${t("relCol")} · ${days}</th><th>${t("lastWeek")}</th><th class="col-trend">${t("trend")}</th></tr></thead>
-      <tbody>${rows.map((r) => `<tr>
+    <table class="stat-table" id="dev-table">
+      <thead><tr>${DEV_COLS.map((c) => `<th class="${c.cls || ""}" data-col="${c.id}">${c.sort
+        ? `<button type="button">${c.label(days)}</button>` : c.label(days)}</th>`).join("")}</tr></thead>
+      <tbody></tbody>
+    </table></section>` };
+}
+
+const DEV_COLS = [
+  { id: "name", label: () => t("developers"), cls: "col-name", sort: (r) => r.k.toLowerCase(), asc: true },
+  { id: "modules", label: () => t("modules"), sort: (r) => r.now },
+  { id: "change", label: (d) => d, cls: "col-wide", sort: (r) => r.now - r.before },
+  { id: "releases", label: (d) => `${t("relCol")} · ${d}`, cls: "group", sort: (r) => r.releases },
+  { id: "week", label: () => t("lastWeek"), sort: (r) => r.week ?? -1 },
+  { id: "trend", label: () => t("trend"), cls: "col-trend" },
+];
+
+// Sorting only redraws the rows, so the chart and the scroll position stay as they are.
+function drawDevRows(rows, labelFn, hrefFn) {
+  const table = $("#dev-table");
+  const { col, desc } = state.devSort ?? { col: "releases", desc: true };
+  const key = DEV_COLS.find((c) => c.id === col).sort;
+  // Ties fall back to the release count, then the name, so the order never looks random.
+  const sorted = [...rows].sort((a, b) => {
+    const x = key(a), y = key(b);
+    const cmp = x < y ? -1 : x > y ? 1 : 0;
+    return (desc ? -cmp : cmp) || b.releases - a.releases || a.k.toLowerCase().localeCompare(b.k.toLowerCase());
+  });
+  table.querySelectorAll("th[data-col]").forEach((th) => {
+    if (th.dataset.col === col) th.setAttribute("aria-sort", desc ? "descending" : "ascending");
+    else th.removeAttribute("aria-sort");
+  });
+  $("tbody", table).innerHTML = sorted.map((r) => `<tr>
         <td><a href="${hrefFn(r.k)}">${labelFn(r.k)}</a></td>
         <td class="num">${r.now}</td>
         <td class="num delta col-wide">${signed(r.now - r.before)}</td>
         <td class="num group">${r.releases}</td>
         <td class="num">${r.week ?? "—"}${r.prev != null ? ` <small class="delta">${signed(r.week - r.prev)}</small>` : ""}</td>
-        <td class="col-trend">${sparkline(r.trend)}</td></tr>`).join("")}</tbody>
-    </table></section>`;
+        <td class="col-trend">${sparkline(r.trend)}</td></tr>`).join("");
+  $("thead", table).onclick = (e) => {
+    const c = DEV_COLS.find((x) => x.id === e.target.closest("th[data-col]")?.dataset.col);
+    if (!c?.sort || !e.target.closest("button")) return;
+    // A second click on the same column flips the order; a new column starts from its natural order.
+    state.devSort = { col: c.id, desc: c.id === col ? !desc : !c.asc };
+    drawDevRows(rows, labelFn, hrefFn);
+  };
 }
 
 // Map.groupBy and Object.groupBy are missing on Safari before 17.4.
@@ -872,6 +905,7 @@ async function renderStats() {
   const relRecent = points.filter((p) => p.date > base.date)
     .reduce((n, p) => n + Object.values(p.releases || {}).reduce((s, r) => s + stable(r), 0), 0);
 
+  const dev = devTable(points, devKeys, devValue, relOf);
   $("#view").innerHTML = `
     <section class="hero">
       <h1>${t("statsTitle")}</h1>
@@ -893,14 +927,15 @@ async function renderStats() {
       </section>
       ${seriesTable(points, t("perSource"), ["official", "nethforge", "community"], bySource, sourceLabel, sourceHref)}
     </div>
-    ${devTable(points, devKeys, devValue, relOf, devLabel,
-      // The counts include apps that only have a testing release, so the list must show them too.
-      (k) => link({ dev: k === TEAM[0] ? TEAM.join(",") : k, testing: "1" }))}
+    ${dev.html}
     <section class="section">
       <div class="section-head"><h2>${t("arrivals")} <small>${t("lastDays")(deltaDays(points))} · ${arrivals.length}</small></h2></div>
       ${arrivalDays(days, byId)}
     </section>`;
   drawGrowth(points, bySource);
+  drawDevRows(dev.rows, devLabel,
+    // The counts include apps that only have a testing release, so the list must show them too.
+    (k) => link({ dev: k === TEAM[0] ? TEAM.join(",") : k, testing: "1" }));
 }
 
 /* Startup */

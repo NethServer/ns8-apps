@@ -228,6 +228,11 @@ pre {
 .stat-table .num { text-align: right; font-variant-numeric: tabular-nums; }
 .stat-table .delta { color: var(--text-dim); }
 .stat-table .col-trend { text-align: right; }
+.stat-table th.col-name { text-align: left; }
+.stat-table th button { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-transform: inherit; cursor: pointer; }
+.stat-table th button:hover, .stat-table th[aria-sort] { color: var(--text); }
+.stat-table th[aria-sort="descending"] button::after { content: " ↓"; }
+.stat-table th[aria-sort="ascending"] button::after { content: " ↑"; }
 /* Separates the module columns from the release ones. */
 .stat-table .group { border-left: 1px solid var(--border); }
 .spark { width: 120px; height: 28px; display: block; margin-left: auto; }
