@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:18:03+00:00",
+ "generated_at": "2026-12-09T12:17:06+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -17,7 +17,7 @@
    "alt_url": "https://raw.githubusercontent.com/NethServer/ns8-nethforge/repomd/ns8/updates/",
    "kind": "nethforge",
    "repo": "NethServer/ns8-nethforge",
-   "app_count": 24,
+   "app_count": 25,
    "homepage": "https://github.com/NethServer/ns8-nethforge"
   },
   {
@@ -57,7 +57,7 @@
    "alt_url": "https://raw.githubusercontent.com/stephdl/ns8-stephdl/repomd/ns8/updates/",
    "kind": "community",
    "repo": "stephdl/ns8-stephdl",
-   "app_count": 23,
+   "app_count": 24,
    "homepage": "https://forge.de-labrusse.fr/"
   },
   {
@@ -77,7 +77,7 @@
    "alt_url": "https://raw.githubusercontent.com/geniusdynamics/ns8-genforge/repomd/ns8/updates/",
    "kind": "community",
    "repo": "geniusdynamics/ns8-genforge",
-   "app_count": 109,
+   "app_count": 110,
    "homepage": "https://forge.genius.ke/"
   },
   {
@@ -127,7 +127,7 @@
    "alt_url": null,
    "kind": "community",
    "repo": "danb35/ns8-repomd",
-   "app_count": 3,
+   "app_count": 2,
    "homepage": "https://danb35.github.io/ns8-repomd/"
   },
   {
@@ -560,7 +560,8 @@
    "id": "advancedpolicymanager",
    "categories": [
     "monitoring",
-    "security"
+    "security",
+    "system_administration"
    ],
    "official": false,
    "stars": 0,
@@ -572,10 +573,13 @@
      ],
      "kind": "community",
      "developer": "BLS-ISP",
-     "name": "AdvancedPolicyManager",
+     "name": "Advanced Policy Manager",
      "description": {
       "en": "Central policy, privilege, and workstation configuration manager for Windows, Linux, and macOS with NS8 Samba AD and OpenLDAP integration",
-      "de": "Zentrale Richtlinien-, Berechtigungs- und Arbeitsplatz-Verwaltung für Windows, Linux und macOS mit NS8 Samba-AD- und OpenLDAP-Integration"
+      "de": "Zentrale Richtlinien-, Berechtigungs- und Arbeitsplatz-Verwaltung für Windows, Linux und macOS mit NS8 Samba-AD- und OpenLDAP-Integration",
+      "it": "Gestione centralizzata di policy, privilegi e configurazioni per workstation Windows, Linux e macOS con integrazione NS8 Samba AD e OpenLDAP",
+      "fr": "Gestionnaire centralisé de stratégies, de privilèges et de postes de travail Windows, Linux et macOS avec intégration NS8 Samba AD et OpenLDAP",
+      "es": "Gestor centralizado de políticas, privilegios y estaciones de trabajo Windows, Linux y macOS con integración de NS8 Samba AD y OpenLDAP"
      },
      "about": null,
      "authors": [
@@ -583,34 +587,35 @@
      ],
      "categories": [
       "monitoring",
-      "security"
+      "security",
+      "system_administration"
      ],
      "code_url": "https://github.com/BLS-ISP/ns8-advancedpolicymanager",
      "docs": {
       "documentation_url": "https://github.com/BLS-ISP/ns8-advancedpolicymanager#readme",
       "bug_url": "https://github.com/BLS-ISP/ns8-advancedpolicymanager/issues",
-      "terms_url": "https://github.com/BLS-ISP/ns8-advancedpolicymanager/blob/main/LICENSE",
+      "terms_url": "https://github.com/BLS-ISP/ns8-advancedpolicymanager/blob/main/PRIVACY.md",
       "relnotes_url": "https://github.com/BLS-ISP/ns8-advancedpolicymanager/releases"
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/03-agent-rollout.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/01-policy-builder.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/03-agent-rollout.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/02-policy-simulator.png"
      ],
      "versions": [
       {
-       "tag": "1.1.0",
+       "tag": "1.2.0",
        "testing": false
       }
      ],
-     "stable": "1.1.0",
+     "stable": "1.2.0",
      "testing": null,
      "min_core": "3.0.0-0",
      "tech": {
       "rootfull": false,
       "images": [
-       "bls-isp/advancedpolicymanager-app:1.1.0"
+       "bls-isp/advancedpolicymanager-app:1.2.0"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -624,11 +629,11 @@
      },
      "source": "ghcr.io/bls-isp/advancedpolicymanager",
      "stars": 0,
-     "pushed_at": "2026-11-23T19:13:48Z",
+     "pushed_at": "2026-12-09T07:33:01Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
-      "topic": false,
+      "topic": true,
       "categories": true,
       "logo": true,
       "screenshots": true,
@@ -638,7 +643,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": null
+     "released_at": "2026-12-09T07:36:51Z"
     }
    ]
   },
@@ -1392,7 +1397,7 @@
      },
      "source": "ghcr.io/stephdl/bigbluebutton",
      "stars": 0,
-     "pushed_at": "2026-12-08T10:05:25Z",
+     "pushed_at": "2026-12-09T07:52:57Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -1990,7 +1995,7 @@
      },
      "source": "ghcr.io/stephdl/calrs",
      "stars": 0,
-     "pushed_at": "2026-12-08T10:05:31Z",
+     "pushed_at": "2026-12-09T08:08:42Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -2261,8 +2266,8 @@
   {
    "id": "central-monitoring-collector",
    "categories": [
-    "administration",
-    "monitoring"
+    "monitoring",
+    "system_administration"
    ],
    "official": false,
    "stars": 0,
@@ -2276,16 +2281,19 @@
      "developer": "BLS-ISP",
      "name": "Central Monitoring Collector",
      "description": {
-      "en": "Lightweight rootless Grafana Alloy telemetry and log collector pushing NethServer 8 and customer LAN infrastructure metrics (Proxmox VE, Windows, Linux, SNMP v2c/v3, Syslog) to Central Monitoring Hub over HTTPS.",
-      "de": "Leichtgewichtiger Rootless-Grafana-Alloy-Standortkollektor zum sicheren ausgehenden HTTPS-Push von NethServer-8- und Kunden-LAN-Metriken (Proxmox VE, Windows, Linux, SNMP v2c/v3, Syslog) an den Central Monitoring Hub."
+      "en": "Lightweight rootless Grafana Alloy telemetry and log collector pushing NethServer 8 (cgroups v2 pods, Restic backups) and customer LAN metrics (Proxmox VE, Windows, Linux, SNMP v2c/v3, Syslog) to Central Monitoring Hub over HTTPS.",
+      "de": "Leichtgewichtiger Rootless-Grafana-Alloy-Standortkollektor zum sicheren ausgehenden HTTPS-Push von NethServer-8- (cgroups-v2-Pods, Restic-Backups) und Kunden-LAN-Metriken (Proxmox VE, Windows, Linux, SNMP v2c/v3, Syslog) an den Central Monitoring Hub.",
+      "it": "Collettore leggero rootless basato su Grafana Alloy per l'invio sicuro via HTTPS di metriche e log di NethServer 8 (pod cgroups v2, backup Restic) e dell'infrastruttura LAN (Proxmox VE, Windows, Linux, SNMP v2c/v3, Syslog) a Central Monitoring Hub.",
+      "fr": "Collecteur léger sans privilèges root basé sur Grafana Alloy transmettant en HTTPS les métriques et journaux de NethServer 8 (pods cgroups v2, sauvegardes Restic) et du réseau local client (Proxmox VE, Windows, Linux, SNMP v2c/v3, Syslog) vers Central Monitoring Hub.",
+      "es": "Colector ligero sin privilegios root basado en Grafana Alloy para enviar de forma segura por HTTPS métricas y registros de NethServer 8 (pods cgroups v2, copias Restic) y de la red LAN del cliente (Proxmox VE, Windows, Linux, SNMP v2c/v3, Syslog) a Central Monitoring Hub."
      },
      "about": null,
      "authors": [
       "BLS-ISP"
      ],
      "categories": [
-      "administration",
-      "monitoring"
+      "monitoring",
+      "system_administration"
      ],
      "code_url": "https://github.com/BLS-ISP/ns8-centralmonitoringservice",
      "docs": {
@@ -2296,15 +2304,16 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-collector/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-collector/screenshots/screen1.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-collector/screenshots/02-collector-ns8-cgroups-harvest.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-collector/screenshots/01-collector-status-targets.png"
      ],
      "versions": [
       {
-       "tag": "1.1.0",
+       "tag": "1.1.1",
        "testing": false
       }
      ],
-     "stable": "1.1.0",
+     "stable": "1.1.1",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
@@ -2323,12 +2332,12 @@
      },
      "source": "ghcr.io/bls-isp/central-monitoring-collector",
      "stars": 0,
-     "pushed_at": "2026-11-23T18:54:39Z",
+     "pushed_at": "2026-12-09T07:49:51Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
-      "topic": false,
-      "categories": false,
+      "topic": true,
+      "categories": true,
       "logo": true,
       "screenshots": true,
       "description": true,
@@ -2337,15 +2346,15 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-23T17:52:03Z"
+     "released_at": "2026-12-09T07:46:19Z"
     }
    ]
   },
   {
    "id": "central-monitoring-hub",
    "categories": [
-    "administration",
-    "monitoring"
+    "monitoring",
+    "system_administration"
    ],
    "official": false,
    "stars": 0,
@@ -2360,15 +2369,18 @@
      "name": "Central Monitoring Hub",
      "description": {
       "en": "Multi-tenant MSP monitoring, logging, alerting, and Grafana portal hub for NethServer 8, Linux, Windows, Proxmox VE, Web/SSL, and SNMP infrastructure.",
-      "de": "Mandantenfähiger MSP-Monitoring-, Logging-, Alerting- und Grafana-Portal-Hub für NethServer 8, Linux, Windows, Proxmox VE, Web/SSL und SNMP-Infrastrukturen."
+      "de": "Mandantenfähiger MSP-Monitoring-, Logging-, Alerting- und Grafana-Portal-Hub für NethServer 8, Linux, Windows, Proxmox VE, Web/SSL und SNMP-Infrastrukturen.",
+      "it": "Hub centralizzato MSP multi-tenant di monitoraggio, logging, alerting e portale Grafana per infrastrutture NethServer 8, Linux, Windows, Proxmox VE, Web/SSL e SNMP.",
+      "fr": "Hub central MSP multi-locataire de supervision, journalisation, alertes et portail Grafana pour infrastructures NethServer 8, Linux, Windows, Proxmox VE, Web/SSL et SNMP.",
+      "es": "Hub central MSP multiinquilino de monitorización, registros, alertas y portal Grafana para infraestructuras NethServer 8, Linux, Windows, Proxmox VE, Web/SSL y SNMP."
      },
      "about": null,
      "authors": [
       "BLS-ISP"
      ],
      "categories": [
-      "administration",
-      "monitoring"
+      "monitoring",
+      "system_administration"
      ],
      "code_url": "https://github.com/BLS-ISP/ns8-centralmonitoringservice",
      "docs": {
@@ -2379,21 +2391,24 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/screen1.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/03-grafana-noc-executive.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/04-grafana-ns8-pods-restic.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/02-hub-settings-ad-multiselect.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/01-hub-tenants-portal.png"
      ],
      "versions": [
       {
-       "tag": "1.1.0",
+       "tag": "1.1.1",
        "testing": false
       }
      ],
-     "stable": "1.1.0",
+     "stable": "1.1.1",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "bls-isp/central-monitoring-hub-gateway:1.1.0",
+       "bls-isp/central-monitoring-hub-gateway:1.1.1",
        "prometheus/prometheus:v2.54.1",
        "prometheus/alertmanager:v0.27.0",
        "grafana/loki:3.1.1",
@@ -2419,12 +2434,12 @@
      },
      "source": "ghcr.io/bls-isp/central-monitoring-hub",
      "stars": 0,
-     "pushed_at": "2026-11-23T18:54:39Z",
+     "pushed_at": "2026-12-09T07:49:51Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
-      "topic": false,
-      "categories": false,
+      "topic": true,
+      "categories": true,
       "logo": true,
       "screenshots": true,
       "description": true,
@@ -2433,7 +2448,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-23T17:52:03Z"
+     "released_at": "2026-12-09T07:46:19Z"
     }
    ]
   },
@@ -3463,7 +3478,7 @@
      },
      "source": "ghcr.io/nethserver/crowdsec",
      "stars": 1,
-     "pushed_at": "2026-12-08T08:18:21Z",
+     "pushed_at": "2026-12-09T09:32:08Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4054,7 +4069,7 @@
      },
      "source": "ghcr.io/stephdl/discourse",
      "stars": 0,
-     "pushed_at": "2026-12-08T07:42:54Z",
+     "pushed_at": "2026-12-09T08:13:07Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -5633,7 +5648,7 @@
      },
      "source": "ghcr.io/platypuschan/fail2ban-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-08T04:15:37Z",
+     "pushed_at": "2026-12-08T23:10:23Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -6440,12 +6455,12 @@
      ],
      "versions": [
       {
-       "tag": "0.0.1-testing.1",
-       "testing": true
+       "tag": "1.0.0",
+       "testing": false
       }
      ],
-     "stable": null,
-     "testing": "0.0.1-testing.1",
+     "stable": "1.0.0",
+     "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
@@ -6463,7 +6478,7 @@
      },
      "source": "ghcr.io/geniusdynamics/garage",
      "stars": 0,
-     "pushed_at": "2026-12-08T19:15:14Z",
+     "pushed_at": "2026-12-08T19:15:32Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -6477,7 +6492,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-08T15:51:06Z"
+     "released_at": "2026-12-08T19:15:14Z"
     }
    ]
   },
@@ -6809,7 +6824,7 @@
      "archived": false,
      "owner_type": "Organization",
      "checks": {
-      "topic": false,
+      "topic": true,
       "categories": true,
       "logo": true,
       "screenshots": false,
@@ -6982,7 +6997,7 @@
      },
      "source": "ghcr.io/stephdl/glpi",
      "stars": 0,
-     "pushed_at": "2026-12-08T04:52:48Z",
+     "pushed_at": "2026-12-09T07:32:13Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -9814,7 +9829,7 @@
      },
      "source": "ghcr.io/stephdl/lam",
      "stars": 0,
-     "pushed_at": "2026-12-08T10:29:10Z",
+     "pushed_at": "2026-12-09T08:24:27Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10355,7 +10370,7 @@
      },
      "source": "ghcr.io/stephdl/lemp",
      "stars": 0,
-     "pushed_at": "2026-12-08T07:42:04Z",
+     "pushed_at": "2026-12-09T08:34:42Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10751,7 +10766,7 @@
      },
      "source": "ghcr.io/nethserver/mail",
      "stars": 3,
-     "pushed_at": "2026-12-08T07:31:10Z",
+     "pushed_at": "2026-12-09T09:39:05Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -10772,7 +10787,8 @@
   {
    "id": "mail-toolbox",
    "categories": [
-    "collaboration"
+    "collaboration",
+    "office"
    ],
    "official": false,
    "stars": 0,
@@ -10794,32 +10810,36 @@
       "BLS-ISP"
      ],
      "categories": [
-      "collaboration"
+      "collaboration",
+      "office"
      ],
      "code_url": "https://github.com/BLS-ISP/ns8-mailtoolbox",
      "docs": {
       "documentation_url": "https://github.com/BLS-ISP/ns8-mailtoolbox#readme",
       "bug_url": "https://github.com/BLS-ISP/ns8-mailtoolbox/issues",
-      "terms_url": "https://github.com/BLS-ISP/ns8-mailtoolbox/blob/main/LICENSE",
+      "terms_url": "https://github.com/BLS-ISP/ns8-mailtoolbox/blob/main/PRIVACY.md",
       "relnotes_url": "https://github.com/BLS-ISP/ns8-mailtoolbox/releases"
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/screen1.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/02-mailboxes-and-vacation.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/04-connectors-imapsync-bridge.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/03-signatures-and-tracking.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/01-status-dashboard.png"
      ],
      "versions": [
       {
-       "tag": "1.0.7",
+       "tag": "1.0.8",
        "testing": false
       }
      ],
-     "stable": "1.0.7",
+     "stable": "1.0.8",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "bls-isp/mail-toolbox-app:1.0.7"
+       "bls-isp/mail-toolbox-app:1.0.8"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -10833,11 +10853,11 @@
      },
      "source": "ghcr.io/bls-isp/mail-toolbox",
      "stars": 0,
-     "pushed_at": "2026-11-24T17:47:11Z",
+     "pushed_at": "2026-12-09T07:52:44Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
-      "topic": false,
+      "topic": true,
       "categories": true,
       "logo": true,
       "screenshots": true,
@@ -10847,7 +10867,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": null
+     "released_at": "2026-12-09T07:52:45Z"
     }
    ]
   },
@@ -11228,8 +11248,8 @@
      ],
      "versions": [
       {
-       "tag": "3.0.0-dev.2",
-       "testing": true
+       "tag": "3.0.0",
+       "testing": false
       },
       {
        "tag": "2.4.10",
@@ -11244,14 +11264,14 @@
        "testing": false
       }
      ],
-     "stable": "2.4.10",
-     "testing": "3.0.0-dev.2",
+     "stable": "3.0.0",
+     "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "postgres:17.11-alpine",
-       "mattermost/mattermost-team-edition:10.11.26"
+       "postgres:17.12-alpine",
+       "mattermost/mattermost-team-edition:11.7.16"
       ],
       "authorizations": [
        "node:fwadm",
@@ -11263,7 +11283,7 @@
      },
      "source": "ghcr.io/nethserver/mattermost",
      "stars": 0,
-     "pushed_at": "2026-12-08T08:49:45Z",
+     "pushed_at": "2026-12-09T10:54:40Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11277,7 +11297,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-20T15:28:26Z"
+     "released_at": "2026-12-09T10:54:20Z"
     }
    ]
   },
@@ -11341,7 +11361,7 @@
      },
      "source": "ghcr.io/platypuschan/maubot",
      "stars": 0,
-     "pushed_at": "2026-12-07T04:26:20Z",
+     "pushed_at": "2026-12-09T00:02:36Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -12060,7 +12080,7 @@
      },
      "source": "ghcr.io/nethserver/n8n",
      "stars": 0,
-     "pushed_at": "2026-12-08T18:53:30Z",
+     "pushed_at": "2026-12-09T09:33:22Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12612,7 +12632,7 @@
      },
      "source": "ghcr.io/nethserver/nethsecurity-controller",
      "stars": 1,
-     "pushed_at": "2026-12-08T06:57:38Z",
+     "pushed_at": "2026-12-09T09:15:49Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12666,7 +12686,7 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.8.8-testing.55",
+       "tag": "1.8.8-testing.72",
        "testing": true
       },
       {
@@ -12675,7 +12695,7 @@
       }
      ],
      "stable": "1.8.7",
-     "testing": "1.8.8-testing.55",
+     "testing": "1.8.8-testing.72",
      "min_core": "3.24.0",
      "tech": {
       "rootfull": false,
@@ -12712,7 +12732,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice",
      "stars": 9,
-     "pushed_at": "2026-12-08T10:03:27Z",
+     "pushed_at": "2026-12-09T11:38:13Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12767,7 +12787,7 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.8.2-testing.4",
+       "tag": "1.8.2-testing.8",
        "testing": true
       },
       {
@@ -12776,7 +12796,7 @@
       }
      ],
      "stable": "1.8.1",
-     "testing": "1.8.2-testing.4",
+     "testing": "1.8.2-testing.8",
      "min_core": "3.24.0",
      "tech": {
       "rootfull": false,
@@ -12796,7 +12816,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice-proxy",
      "stars": 4,
-     "pushed_at": "2026-12-08T03:24:41Z",
+     "pushed_at": "2026-12-09T11:59:41Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13409,7 +13429,7 @@
      },
      "source": "ghcr.io/platypuschan/ntfy-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-08T03:40:34Z",
+     "pushed_at": "2026-12-09T00:50:50Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -13488,7 +13508,7 @@
      },
      "source": "ghcr.io/platypuschan/obsidian-livesync",
      "stars": 0,
-     "pushed_at": "2026-12-08T11:52:39Z",
+     "pushed_at": "2026-12-08T21:50:36Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -13710,18 +13730,18 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen3-settings.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen2-nodes.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen1-status.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen4-architecture.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen4-architecture.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen2-nodes.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen3-settings.png"
      ],
      "versions": [
       {
-       "tag": "1.0.8",
+       "tag": "1.0.9",
        "testing": false
       }
      ],
-     "stable": "1.0.8",
+     "stable": "1.0.9",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
@@ -13743,11 +13763,11 @@
      },
      "source": "ghcr.io/bls-isp/okd",
      "stars": 0,
-     "pushed_at": "2026-12-06T22:39:32Z",
+     "pushed_at": "2026-12-09T07:27:10Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
-      "topic": false,
+      "topic": true,
       "categories": true,
       "logo": true,
       "screenshots": true,
@@ -13757,7 +13777,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-06T22:39:30Z"
+     "released_at": "2026-12-09T07:27:08Z"
     }
    ]
   },
@@ -14069,7 +14089,7 @@
      },
      "source": "ghcr.io/nethserver/openldap",
      "stars": 0,
-     "pushed_at": "2026-11-14T05:28:30Z",
+     "pushed_at": "2026-12-09T09:13:14Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -14161,6 +14181,92 @@
       "license": true
      },
      "released_at": "2026-11-24T09:12:18Z"
+    }
+   ]
+  },
+  {
+   "id": "opensearch",
+   "categories": [
+    "database",
+    "monitoring"
+   ],
+   "official": false,
+   "stars": 0,
+   "variants": [
+    {
+     "module_id": "opensearch",
+     "forges": [
+      "geniusdynamics"
+     ],
+     "kind": "community",
+     "developer": "geniusdynamics",
+     "name": "OpenSearch",
+     "description": {
+      "en": "OpenSearch is a distributed search and analytics engine with OpenSearch Dashboards as its web interface: full-text search, log analytics, visualizations and dashboards, with the security plugin enabled and optional single sign-on.",
+      "it": "OpenSearch è un motore distribuito di ricerca e analisi con OpenSearch Dashboards come interfaccia web: ricerca full-text, analisi dei log, visualizzazioni e dashboard, con il plugin di sicurezza attivo e single sign-on opzionale."
+     },
+     "about": null,
+     "authors": [
+      "Genius Dynamics"
+     ],
+     "categories": [
+      "database",
+      "monitoring"
+     ],
+     "code_url": "https://github.com/geniusdynamics/ns8-opensearch",
+     "docs": {
+      "documentation_url": "https://github.com/geniusdynamics/ns8-opensearch#readme",
+      "bug_url": "https://github.com/geniusdynamics/ns8-opensearch/issues",
+      "relnotes_url": "https://github.com/geniusdynamics/ns8-opensearch/releases"
+     },
+     "logo": "https://forge.genius.ke/ns8/updates/opensearch/logo.png",
+     "screenshots": [
+      "https://forge.genius.ke/ns8/updates/opensearch/screenshots/01-discover.png",
+      "https://forge.genius.ke/ns8/updates/opensearch/screenshots/02-visualization-editor.png"
+     ],
+     "versions": [
+      {
+       "tag": "1.0.0",
+       "testing": false
+      }
+     ],
+     "stable": "1.0.0",
+     "testing": null,
+     "min_core": "3.20.1",
+     "tech": {
+      "rootfull": false,
+      "images": [
+       "opensearchproject/opensearch:3.10.0",
+       "opensearchproject/opensearch-dashboards:3.10.0"
+      ],
+      "authorizations": [
+       "traefik@node:routeadm",
+       "cluster:accountconsumer",
+       "idp@any:clientadm",
+       "keycloak@any:clientadm",
+       "lemonldapng@any:clientadm"
+      ],
+      "tcp_ports": 2,
+      "udp_ports": 0,
+      "volumes": []
+     },
+     "source": "ghcr.io/geniusdynamics/opensearch",
+     "stars": 0,
+     "pushed_at": "2026-12-09T05:00:17Z",
+     "archived": false,
+     "owner_type": "Organization",
+     "checks": {
+      "topic": true,
+      "categories": true,
+      "logo": true,
+      "screenshots": true,
+      "description": true,
+      "translations": true,
+      "docs": true,
+      "min_core": true,
+      "license": true
+     },
+     "released_at": "2026-12-08T20:47:12Z"
     }
    ]
   },
@@ -15542,7 +15648,7 @@
      },
      "source": "ghcr.io/stephdl/pihole",
      "stars": 0,
-     "pushed_at": "2026-12-08T10:29:55Z",
+     "pushed_at": "2026-12-09T08:50:20Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -15626,7 +15732,7 @@
      },
      "source": "ghcr.io/nethserver/piler",
      "stars": 0,
-     "pushed_at": "2026-12-08T18:39:46Z",
+     "pushed_at": "2026-12-09T02:37:47Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -16145,9 +16251,9 @@
     {
      "module_id": "powerdns",
      "forges": [
-      "danb35"
+      "nethforge"
      ],
-     "kind": "community",
+     "kind": "nethforge",
      "developer": "danb35",
      "name": "Powerdns",
      "description": {
@@ -16176,12 +16282,13 @@
       "bug_url": "https://github.com/danb35/ns8-powerdns/issues",
       "relnotes_url": "https://github.com/danb35/ns8-powerdns/releases"
      },
-     "logo": "https://danb35.github.io/ns8-repomd/powerdns/logo.png",
+     "logo": "https://forge.nethserver.org/ns8/updates/powerdns/logo.png",
      "screenshots": [
-      "https://danb35.github.io/ns8-repomd/powerdns/screenshots/1-status.png",
-      "https://danb35.github.io/ns8-repomd/powerdns/screenshots/2-zone-details.png",
-      "https://danb35.github.io/ns8-repomd/powerdns/screenshots/3-delegation-check.png",
-      "https://danb35.github.io/ns8-repomd/powerdns/screenshots/4-replication.png"
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/4-delegation-check.png",
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/2-zones.png",
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/5-replication.png",
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/1-status.png",
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/3-zone-details.png"
      ],
      "versions": [
       {
@@ -16208,7 +16315,7 @@
      },
      "source": "ghcr.io/danb35/powerdns",
      "stars": 0,
-     "pushed_at": "2026-12-08T08:54:29Z",
+     "pushed_at": "2026-12-09T11:41:46Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16319,7 +16426,7 @@
      },
      "source": "ghcr.io/stephdl/privatebin",
      "stars": 0,
-     "pushed_at": "2026-12-08T05:44:54Z",
+     "pushed_at": "2026-12-09T08:10:42Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16423,8 +16530,7 @@
   {
    "id": "proxmox",
    "categories": [
-    "administration",
-    "network"
+    "system_administration"
    ],
    "official": false,
    "stars": 0,
@@ -16446,8 +16552,7 @@
       "BLS-ISP"
      ],
      "categories": [
-      "administration",
-      "network"
+      "system_administration"
      ],
      "code_url": "https://github.com/BLS-ISP/ns8-proxmox",
      "docs": {
@@ -16487,8 +16592,8 @@
      "archived": false,
      "owner_type": "Organization",
      "checks": {
-      "topic": false,
-      "categories": false,
+      "topic": true,
+      "categories": true,
       "logo": true,
       "screenshots": false,
       "description": true,
@@ -16566,7 +16671,7 @@
      },
      "source": "ghcr.io/platypuschan/proxmox-datacenter-manager",
      "stars": 0,
-     "pushed_at": "2026-12-08T12:59:42Z",
+     "pushed_at": "2026-12-09T00:01:22Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16831,7 +16936,7 @@
      },
      "source": "ghcr.io/stephdl/qbittorrent",
      "stars": 0,
-     "pushed_at": "2026-12-08T05:13:18Z",
+     "pushed_at": "2026-12-09T05:58:16Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17008,7 +17113,7 @@
      },
      "source": "ghcr.io/stephdl/roadwarrior",
      "stars": 0,
-     "pushed_at": "2026-12-08T09:54:47Z",
+     "pushed_at": "2026-12-09T07:49:41Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -18115,7 +18220,7 @@
      },
      "source": "ghcr.io/tebbiworld/snipeit",
      "stars": 1,
-     "pushed_at": "2026-12-05T12:35:28Z",
+     "pushed_at": "2026-12-09T09:52:41Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -18218,7 +18323,8 @@
    "id": "softwaremanager",
    "categories": [
     "monitoring",
-    "security"
+    "security",
+    "system_administration"
    ],
    "official": false,
    "stars": 0,
@@ -18232,8 +18338,11 @@
      "developer": "BLS-ISP",
      "name": "SoftwareManager",
      "description": {
-      "en": "Central endpoint, OS patch, and self-service Software Center manager for Windows and Linux workstations and servers",
-      "de": "Zentrales Endpoint-, Betriebssystem-Patch- und Self-Service-Software-Center-Management für Windows- und Linux-Systeme"
+      "en": "Central endpoint, OS patch, and self-service Software Center manager for Windows, Linux, and macOS workstations and servers",
+      "de": "Zentrales Endpoint-, Betriebssystem-Patch- und Self-Service-Software-Center-Management für Windows-, Linux- und macOS-Systeme",
+      "it": "Gestione centralizzata di endpoint, patch di sistema operativo e Software Center self-service per workstation e server Windows, Linux e macOS",
+      "fr": "Gestion centralisée des postes, correctifs système et Software Center libre-service pour postes de travail et serveurs Windows, Linux et macOS",
+      "es": "Gestión centralizada de endpoints, parches de sistema operativo y Software Center de autoservicio para estaciones y servidores Windows, Linux y macOS"
      },
      "about": null,
      "authors": [
@@ -18241,7 +18350,8 @@
      ],
      "categories": [
       "monitoring",
-      "security"
+      "security",
+      "system_administration"
      ],
      "code_url": "https://github.com/BLS-ISP/ns8-softwaremanager",
      "docs": {
@@ -18252,25 +18362,28 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/logo.png",
      "screenshots": [
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/01-admin-dashboard-dark.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/07-macos-homebrew-catalog.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/02-software-catalog-light.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/04-reboot-grace-countdown.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/03-client-software-center.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/02-software-catalog-light.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/01-admin-dashboard-dark.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/06-macos-mdm-rollout.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/05-fleet-bulk-controls.png"
      ],
      "versions": [
       {
-       "tag": "1.2.0",
+       "tag": "1.2.1",
        "testing": false
       }
      ],
-     "stable": "1.2.0",
+     "stable": "1.2.1",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:16-alpine",
-       "bls-isp/softwaremanager-app:1.2.0"
+       "bls-isp/softwaremanager-app:1.2.1"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -18285,11 +18398,11 @@
      },
      "source": "ghcr.io/bls-isp/softwaremanager",
      "stars": 0,
-     "pushed_at": "2026-11-23T19:31:44Z",
+     "pushed_at": "2026-12-09T07:44:25Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
-      "topic": false,
+      "topic": true,
       "categories": true,
       "logo": true,
       "screenshots": true,
@@ -18299,7 +18412,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": null
+     "released_at": "2026-12-09T07:55:55Z"
     }
    ]
   },
@@ -18801,7 +18914,7 @@
      },
      "source": "ghcr.io/stephdl/sympa",
      "stars": 0,
-     "pushed_at": "2026-12-08T05:07:49Z",
+     "pushed_at": "2026-12-09T08:04:55Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -18816,6 +18929,103 @@
       "license": true
      },
      "released_at": "2026-12-01T16:47:04Z"
+    }
+   ]
+  },
+  {
+   "id": "syncthing",
+   "categories": [
+    "collaboration"
+   ],
+   "official": false,
+   "stars": 0,
+   "variants": [
+    {
+     "module_id": "syncthing",
+     "forges": [
+      "stephdl"
+     ],
+     "kind": "community",
+     "developer": "stephdl",
+     "name": "Syncthing",
+     "description": {
+      "en": "Continuous file synchronization between computers, phones and servers, with login of the domain users.",
+      "fr": "Synchronisation continue de fichiers entre ordinateurs, téléphones et serveurs, avec connexion des utilisateurs du domaine.",
+      "it": "Sincronizzazione continua di file tra computer, telefoni e server, con accesso degli utenti del dominio.",
+      "de": "Kontinuierliche Dateisynchronisation zwischen Computern, Telefonen und Servern, mit Anmeldung der Domainbenutzer.",
+      "es": "Sincronización continua de archivos entre ordenadores, teléfonos y servidores, con inicio de sesión de usuarios del dominio.",
+      "pt": "Sincronização contínua de ficheiros entre computadores, telemóveis e servidores, com início de sessão dos utilizadores do domínio.",
+      "pt_BR": "Sincronização contínua de arquivos entre computadores, celulares e servidores, com login dos usuários do domínio.",
+      "eu": "Fitxategien etengabeko sinkronizazioa ordenagailu, telefono eta zerbitzarien artean, domeinuko erabiltzaileen saio hasierarekin."
+     },
+     "about": null,
+     "authors": [
+      "Stephane de Labrusse"
+     ],
+     "categories": [
+      "collaboration"
+     ],
+     "code_url": "https://github.com/stephdl/ns8-syncthing",
+     "docs": {
+      "documentation_url": "https://github.com/stephdl/ns8-syncthing#readme",
+      "bug_url": "https://github.com/stephdl/dev/issues"
+     },
+     "logo": "https://forge.de-labrusse.fr/ns8/updates/syncthing/logo.png",
+     "screenshots": [
+      "https://forge.de-labrusse.fr/ns8/updates/syncthing/screenshots/screen3.png",
+      "https://forge.de-labrusse.fr/ns8/updates/syncthing/screenshots/screen1.png",
+      "https://forge.de-labrusse.fr/ns8/updates/syncthing/screenshots/screen2.png"
+     ],
+     "versions": [
+      {
+       "tag": "0.0.3",
+       "testing": false
+      },
+      {
+       "tag": "0.0.2",
+       "testing": false
+      },
+      {
+       "tag": "0.0.1",
+       "testing": false
+      }
+     ],
+     "stable": "0.0.3",
+     "testing": null,
+     "min_core": "3.20.1",
+     "tech": {
+      "rootfull": false,
+      "images": [
+       "syncthing/syncthing:2.1.7"
+      ],
+      "authorizations": [
+       "traefik@node:routeadm",
+       "node:fwadm",
+       "cluster:accountconsumer"
+      ],
+      "tcp_ports": 2,
+      "udp_ports": 1,
+      "volumes": [
+       "syncthing-data"
+      ]
+     },
+     "source": "ghcr.io/stephdl/syncthing",
+     "stars": 0,
+     "pushed_at": "2026-12-08T20:58:34Z",
+     "archived": false,
+     "owner_type": "User",
+     "checks": {
+      "topic": false,
+      "categories": true,
+      "logo": true,
+      "screenshots": true,
+      "description": true,
+      "translations": true,
+      "docs": true,
+      "min_core": true,
+      "license": true
+     },
+     "released_at": "2026-12-08T20:58:35Z"
     }
    ]
   },
@@ -18964,7 +19174,7 @@
      },
      "source": "ghcr.io/mrmarkuz/tailscale",
      "stars": 0,
-     "pushed_at": "2026-12-08T05:09:19Z",
+     "pushed_at": "2026-12-09T07:10:02Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -19129,7 +19339,7 @@
      },
      "source": "ghcr.io/danb35/theme",
      "stars": 1,
-     "pushed_at": "2026-12-08T05:20:45Z",
+     "pushed_at": "2026-12-08T22:53:15Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20205,8 +20415,8 @@
   {
    "id": "vpnportal",
    "categories": [
-    "network",
-    "security"
+    "security",
+    "system_administration"
    ],
    "official": false,
    "stars": 0,
@@ -20221,15 +20431,18 @@
      "name": "VPN Portal",
      "description": {
       "en": "Business Roadwarrior & Site-to-Site VPN (WireGuard & IPv4/IPv6 DS-Lite OpenVPN TCP Fallback) with NS8 Active Directory / OpenLDAP user lifecycle sync, TOTP 2FA Self-Service Portal, and compliance Audit Logging",
-      "de": "Business-Einwahl- & Standort-VPN (WireGuard & IPv4/IPv6 DS-Lite OpenVPN-TCP-Fallback) mit NS8 Active Directory- / OpenLDAP-Synchronisation, TOTP-2FA Self-Service-Portal und Compliance-Audit-Protokoll"
+      "de": "Business-Einwahl- & Standort-VPN (WireGuard & IPv4/IPv6 DS-Lite OpenVPN-TCP-Fallback) mit NS8 Active Directory- / OpenLDAP-Synchronisation, TOTP-2FA Self-Service-Portal und Compliance-Audit-Protokoll",
+      "it": "VPN aziendale Roadwarrior e Site-to-Site (WireGuard e fallback TCP OpenVPN IPv4/IPv6 DS-Lite) con sincronizzazione utenti NS8 Active Directory / OpenLDAP, portale Self-Service con 2FA TOTP e registro di audit di conformità",
+      "fr": "VPN d'entreprise Roadwarrior et Site-to-Site (WireGuard et secours TCP OpenVPN IPv4/IPv6 DS-Lite) avec synchronisation des utilisateurs NS8 Active Directory / OpenLDAP, portail en libre-service 2FA TOTP et journal d'audit de conformité",
+      "es": "VPN empresarial Roadwarrior y Site-to-Site (WireGuard y respaldo TCP OpenVPN IPv4/IPv6 DS-Lite) con sincronización de usuarios NS8 Active Directory / OpenLDAP, portal de autoservicio 2FA TOTP y registro de auditoría de cumplimiento"
      },
      "about": null,
      "authors": [
       "BLS-ISP"
      ],
      "categories": [
-      "network",
-      "security"
+      "security",
+      "system_administration"
      ],
      "code_url": "https://github.com/BLS-ISP/ns8-vpnportal",
      "docs": {
@@ -20240,21 +20453,24 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen1.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen4.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen1.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen2.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen3.png"
      ],
      "versions": [
       {
-       "tag": "1.0.4",
+       "tag": "1.0.5",
        "testing": false
       }
      ],
-     "stable": "1.0.4",
+     "stable": "1.0.5",
      "testing": null,
      "min_core": "3.2.0",
      "tech": {
       "rootfull": true,
       "images": [
-       "bls-isp/vpn-controller:1.0.4"
+       "bls-isp/vpn-controller:1.0.5"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -20267,12 +20483,12 @@
      },
      "source": "ghcr.io/bls-isp/vpnportal",
      "stars": 0,
-     "pushed_at": "2026-11-23T18:31:49Z",
+     "pushed_at": "2026-12-09T07:43:57Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
-      "topic": false,
-      "categories": false,
+      "topic": true,
+      "categories": true,
       "logo": true,
       "screenshots": true,
       "description": true,
@@ -20281,7 +20497,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": null
+     "released_at": "2026-12-09T07:44:33Z"
     }
    ]
   },
@@ -20579,7 +20795,7 @@
      },
      "source": "ghcr.io/stephdl/wazuh",
      "stars": 0,
-     "pushed_at": "2026-12-08T13:28:15Z",
+     "pushed_at": "2026-12-09T07:21:25Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
