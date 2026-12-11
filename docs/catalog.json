@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:44:28+00:00",
+ "generated_at": "2026-12-11T16:01:26+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -302,7 +302,7 @@
      },
      "source": "ghcr.io/stephdl/backuppc",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:26:26Z",
+     "pushed_at": "2026-12-11T15:44:13Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -440,17 +440,17 @@
      ],
      "versions": [
       {
-       "tag": "1.2.0",
+       "tag": "1.3.0",
        "testing": false
       }
      ],
-     "stable": "1.2.0",
+     "stable": "1.3.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "surrealdb/surrealdb:v3.0"
+       "surrealdb/surrealdb:v3.3.5"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -461,7 +461,7 @@
      },
      "source": "ghcr.io/geniusdynamics/surrealdb",
      "stars": 1,
-     "pushed_at": "2026-12-10T09:43:56Z",
+     "pushed_at": "2026-12-11T13:04:03Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -475,7 +475,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T14:34:29Z"
+     "released_at": "2026-12-11T13:04:03Z"
     }
    ]
   },
@@ -765,8 +765,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/agentzeroai/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/settings-page-ui.png",
-      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/prompts.png"
+      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/prompts.png",
+      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/settings-page-ui.png"
      ],
      "versions": [
       {
@@ -1090,9 +1090,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/authentik/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen.png",
       "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen.png"
      ],
      "versions": [
       {
@@ -1381,6 +1381,10 @@
      "screenshots": [],
      "versions": [
       {
+       "tag": "1.4.0",
+       "testing": false
+      },
+      {
        "tag": "1.3.4",
        "testing": false
       },
@@ -1435,42 +1439,36 @@
       {
        "tag": "1.0.3",
        "testing": false
-      },
-      {
-       "tag": "1.0.2",
-       "testing": false
       }
      ],
-     "stable": "1.3.4",
+     "stable": "1.4.0",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "alangecker/bbb-docker-web:v3.0.39",
-       "alangecker/bbb-docker-freeswitch:v1.11.3-v3.0.39",
-       "alangecker/bbb-docker-nginx:v3.0.39-v5.4.8-1.29",
-       "alangecker/bbb-docker-etherpad:2.4.2-s8328b77-p88f3f6b",
-       "alangecker/bbb-docker-pads:v1.5.8",
-       "alangecker/bbb-docker-bbb-export-annotations:v3.0.39",
-       "alangecker/bbb-docker-webrtc-sfu:v2.24.0",
+       "alangecker/bbb-docker-web:v4.0.3",
+       "alangecker/bbb-docker-nginx:v4.0.3-v5.4.8-1.31",
+       "alangecker/bbb-docker-livekit:v1.13.11",
+       "alangecker/bbb-shared-notes-server:v4.0.3",
+       "alangecker/bbb-docker-bbb-export-annotations:v4.0.3",
+       "alangecker/bbb-docker-webrtc-sfu:v2.25.0-beta.3",
        "alangecker/bbb-docker-webrtc-recorder:v0.19.0",
-       "alangecker/bbb-docker-fsesl-akka:v3.0.39",
-       "alangecker/bbb-docker-apps-akka:v3.0.39",
-       "alangecker/bbb-docker-graphql-server:v3.0.39",
-       "alangecker/bbb-docker-graphql-actions:v3.0.39",
-       "alangecker/bbb-docker-graphql-middleware:v3.0.39",
-       "alangecker/bbb-docker-recordings:v3.0.39",
+       "alangecker/bbb-docker-apps-akka:v4.0.3",
+       "alangecker/bbb-docker-graphql-server:v4.0.3",
+       "alangecker/bbb-docker-graphql-actions:v4.0.3",
+       "alangecker/bbb-docker-graphql-middleware:v4.0.3",
+       "alangecker/bbb-docker-recordings:v4.0.3",
        "bigbluebutton/greenlight:v3.9.2.1",
        "postgres:16.16-alpine",
-       "redis:8.12.0-alpine",
+       "redis:8.12.1-alpine",
        "processone/eturnal:1.12.3"
       ],
       "authorizations": [
-       "node:fwadm",
+       "node:fwadm,portsadm",
        "traefik@node:routeadm"
       ],
-      "tcp_ports": 2,
+      "tcp_ports": 3,
       "udp_ports": 9216,
       "volumes": [
        "bigbluebutton",
@@ -1480,7 +1478,7 @@
      },
      "source": "ghcr.io/stephdl/bigbluebutton",
      "stars": 0,
-     "pushed_at": "2026-12-10T23:31:51Z",
+     "pushed_at": "2026-12-11T14:51:24Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -1494,7 +1492,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-01T16:45:42Z"
+     "released_at": "2026-12-11T14:33:30Z"
     }
    ]
   },
@@ -1614,23 +1612,23 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/bookstack/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen2.png",
       "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen.png",
-      "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/bookstack/screenshots/screen.png"
      ],
      "versions": [
       {
-       "tag": "1.4.0",
+       "tag": "1.5.0",
        "testing": false
       }
      ],
-     "stable": "1.4.0",
+     "stable": "1.5.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mariadb:10.11.19",
+       "mariadb:10.11.20",
        "linuxserver/bookstack:v26.09.2-ls292"
       ],
       "authorizations": [
@@ -1642,7 +1640,7 @@
      },
      "source": "ghcr.io/geniusdynamics/bookstack",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:03:25Z",
+     "pushed_at": "2026-12-11T11:16:14Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -1656,7 +1654,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T11:03:23Z"
+     "released_at": "2026-12-11T11:16:15Z"
     }
    ]
   },
@@ -2078,7 +2076,7 @@
      },
      "source": "ghcr.io/stephdl/calrs",
      "stars": 0,
-     "pushed_at": "2026-12-09T23:43:50Z",
+     "pushed_at": "2026-12-11T07:31:25Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -2569,9 +2567,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/checkcle/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen3.png"
      ],
      "versions": [
       {
@@ -3057,9 +3055,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/clientfence/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/clientfence/screenshots/01-client-dashboard.png",
+      "https://forge.genius.ke/ns8/updates/clientfence/screenshots/02-client-store.png",
       "https://forge.genius.ke/ns8/updates/clientfence/screenshots/03-hosting-domains.png",
-      "https://forge.genius.ke/ns8/updates/clientfence/screenshots/02-client-store.png"
+      "https://forge.genius.ke/ns8/updates/clientfence/screenshots/01-client-dashboard.png"
      ],
      "versions": [
       {
@@ -3323,7 +3321,7 @@
      },
      "source": "ghcr.io/nethserver/collabora",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:47:56Z",
+     "pushed_at": "2026-12-11T09:51:33Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -3375,9 +3373,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/coolify/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen3.png"
      ],
      "versions": [
       {
@@ -3385,11 +3383,11 @@
        "testing": true
       },
       {
-       "tag": "1.8.3",
+       "tag": "1.9.0",
        "testing": false
       }
      ],
-     "stable": "1.8.3",
+     "stable": "1.9.0",
      "testing": "4.0.0-beta.394",
      "min_core": "3.0.0",
      "tech": {
@@ -3408,7 +3406,7 @@
      },
      "source": "ghcr.io/geniusdynamics/coolify",
      "stars": 0,
-     "pushed_at": "2026-12-10T18:01:44Z",
+     "pushed_at": "2026-12-11T15:43:05Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -3422,7 +3420,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-10T18:01:22Z"
+     "released_at": "2026-12-11T15:00:17Z"
     }
    ]
   },
@@ -3561,7 +3559,7 @@
      },
      "source": "ghcr.io/nethserver/crowdsec",
      "stars": 1,
-     "pushed_at": "2026-12-09T09:32:08Z",
+     "pushed_at": "2026-12-11T02:07:48Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -3675,7 +3673,7 @@
      },
      "source": "ghcr.io/stephdl/cryptpad",
      "stars": 0,
-     "pushed_at": "2026-12-10T19:52:12Z",
+     "pushed_at": "2026-12-11T03:39:38Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4047,7 +4045,7 @@
      },
      "source": "ghcr.io/nethserver/dependencytrack",
      "stars": 0,
-     "pushed_at": "2026-12-08T08:26:47Z",
+     "pushed_at": "2026-12-11T01:57:17Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4152,7 +4150,7 @@
      },
      "source": "ghcr.io/stephdl/discourse",
      "stars": 0,
-     "pushed_at": "2026-12-10T23:17:39Z",
+     "pushed_at": "2026-12-11T15:42:11Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4246,7 +4244,7 @@
      },
      "source": "ghcr.io/danb35/dnsapi",
      "stars": 0,
-     "pushed_at": "2026-12-10T19:16:14Z",
+     "pushed_at": "2026-12-11T09:03:37Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4338,7 +4336,7 @@
      },
      "source": "ghcr.io/danb35/dnshelper",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:30:38Z",
+     "pushed_at": "2026-12-11T01:03:33Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4413,7 +4411,7 @@
      },
      "source": "ghcr.io/nethserver/dnsmasq",
      "stars": 1,
-     "pushed_at": "2026-12-10T02:01:35Z",
+     "pushed_at": "2026-12-11T01:43:15Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4465,24 +4463,24 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/docmost/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen3.png"
      ],
      "versions": [
       {
-       "tag": "1.4.1",
+       "tag": "1.4.2",
        "testing": false
       }
      ],
-     "stable": "1.4.1",
+     "stable": "1.4.2",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:16.16-alpine3.24",
-       "docmost/docmost:0.96",
+       "docmost/docmost:0.98.1",
        "redis:7.4.12-alpine3.22"
       ],
       "authorizations": [
@@ -4494,7 +4492,7 @@
      },
      "source": "ghcr.io/geniusdynamics/docmost",
      "stars": 0,
-     "pushed_at": "2026-12-10T18:20:02Z",
+     "pushed_at": "2026-12-11T03:20:05Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4508,7 +4506,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-15T13:31:11Z"
+     "released_at": "2026-12-11T03:19:47Z"
     }
    ]
   },
@@ -4627,23 +4625,23 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/docuseal/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/docuseal/screenshots/screen.png",
-      "https://forge.genius.ke/ns8/updates/docuseal/screenshots/screen1.png"
+      "https://forge.genius.ke/ns8/updates/docuseal/screenshots/screen1.png",
+      "https://forge.genius.ke/ns8/updates/docuseal/screenshots/screen.png"
      ],
      "versions": [
       {
-       "tag": "2.0.0",
+       "tag": "2.1.0",
        "testing": false
       }
      ],
-     "stable": "2.0.0",
+     "stable": "2.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:15.20-alpine3.24",
-       "docuseal/docuseal:2.5.2"
+       "docuseal/docuseal:2.5.3"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -4654,7 +4652,7 @@
      },
      "source": "ghcr.io/geniusdynamics/docuseal",
      "stars": 0,
-     "pushed_at": "2026-12-10T07:32:07Z",
+     "pushed_at": "2026-12-11T11:16:53Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4668,7 +4666,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T10:12:45Z"
+     "released_at": "2026-12-11T11:16:54Z"
     }
    ]
   },
@@ -4706,18 +4704,18 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/dokploy/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen3.png"
      ],
      "versions": [
       {
-       "tag": "2.0.0",
+       "tag": "2.1.0",
        "testing": false
       }
      ],
-     "stable": "2.0.0",
+     "stable": "2.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
@@ -4725,7 +4723,7 @@
       "images": [
        "postgres:16.16",
        "redis:7.4.12",
-       "dokploy/dokploy:v0.31.2"
+       "dokploy/dokploy:v0.31.8"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -4736,7 +4734,7 @@
      },
      "source": "ghcr.io/geniusdynamics/dokploy",
      "stars": 0,
-     "pushed_at": "2026-12-10T18:22:02Z",
+     "pushed_at": "2026-12-11T03:20:56Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4750,7 +4748,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T10:15:12Z"
+     "released_at": "2026-12-11T03:20:39Z"
     }
    ]
   },
@@ -4815,7 +4813,7 @@
      },
      "source": "ghcr.io/nethserver/dokuwiki",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:49:10Z",
+     "pushed_at": "2026-12-11T06:03:27Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4896,7 +4894,7 @@
      },
      "source": "ghcr.io/geniusdynamics/dolibarr",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:07:14Z",
+     "pushed_at": "2026-12-11T09:39:47Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -5003,7 +5001,7 @@
      },
      "source": "ghcr.io/stephdl/dolibarr",
      "stars": 0,
-     "pushed_at": "2026-12-10T19:52:33Z",
+     "pushed_at": "2026-12-11T01:50:35Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -5058,9 +5056,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/domainmod/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/domainmod/screenshots/02-renewal-calendar.png",
       "https://forge.genius.ke/ns8/updates/domainmod/screenshots/03-tld-pricing.png",
-      "https://forge.genius.ke/ns8/updates/domainmod/screenshots/01-domains.png",
-      "https://forge.genius.ke/ns8/updates/domainmod/screenshots/02-renewal-calendar.png"
+      "https://forge.genius.ke/ns8/updates/domainmod/screenshots/01-domains.png"
      ],
      "versions": [
       {
@@ -5249,7 +5247,7 @@
      },
      "source": "ghcr.io/nethserver/ejabberd",
      "stars": 1,
-     "pushed_at": "2026-12-10T22:48:00Z",
+     "pushed_at": "2026-12-11T06:02:02Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -5382,12 +5380,12 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/erpnext/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen6.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen5.png",
       "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen6.png",
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen5.png",
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen3.png"
      ],
      "versions": [
       {
@@ -5479,17 +5477,17 @@
      ],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.2.0",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.2.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mariadb:10.11.19",
+       "mariadb:10.11.20",
        "espocrm/espocrm:9.3.10-apache"
       ],
       "authorizations": [
@@ -5501,7 +5499,7 @@
      },
      "source": "ghcr.io/geniusdynamics/espocrm",
      "stars": 0,
-     "pushed_at": "2026-12-10T18:22:07Z",
+     "pushed_at": "2026-12-11T03:22:15Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -5515,7 +5513,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-15T13:29:26Z"
+     "released_at": "2026-12-11T03:21:56Z"
     }
    ]
   },
@@ -5657,7 +5655,7 @@
      },
      "source": "ghcr.io/mrmarkuz/euro-office",
      "stars": 0,
-     "pushed_at": "2026-12-10T20:49:40Z",
+     "pushed_at": "2026-12-11T07:51:35Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -5809,7 +5807,7 @@
      },
      "source": "ghcr.io/mrmarkuz/fetchmail",
      "stars": 0,
-     "pushed_at": "2026-12-10T21:47:37Z",
+     "pushed_at": "2026-12-11T04:25:34Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -5948,18 +5946,18 @@
      ],
      "versions": [
       {
-       "tag": "1.2.0",
+       "tag": "1.3.0",
        "testing": false
       }
      ],
-     "stable": "1.2.0",
+     "stable": "1.3.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:15.20-alpine3.24",
-       "fireflyiii/core:version-6.7.9"
+       "fireflyiii/core:version-6.7.15"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -5970,7 +5968,7 @@
      },
      "source": "ghcr.io/geniusdynamics/firefly",
      "stars": 0,
-     "pushed_at": "2026-12-10T08:47:58Z",
+     "pushed_at": "2026-12-11T03:59:57Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -5984,7 +5982,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T14:28:00Z"
+     "released_at": "2026-12-11T03:59:37Z"
     }
    ]
   },
@@ -6023,9 +6021,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/flatnotes/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen3.png"
      ],
      "versions": [
       {
@@ -6144,7 +6142,7 @@
      },
      "source": "ghcr.io/dz00te/forgejo",
      "stars": 0,
-     "pushed_at": "2026-12-10T21:14:50Z",
+     "pushed_at": "2026-12-11T05:29:23Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -6484,7 +6482,7 @@
      },
      "source": "ghcr.io/stephdl/freshrss",
      "stars": 0,
-     "pushed_at": "2026-12-09T22:14:21Z",
+     "pushed_at": "2026-12-11T15:39:04Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -6537,8 +6535,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/garage/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/garage/screenshots/01-web-admin-overview.png",
-      "https://forge.genius.ke/ns8/updates/garage/screenshots/02-web-admin-access-key.png"
+      "https://forge.genius.ke/ns8/updates/garage/screenshots/02-web-admin-access-key.png",
+      "https://forge.genius.ke/ns8/updates/garage/screenshots/01-web-admin-overview.png"
      ],
      "versions": [
       {
@@ -6617,24 +6615,24 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/gitea/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen3.png"
      ],
      "versions": [
       {
-       "tag": "2.1.0",
+       "tag": "2.2.0",
        "testing": false
       }
      ],
-     "stable": "2.1.0",
+     "stable": "2.2.0",
      "testing": null,
      "min_core": "3.2.2",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:15.20-alpine3.24",
-       "gitea/gitea:28.3.0"
+       "gitea/gitea:28.4.0"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -6647,7 +6645,7 @@
      },
      "source": "ghcr.io/geniusdynamics/gitea",
      "stars": 0,
-     "pushed_at": "2026-12-10T07:32:17Z",
+     "pushed_at": "2026-12-11T03:23:31Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -6661,7 +6659,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-14T19:52:32Z"
+     "released_at": "2026-12-11T03:23:12Z"
     }
    ]
   },
@@ -6964,11 +6962,11 @@
      ],
      "versions": [
       {
-       "tag": "2.1.0",
+       "tag": "2.2.0",
        "testing": false
       }
      ],
-     "stable": "2.1.0",
+     "stable": "2.2.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
@@ -6986,7 +6984,7 @@
      },
      "source": "ghcr.io/geniusdynamics/glpi",
      "stars": 0,
-     "pushed_at": "2026-12-10T18:26:07Z",
+     "pushed_at": "2026-12-11T15:24:46Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -7000,7 +6998,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T15:13:48Z"
+     "released_at": "2026-12-11T15:22:49Z"
     },
     {
      "module_id": "glpi",
@@ -7084,7 +7082,7 @@
      },
      "source": "ghcr.io/stephdl/glpi",
      "stars": 0,
-     "pushed_at": "2026-12-09T20:07:17Z",
+     "pushed_at": "2026-12-11T15:45:13Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -7240,7 +7238,7 @@
      },
      "source": "ghcr.io/nethserver/grafana",
      "stars": 0,
-     "pushed_at": "2026-12-10T02:07:38Z",
+     "pushed_at": "2026-12-11T10:59:04Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -7293,24 +7291,24 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/graylog/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/graylog/screenshots/02-streams.png",
-      "https://forge.genius.ke/ns8/updates/graylog/screenshots/01-search.png"
+      "https://forge.genius.ke/ns8/updates/graylog/screenshots/01-search.png",
+      "https://forge.genius.ke/ns8/updates/graylog/screenshots/02-streams.png"
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.0.1",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.0.1",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "graylog/graylog:6.1.16",
-       "graylog/graylog-datanode:6.1.16",
-       "mongo:7.0.48",
+       "graylog/graylog:6.3.15",
+       "graylog/graylog-datanode:6.3.15",
+       "mongo:7.0.50",
        "oauth2-proxy/oauth2-proxy:v7.7.1"
       ],
       "authorizations": [
@@ -7327,7 +7325,7 @@
      },
      "source": "ghcr.io/geniusdynamics/graylog",
      "stars": 0,
-     "pushed_at": "2026-12-10T09:44:10Z",
+     "pushed_at": "2026-12-11T03:24:40Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -7341,7 +7339,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-09T12:03:22Z"
+     "released_at": "2026-12-11T03:24:22Z"
     }
    ]
   },
@@ -7385,11 +7383,11 @@
      ],
      "versions": [
       {
-       "tag": "1.0.1",
+       "tag": "1.0.2",
        "testing": false
       }
      ],
-     "stable": "1.0.1",
+     "stable": "1.0.2",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
@@ -7406,7 +7404,7 @@
      },
      "source": "ghcr.io/geniusdynamics/grist",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:49:49Z",
+     "pushed_at": "2026-12-11T03:25:23Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -7420,7 +7418,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T07:58:25Z"
+     "released_at": "2026-12-11T03:25:07Z"
     }
    ]
   },
@@ -7732,7 +7730,7 @@
      },
      "source": "ghcr.io/mrmarkuz/headscale",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:26:02Z",
+     "pushed_at": "2026-12-11T05:43:18Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8074,7 +8072,7 @@
      },
      "source": "ghcr.io/dz00te/homepage",
      "stars": 0,
-     "pushed_at": "2026-12-10T19:44:17Z",
+     "pushed_at": "2026-12-11T02:17:00Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8233,7 +8231,7 @@
      },
      "source": "ghcr.io/tebbiworld/idevice-backup",
      "stars": 0,
-     "pushed_at": "2026-12-05T12:33:51Z",
+     "pushed_at": "2026-12-11T13:51:48Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8397,7 +8395,7 @@
      },
      "source": "ghcr.io/nethserver/imapsync",
      "stars": 0,
-     "pushed_at": "2026-12-08T08:21:18Z",
+     "pushed_at": "2026-12-11T01:59:43Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -8482,7 +8480,7 @@
      },
      "source": "ghcr.io/mrmarkuz/immich",
      "stars": 1,
-     "pushed_at": "2026-12-10T20:49:01Z",
+     "pushed_at": "2026-12-11T00:35:04Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8541,19 +8539,19 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.2.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.2.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:18.7-alpine3.24",
-       "redis:8.10.3",
-       "infisical/infisical:v0.77.2-postgres"
+       "redis:8.12.2",
+       "infisical/infisical:v0.167.23"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -8564,7 +8562,7 @@
      },
      "source": "ghcr.io/geniusdynamics/infisical",
      "stars": 0,
-     "pushed_at": "2026-12-10T18:24:10Z",
+     "pushed_at": "2026-12-11T03:32:30Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -8578,7 +8576,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T13:18:45Z"
+     "released_at": "2026-12-11T03:32:13Z"
     }
    ]
   },
@@ -8621,19 +8619,19 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mariadb:13.0.2",
-       "invoiceninja/invoiceninja:5.13.53",
-       "nginx:1.31.8"
+       "mariadb:13.1.2",
+       "invoiceninja/invoiceninja:5.14.1",
+       "nginx:1.31.10"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -8644,7 +8642,7 @@
      },
      "source": "ghcr.io/geniusdynamics/invoiceninja",
      "stars": 0,
-     "pushed_at": "2026-12-10T06:02:25Z",
+     "pushed_at": "2026-12-11T03:33:36Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -8658,7 +8656,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T13:53:04Z"
+     "released_at": "2026-12-11T03:33:16Z"
     }
    ]
   },
@@ -8801,7 +8799,7 @@
      },
      "source": "ghcr.io/mrmarkuz/jellyfin",
      "stars": 0,
-     "pushed_at": "2026-12-10T21:52:03Z",
+     "pushed_at": "2026-12-11T05:39:39Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8887,7 +8885,7 @@
      },
      "source": "ghcr.io/mrmarkuz/jitsi",
      "stars": 0,
-     "pushed_at": "2026-12-10T18:25:18Z",
+     "pushed_at": "2026-12-11T03:15:10Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8939,10 +8937,10 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/joplin/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen3.png"
      ],
      "versions": [
       {
@@ -9021,8 +9019,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/kafka/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/kafka/screenshots/02-schema-registry.png",
-      "https://forge.genius.ke/ns8/updates/kafka/screenshots/01-kafbat-dashboard.png"
+      "https://forge.genius.ke/ns8/updates/kafka/screenshots/01-kafbat-dashboard.png",
+      "https://forge.genius.ke/ns8/updates/kafka/screenshots/02-schema-registry.png"
      ],
      "versions": [
       {
@@ -9112,18 +9110,18 @@
      ],
      "versions": [
       {
-       "tag": "1.0.1",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.1",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:18.7-alpine3.24",
-       "pentacent/keila:0.40"
+       "pentacent/keila:0.40.2"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -9134,7 +9132,7 @@
      },
      "source": "ghcr.io/geniusdynamics/keila",
      "stars": 0,
-     "pushed_at": "2026-12-10T08:48:05Z",
+     "pushed_at": "2026-12-11T03:53:21Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -9148,7 +9146,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-14T07:30:32Z"
+     "released_at": "2026-12-11T03:53:02Z"
     }
    ]
   },
@@ -9295,7 +9293,7 @@
      },
      "source": "ghcr.io/mrmarkuz/kimai",
      "stars": 0,
-     "pushed_at": "2026-12-10T20:55:43Z",
+     "pushed_at": "2026-12-11T05:46:39Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -9522,6 +9520,14 @@
      "screenshots": [],
      "versions": [
       {
+       "tag": "1.2.1",
+       "testing": false
+      },
+      {
+       "tag": "1.2.0",
+       "testing": false
+      },
+      {
        "tag": "1.1.6",
        "testing": false
       },
@@ -9550,7 +9556,7 @@
        "testing": false
       }
      ],
-     "stable": "1.1.6",
+     "stable": "1.2.1",
      "testing": null,
      "min_core": null,
      "tech": {
@@ -9570,7 +9576,7 @@
      },
      "source": "ghcr.io/stephdl/kopia",
      "stars": 1,
-     "pushed_at": "2026-12-10T22:00:00Z",
+     "pushed_at": "2026-12-11T14:45:08Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -9584,7 +9590,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-11-26T17:15:20Z"
+     "released_at": "2026-12-11T13:50:37Z"
     }
    ]
   },
@@ -9654,7 +9660,7 @@
      },
      "source": "ghcr.io/mrmarkuz/uptime-kuma",
      "stars": 0,
-     "pushed_at": "2026-12-10T20:49:12Z",
+     "pushed_at": "2026-12-11T03:54:27Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -9754,7 +9760,7 @@
      },
      "source": "ghcr.io/stephdl/kuma",
      "stars": 0,
-     "pushed_at": "2026-12-10T23:22:45Z",
+     "pushed_at": "2026-12-11T03:50:26Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10003,7 +10009,7 @@
      },
      "source": "ghcr.io/stephdl/lam",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:01:41Z",
+     "pushed_at": "2026-12-11T15:46:20Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10081,7 +10087,7 @@
      },
      "source": "ghcr.io/nethserver/lamp",
      "stars": 1,
-     "pushed_at": "2026-12-08T18:39:33Z",
+     "pushed_at": "2026-12-11T11:01:36Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -10192,7 +10198,7 @@
      },
      "source": "ghcr.io/stephdl/launcher",
      "stars": 0,
-     "pushed_at": "2026-12-10T23:13:34Z",
+     "pushed_at": "2026-12-11T15:52:07Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10251,17 +10257,17 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mariadb:13.0.2",
+       "mariadb:13.1.2",
        "leantime/leantime:3.1.4"
       ],
       "authorizations": [
@@ -10273,7 +10279,7 @@
      },
      "source": "ghcr.io/geniusdynamics/leantime",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:49:16Z",
+     "pushed_at": "2026-12-11T03:53:54Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -10287,7 +10293,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T11:29:52Z"
+     "released_at": "2026-12-11T03:53:39Z"
     }
    ]
   },
@@ -10326,8 +10332,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/lemonldapng/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/02-manager.png",
-      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/01-portal.png"
+      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/01-portal.png",
+      "https://forge.genius.ke/ns8/updates/lemonldapng/screenshots/02-manager.png"
      ],
      "versions": [
       {
@@ -10544,7 +10550,7 @@
      },
      "source": "ghcr.io/stephdl/lemp",
      "stars": 0,
-     "pushed_at": "2026-12-10T23:17:56Z",
+     "pushed_at": "2026-12-11T15:52:42Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10601,17 +10607,17 @@
      ],
      "versions": [
       {
-       "tag": "1.0.1",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.1",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mariadb:13.0.2",
+       "mariadb:13.1.2",
        "martialblog/limesurvey:7.9.1-261102-apache"
       ],
       "authorizations": [
@@ -10623,7 +10629,7 @@
      },
      "source": "ghcr.io/geniusdynamics/limesurvey",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:03:33Z",
+     "pushed_at": "2026-12-11T11:19:06Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -10637,7 +10643,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T13:07:45Z"
+     "released_at": "2026-12-11T11:18:49Z"
     }
    ]
   },
@@ -10757,18 +10763,18 @@
      ],
      "versions": [
       {
-       "tag": "2.0.0",
+       "tag": "2.1.0",
        "testing": false
       }
      ],
-     "stable": "2.0.0",
+     "stable": "2.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:15.20-alpine3.24",
-       "linkwarden/linkwarden:v2.16.3"
+       "linkwarden/linkwarden:v2.17.0"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -10779,7 +10785,7 @@
      },
      "source": "ghcr.io/geniusdynamics/linkwarden",
      "stars": 0,
-     "pushed_at": "2026-12-10T09:43:11Z",
+     "pushed_at": "2026-12-11T03:54:56Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -10793,7 +10799,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T10:26:25Z"
+     "released_at": "2026-12-11T03:54:36Z"
     }
    ]
   },
@@ -10831,9 +10837,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/listmonk/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen3.png"
      ],
      "versions": [
       {
@@ -10940,7 +10946,7 @@
      },
      "source": "ghcr.io/nethserver/mail",
      "stars": 3,
-     "pushed_at": "2026-12-10T11:45:02Z",
+     "pushed_at": "2026-12-11T15:22:57Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11083,19 +11089,19 @@
      ],
      "versions": [
       {
-       "tag": "11.2.0",
+       "tag": "11.3.0",
        "testing": false
       }
      ],
-     "stable": "11.2.0",
+     "stable": "11.3.0",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "mariadb:10.11.19",
+       "mariadb:10.11.20",
        "redis:7.4.12-alpine",
-       "memcached:1.6.45-alpine",
+       "memcached:1.6.46-alpine",
        "mailcow/unbound:1.26.2-1",
        "mailcow/clamd:1.4.6-1",
        "mailcow/rspamd:4.2.3-1",
@@ -11103,10 +11109,10 @@
        "mailcow/sogo:5.12.13-1",
        "mailcow/dovecot:2.3.21.1-4",
        "mailcow/postfix:3.10.12-1",
-       "mailcow/postfix-tlspol:1.14.0",
+       "mailcow/postfix-tlspol:1.14.5",
        "mailcow/nginx:1.30.6-2",
        "mailcow/netfilter:1.67",
-       "mailcow/dockerapi:2.15",
+       "mailcow/dockerapi:2.16",
        "mailcow/olefy:1.16"
       ],
       "authorizations": [
@@ -11123,7 +11129,7 @@
      },
      "source": "ghcr.io/geniusdynamics/mailcow",
      "stars": 0,
-     "pushed_at": "2026-12-10T09:43:18Z",
+     "pushed_at": "2026-12-11T11:20:52Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11137,7 +11143,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-03T12:19:48Z"
+     "released_at": "2026-12-11T11:20:30Z"
     }
    ]
   },
@@ -11202,7 +11208,7 @@
      },
      "source": "ghcr.io/nethserver/mariadb",
      "stars": 0,
-     "pushed_at": "2026-12-08T08:27:39Z",
+     "pushed_at": "2026-12-11T11:01:42Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11366,7 +11372,7 @@
      },
      "source": "ghcr.io/nethserver/matrix",
      "stars": 4,
-     "pushed_at": "2026-12-10T02:17:23Z",
+     "pushed_at": "2026-12-11T11:00:24Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11457,7 +11463,7 @@
      },
      "source": "ghcr.io/nethserver/mattermost",
      "stars": 0,
-     "pushed_at": "2026-12-10T02:10:25Z",
+     "pushed_at": "2026-12-11T02:07:07Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11591,17 +11597,17 @@
      ],
      "versions": [
       {
-       "tag": "1.4.0",
+       "tag": "1.5.0",
        "testing": false
       }
      ],
-     "stable": "1.4.0",
+     "stable": "1.5.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mariadb:10.11.19",
+       "mariadb:10.11.20",
        "mautic/mautic:6.0.10-apache"
       ],
       "authorizations": [
@@ -11613,7 +11619,7 @@
      },
      "source": "ghcr.io/geniusdynamics/mautic",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:03:41Z",
+     "pushed_at": "2026-12-11T11:22:18Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11627,7 +11633,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-14T06:52:00Z"
+     "released_at": "2026-12-11T11:21:27Z"
     }
    ]
   },
@@ -11831,25 +11837,22 @@
      ],
      "versions": [
       {
-       "tag": "1.1.0-testing.1",
-       "testing": true
-      },
-      {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
-     "testing": "1.1.0-testing.1",
+     "stable": "1.1.0",
+     "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:18.7-alpine3.24",
-       "metabase/metabase:v0.50.18.1"
+       "metabase/metabase:v0.65.9.2"
       ],
       "authorizations": [
-       "traefik@node:routeadm"
+       "traefik@node:routeadm",
+       "cluster:accountconsumer"
       ],
       "tcp_ports": 1,
       "udp_ports": 0,
@@ -11857,7 +11860,7 @@
      },
      "source": "ghcr.io/geniusdynamics/metabase",
      "stars": 0,
-     "pushed_at": "2026-12-10T09:43:26Z",
+     "pushed_at": "2026-12-11T03:55:48Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11871,7 +11874,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T11:26:43Z"
+     "released_at": "2026-12-11T03:55:30Z"
     }
    ]
   },
@@ -12072,19 +12075,19 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.12.4-0",
      "tech": {
       "rootfull": false,
       "images": [
        "inovector/mixpost:v2.6.0",
-       "mariadb:13.0.2",
-       "redis:8.10.3"
+       "mariadb:13.1.2",
+       "redis:8.12.2"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -12095,7 +12098,7 @@
      },
      "source": "ghcr.io/geniusdynamics/mixpost",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:03:49Z",
+     "pushed_at": "2026-12-11T11:28:33Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12109,7 +12112,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T12:19:22Z"
+     "released_at": "2026-12-11T11:28:17Z"
     }
    ]
   },
@@ -12369,11 +12372,11 @@
      ],
      "versions": [
       {
-       "tag": "2.1.0",
+       "tag": "2.2.0",
        "testing": false
       }
      ],
-     "stable": "2.1.0",
+     "stable": "2.2.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
@@ -12382,7 +12385,7 @@
        "redis:7.4.12-bookworm",
        "postgres:15.20-bookworm",
        "n8nio/n8n:2.48.4",
-       "n8nio/runners:2.48.2"
+       "n8nio/runners:2.50.8"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -12393,7 +12396,7 @@
      },
      "source": "ghcr.io/geniusdynamics/n8n",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:49:11Z",
+     "pushed_at": "2026-12-11T03:56:21Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12407,7 +12410,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-14T06:19:15Z"
+     "released_at": "2026-12-11T03:56:21Z"
     }
    ]
   },
@@ -12612,19 +12615,19 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:18.7-alpine3.24",
-       "netboxcommunity/netbox:v4.7.5-5.1.2",
-       "redis:8.10.3-alpine3.23"
+       "netboxcommunity/netbox:v4.7.7-5.1.2",
+       "redis:8.12.2-alpine3.23"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -12635,7 +12638,7 @@
      },
      "source": "ghcr.io/geniusdynamics/netbox",
      "stars": 0,
-     "pushed_at": "2026-12-10T09:43:34Z",
+     "pushed_at": "2026-12-11T04:02:24Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12649,7 +12652,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-14T03:25:11Z"
+     "released_at": "2026-12-11T04:01:42Z"
     }
    ]
   },
@@ -12712,7 +12715,7 @@
      },
      "source": "ghcr.io/nethserver/netdata",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:48:39Z",
+     "pushed_at": "2026-12-11T06:02:06Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12802,7 +12805,7 @@
      },
      "source": "ghcr.io/nethserver/nethsecurity-controller",
      "stars": 1,
-     "pushed_at": "2026-12-10T12:00:05Z",
+     "pushed_at": "2026-12-11T02:12:45Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12856,7 +12859,7 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.8.8-testing.81",
+       "tag": "1.8.8-testing.86",
        "testing": true
       },
       {
@@ -12865,7 +12868,7 @@
       }
      ],
      "stable": "1.8.7",
-     "testing": "1.8.8-testing.81",
+     "testing": "1.8.8-testing.86",
      "min_core": "3.24.0",
      "tech": {
       "rootfull": false,
@@ -12902,7 +12905,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice",
      "stars": 9,
-     "pushed_at": "2026-12-10T20:32:35Z",
+     "pushed_at": "2026-12-11T15:34:55Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12957,7 +12960,7 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.8.2-testing.9",
+       "tag": "1.8.2-testing.13",
        "testing": true
       },
       {
@@ -12966,7 +12969,7 @@
       }
      ],
      "stable": "1.8.1",
-     "testing": "1.8.2-testing.9",
+     "testing": "1.8.2-testing.13",
      "min_core": "3.24.0",
      "tech": {
       "rootfull": false,
@@ -12986,7 +12989,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice-proxy",
      "stars": 4,
-     "pushed_at": "2026-12-10T09:20:47Z",
+     "pushed_at": "2026-12-11T15:39:15Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13092,7 +13095,7 @@
      },
      "source": "ghcr.io/nethserver/nextcloud",
      "stars": 1,
-     "pushed_at": "2026-12-10T02:08:41Z",
+     "pushed_at": "2026-12-11T11:01:36Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13202,7 +13205,7 @@
      },
      "source": "ghcr.io/stephdl/nextcloud-next",
      "stars": 0,
-     "pushed_at": "2026-12-10T23:08:58Z",
+     "pushed_at": "2026-12-11T15:53:43Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -13332,27 +13335,27 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/nocodb/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen6.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen5.png",
       "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen6.png",
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen5.png",
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen3.png"
      ],
      "versions": [
       {
-       "tag": "2.0.0",
+       "tag": "2.2.0",
        "testing": false
       }
      ],
-     "stable": "2.0.0",
+     "stable": "2.2.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:15.20-alpine3.24",
-       "nocodb/nocodb:0.265.1"
+       "nocodb/nocodb:0.301.5"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -13363,7 +13366,7 @@
      },
      "source": "ghcr.io/geniusdynamics/nocodb",
      "stars": 0,
-     "pushed_at": "2026-12-10T09:43:41Z",
+     "pushed_at": "2026-12-11T04:04:11Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13377,7 +13380,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T13:11:44Z"
+     "released_at": "2026-12-11T04:03:20Z"
     }
    ]
   },
@@ -13678,7 +13681,7 @@
      },
      "source": "ghcr.io/platypuschan/obsidian-livesync",
      "stars": 0,
-     "pushed_at": "2026-12-10T03:05:28Z",
+     "pushed_at": "2026-12-11T05:41:47Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -14013,7 +14016,7 @@
      },
      "source": "ghcr.io/mrmarkuz/onlyoffice",
      "stars": 0,
-     "pushed_at": "2026-12-10T19:50:50Z",
+     "pushed_at": "2026-12-11T01:52:39Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -14077,11 +14080,11 @@
      ],
      "versions": [
       {
-       "tag": "1.4.0",
+       "tag": "1.5.0",
        "testing": false
       }
      ],
-     "stable": "1.4.0",
+     "stable": "1.5.0",
      "testing": null,
      "min_core": "3.13.0",
      "tech": {
@@ -14104,7 +14107,7 @@
      },
      "source": "ghcr.io/geniusdynamics/openbao",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:51:06Z",
+     "pushed_at": "2026-12-11T04:11:20Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -14118,7 +14121,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-07T03:13:23Z"
+     "released_at": "2026-12-11T04:10:58Z"
     }
    ]
   },
@@ -14315,17 +14318,17 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "openobserve/openobserve:v1.1.2"
+       "openobserve/openobserve:v1.2.0"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -14336,7 +14339,7 @@
      },
      "source": "ghcr.io/geniusdynamics/openobserve",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:50:10Z",
+     "pushed_at": "2026-12-11T04:12:21Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -14350,7 +14353,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-24T09:12:18Z"
+     "released_at": "2026-12-11T04:12:02Z"
     }
    ]
   },
@@ -14482,17 +14485,17 @@
      ],
      "versions": [
       {
-       "tag": "1.0.2",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.2",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mongo:9.0.8",
+       "mongo:9.0.9",
        "opensign/opensign:main",
        "opensign/opensignserver:main"
       ],
@@ -14505,7 +14508,7 @@
      },
      "source": "ghcr.io/geniusdynamics/opensign",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:03:57Z",
+     "pushed_at": "2026-12-11T11:29:53Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -14519,7 +14522,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-15T13:24:31Z"
+     "released_at": "2026-12-11T11:29:39Z"
     }
    ]
   },
@@ -14804,21 +14807,21 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:18.7-alpine3.24",
-       "jhumanj/opnform-client:2.8.4",
+       "jhumanj/opnform-client:2.8.8",
        "jhumanj/opnform-api:2.8.4",
-       "redis:8.10.3",
-       "nginx:1.31.8"
+       "redis:8.12.2",
+       "nginx:1.31.11"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -14829,7 +14832,7 @@
      },
      "source": "ghcr.io/geniusdynamics/opnform",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:50:36Z",
+     "pushed_at": "2026-12-11T04:14:20Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -14843,7 +14846,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T13:20:26Z"
+     "released_at": "2026-12-11T04:13:54Z"
     }
    ]
   },
@@ -15130,8 +15133,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/parsedmarc/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/02-dmarc-analysis.png",
-      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/01-dmarc-overview.png"
+      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/01-dmarc-overview.png",
+      "https://forge.genius.ke/ns8/updates/parsedmarc/screenshots/02-dmarc-analysis.png"
      ],
      "versions": [
       {
@@ -15163,7 +15166,7 @@
      },
      "source": "ghcr.io/geniusdynamics/parsedmarc",
      "stars": 0,
-     "pushed_at": "2026-12-10T07:38:21Z",
+     "pushed_at": "2026-12-11T09:39:51Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -15246,7 +15249,7 @@
      },
      "source": "ghcr.io/nethserver/passbolt",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:50:55Z",
+     "pushed_at": "2026-12-11T06:01:05Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -15385,19 +15388,19 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:18.7",
-       "arc53/pastevault-backend:v0.1.5",
-       "arc53/pastevault-frontend:v0.1.5"
+       "arc53/pastevault-backend:v0.3.2",
+       "arc53/pastevault-frontend:v0.3.2"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -15408,7 +15411,7 @@
      },
      "source": "ghcr.io/geniusdynamics/pastevault",
      "stars": 0,
-     "pushed_at": "2026-12-10T07:32:42Z",
+     "pushed_at": "2026-12-11T04:19:57Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -15422,7 +15425,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T14:50:02Z"
+     "released_at": "2026-12-11T04:19:41Z"
     }
    ]
   },
@@ -15544,7 +15547,7 @@
      },
      "source": "ghcr.io/dz00te/patchmon",
      "stars": 0,
-     "pushed_at": "2026-12-10T19:56:19Z",
+     "pushed_at": "2026-12-11T03:06:46Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -15678,7 +15681,7 @@
      },
      "source": "ghcr.io/dz00te/pegaprox",
      "stars": 0,
-     "pushed_at": "2026-12-08T02:21:04Z",
+     "pushed_at": "2026-12-11T04:37:03Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -15818,7 +15821,7 @@
      },
      "source": "ghcr.io/stephdl/pihole",
      "stars": 0,
-     "pushed_at": "2026-12-10T18:06:23Z",
+     "pushed_at": "2026-12-11T01:54:43Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -15902,7 +15905,7 @@
      },
      "source": "ghcr.io/nethserver/piler",
      "stars": 0,
-     "pushed_at": "2026-12-10T14:14:40Z",
+     "pushed_at": "2026-12-11T02:22:32Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -16116,20 +16119,20 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "2.4.0",
+       "tag": "2.5.0",
        "testing": false
       }
      ],
-     "stable": "2.4.0",
+     "stable": "2.5.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "postalserver/postal:3.3.7",
-       "mariadb:13.0.2",
-       "clamav/clamav:1.5.4",
-       "geniusdynamics/postal-rspamd:2.4.0"
+       "postalserver/postal:3.5.0",
+       "mariadb:13.1.2",
+       "clamav/clamav:1.5.5",
+       "geniusdynamics/postal-rspamd:2.5.0"
       ],
       "authorizations": [
        "traefik@node:fulladm",
@@ -16147,7 +16150,7 @@
      },
      "source": "ghcr.io/geniusdynamics/postal",
      "stars": 0,
-     "pushed_at": "2026-12-10T06:02:07Z",
+     "pushed_at": "2026-12-11T04:20:54Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -16161,7 +16164,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-03T12:18:39Z"
+     "released_at": "2026-12-11T04:20:38Z"
     }
    ]
   },
@@ -16225,7 +16228,7 @@
      },
      "source": "ghcr.io/nethserver/postgresql",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:48:30Z",
+     "pushed_at": "2026-12-11T06:00:55Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -16364,23 +16367,23 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "2.0.0",
+       "tag": "2.1.0",
        "testing": false
       }
      ],
-     "stable": "2.0.0",
+     "stable": "2.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "gitroomhq/postiz-app:v2.25.3",
-       "getsentry/spotlight:4.12.1",
-       "temporalio/ui:2.34.0",
+       "getsentry/spotlight:4.12.2",
+       "temporalio/ui:2.60.1",
        "postgres:17.12-alpine3.24",
-       "redis:7.2.14-alpine",
-       "elasticsearch:7.17.27",
-       "temporalio/auto-setup:1.28.1",
+       "redis:7.4.12-alpine",
+       "elasticsearch:7.17.28",
+       "temporalio/auto-setup:1.29.7",
        "temporalio/admin-tools:1.28.1-tctl-1.18.4-cli-1.4.1"
       ],
       "authorizations": [
@@ -16392,7 +16395,7 @@
      },
      "source": "ghcr.io/geniusdynamics/postiz",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:46:55Z",
+     "pushed_at": "2026-12-11T13:01:13Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -16406,7 +16409,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T14:02:40Z"
+     "released_at": "2026-12-11T13:00:57Z"
     }
    ]
   },
@@ -16485,7 +16488,7 @@
      },
      "source": "ghcr.io/danb35/powerdns",
      "stars": 0,
-     "pushed_at": "2026-12-10T23:08:27Z",
+     "pushed_at": "2026-12-11T04:49:05Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16596,7 +16599,7 @@
      },
      "source": "ghcr.io/stephdl/privatebin",
      "stars": 0,
-     "pushed_at": "2026-12-10T20:02:25Z",
+     "pushed_at": "2026-12-11T03:33:03Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16679,7 +16682,7 @@
      },
      "source": "ghcr.io/nethserver/prometheus",
      "stars": 0,
-     "pushed_at": "2026-12-10T02:11:05Z",
+     "pushed_at": "2026-12-11T11:01:52Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -16841,7 +16844,7 @@
      },
      "source": "ghcr.io/platypuschan/proxmox-datacenter-manager",
      "stars": 0,
-     "pushed_at": "2026-12-10T17:39:37Z",
+     "pushed_at": "2026-12-11T09:15:58Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16921,7 +16924,7 @@
      },
      "source": "ghcr.io/mrmarkuz/pulse",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:23:31Z",
+     "pushed_at": "2026-12-11T04:31:41Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16973,27 +16976,27 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/pwpush/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen6.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen5.png",
       "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen6.png",
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen5.png",
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen3.png"
      ],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.2.0",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.2.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:15.20-alpine3.24",
-       "pglombardo/pwpush:2.9"
+       "pglombardo/pwpush:2.20.1"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -17004,7 +17007,7 @@
      },
      "source": "ghcr.io/geniusdynamics/passwordpusher",
      "stars": 0,
-     "pushed_at": "2026-12-10T07:32:34Z",
+     "pushed_at": "2026-12-11T04:15:23Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -17018,7 +17021,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-15T13:33:40Z"
+     "released_at": "2026-12-11T04:14:55Z"
     }
    ]
   },
@@ -17106,7 +17109,7 @@
      },
      "source": "ghcr.io/stephdl/qbittorrent",
      "stars": 0,
-     "pushed_at": "2026-12-10T18:40:39Z",
+     "pushed_at": "2026-12-11T03:28:03Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17162,18 +17165,18 @@
      ],
      "versions": [
       {
-       "tag": "1.3.0",
+       "tag": "1.3.1",
        "testing": false
       }
      ],
-     "stable": "1.3.0",
+     "stable": "1.3.1",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:15.20-alpine3.24",
-       "lukevella/rallly:4.17.0"
+       "lukevella/rallly:4.17.3"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -17184,7 +17187,7 @@
      },
      "source": "ghcr.io/geniusdynamics/rally",
      "stars": 0,
-     "pushed_at": "2026-12-10T09:43:48Z",
+     "pushed_at": "2026-12-11T04:22:14Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -17198,7 +17201,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T10:30:06Z"
+     "released_at": "2026-12-11T04:21:51Z"
     }
    ]
   },
@@ -17295,7 +17298,7 @@
      },
      "source": "ghcr.io/stephdl/roadwarrior",
      "stars": 0,
-     "pushed_at": "2026-12-10T23:14:41Z",
+     "pushed_at": "2026-12-11T15:48:16Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17352,17 +17355,17 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mongo:8.0.38",
+       "mongo:8.3.18",
        "rocketchat/rocket.chat:8.9.1"
       ],
       "authorizations": [
@@ -17374,7 +17377,7 @@
      },
      "source": "ghcr.io/geniusdynamics/rocketchat",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:51:36Z",
+     "pushed_at": "2026-12-11T04:23:29Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -17388,7 +17391,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T11:27:38Z"
+     "released_at": "2026-12-11T04:22:51Z"
     }
    ]
   },
@@ -17454,7 +17457,7 @@
      },
      "source": "ghcr.io/nethserver/roundcubemail",
      "stars": 1,
-     "pushed_at": "2026-12-08T08:25:24Z",
+     "pushed_at": "2026-12-11T11:00:14Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -17535,7 +17538,7 @@
      },
      "source": "ghcr.io/mrmarkuz/rustdesk",
      "stars": 0,
-     "pushed_at": "2026-12-10T18:12:53Z",
+     "pushed_at": "2026-12-11T02:09:42Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17616,7 +17619,7 @@
      },
      "source": "ghcr.io/nethserver/rustfs",
      "stars": 0,
-     "pushed_at": "2026-12-08T08:28:47Z",
+     "pushed_at": "2026-12-11T11:01:42Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -17916,7 +17919,7 @@
      },
      "source": "ghcr.io/nethserver/samba",
      "stars": 0,
-     "pushed_at": "2026-12-10T02:08:05Z",
+     "pushed_at": "2026-12-11T02:07:42Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -18129,8 +18132,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/seaweedfs/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/seaweedfs/screenshots/02-volumes.png",
-      "https://forge.genius.ke/ns8/updates/seaweedfs/screenshots/01-admin-dashboard.png"
+      "https://forge.genius.ke/ns8/updates/seaweedfs/screenshots/01-admin-dashboard.png",
+      "https://forge.genius.ke/ns8/updates/seaweedfs/screenshots/02-volumes.png"
      ],
      "versions": [
       {
@@ -18322,7 +18325,7 @@
      },
      "source": "ghcr.io/geniusdynamics/shelf",
      "stars": 0,
-     "pushed_at": "2026-12-10T06:08:17Z",
+     "pushed_at": "2026-12-11T09:39:56Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -18668,7 +18671,7 @@
      },
      "source": "ghcr.io/nethserver/sogo",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:51:36Z",
+     "pushed_at": "2026-12-11T06:02:17Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -18721,23 +18724,23 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/solidinvoice/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen3.png"
      ],
      "versions": [
       {
-       "tag": "1.0.1",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.1",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mariadb:13.0.2",
+       "mariadb:13.1.2",
        "solidinvoice/solidinvoice:2.2.6"
       ],
       "authorizations": [
@@ -18749,7 +18752,7 @@
      },
      "source": "ghcr.io/geniusdynamics/solidinvoice",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:47:41Z",
+     "pushed_at": "2026-12-11T04:38:26Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -18763,7 +18766,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T12:40:28Z"
+     "released_at": "2026-12-11T04:38:07Z"
     }
    ]
   },
@@ -18801,11 +18804,11 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/stirlingpdf/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen5.png",
       "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen5.png",
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen3.png"
      ],
      "versions": [
       {
@@ -18886,18 +18889,18 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mariadb:11.4.13",
-       "geniusdynamics/suitecrm-app:1.0.0"
+       "mariadb:11.8.10",
+       "geniusdynamics/suitecrm-app:1.1.0"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -18908,7 +18911,7 @@
      },
      "source": "ghcr.io/geniusdynamics/suitecrm",
      "stars": 0,
-     "pushed_at": "2026-12-10T14:52:25Z",
+     "pushed_at": "2026-12-11T13:02:45Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -18922,7 +18925,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-14T05:16:32Z"
+     "released_at": "2026-12-11T13:02:26Z"
     }
    ]
   },
@@ -19100,7 +19103,7 @@
      },
      "source": "ghcr.io/stephdl/sympa",
      "stars": 0,
-     "pushed_at": "2026-12-10T22:17:17Z",
+     "pushed_at": "2026-12-11T15:47:37Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -19197,7 +19200,7 @@
      },
      "source": "ghcr.io/stephdl/syncthing",
      "stars": 0,
-     "pushed_at": "2026-12-08T20:58:34Z",
+     "pushed_at": "2026-12-11T05:55:43Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -19255,18 +19258,18 @@
      ],
      "versions": [
       {
-       "tag": "1.0.1",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.1",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:18.7-alpine3.24",
-       "redis:8.10.3-alpine3.23",
+       "redis:8.12.2-alpine3.23",
        "tacticalrmm/tactical:1.6.1",
        "tacticalrmm/tactical-nats:1.6.1",
        "tacticalrmm/tactical-meshcentral:1.6.1",
@@ -19282,7 +19285,7 @@
      },
      "source": "ghcr.io/geniusdynamics/tacticalrmm",
      "stars": 0,
-     "pushed_at": "2026-12-10T15:05:44Z",
+     "pushed_at": "2026-12-11T15:03:55Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -19296,7 +19299,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-14T05:21:19Z"
+     "released_at": "2026-12-11T15:03:35Z"
     }
    ]
   },
@@ -19341,17 +19344,17 @@
      ],
      "versions": [
       {
-       "tag": "1.0.2",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.2",
+     "stable": "1.1.0",
      "testing": null,
-     "min_core": "3.12.4-0",
+     "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "tailscale/tailscale:v1.104.4"
+       "tailscale/tailscale:v1.106.4"
       ],
       "authorizations": [],
       "tcp_ports": 0,
@@ -19360,7 +19363,7 @@
      },
      "source": "ghcr.io/mrmarkuz/tailscale",
      "stars": 0,
-     "pushed_at": "2026-12-10T21:02:38Z",
+     "pushed_at": "2026-12-11T10:59:47Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -19374,7 +19377,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-10-30T01:42:59Z"
+     "released_at": "2026-12-11T10:59:47Z"
     }
    ]
   },
@@ -19414,10 +19417,10 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/termix/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 4.png",
-      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 1.png",
       "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 3.png",
-      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 2.png"
+      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 2.png",
+      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 1.png",
+      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 4.png"
      ],
      "versions": [
       {
@@ -19525,7 +19528,7 @@
      },
      "source": "ghcr.io/danb35/theme",
      "stars": 1,
-     "pushed_at": "2026-12-10T18:13:28Z",
+     "pushed_at": "2026-12-11T02:30:21Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -19732,8 +19735,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/typo3/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/typo3/screenshots/02-backend-page-content.png",
-      "https://forge.genius.ke/ns8/updates/typo3/screenshots/01-backend-page-tree.png"
+      "https://forge.genius.ke/ns8/updates/typo3/screenshots/01-backend-page-tree.png",
+      "https://forge.genius.ke/ns8/updates/typo3/screenshots/02-backend-page-content.png"
      ],
      "versions": [
       {
@@ -19816,24 +19819,24 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/umami/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/umami/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen3.png"
      ],
      "versions": [
       {
-       "tag": "1.1.0",
+       "tag": "1.2.0",
        "testing": false
       }
      ],
-     "stable": "1.1.0",
+     "stable": "1.2.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "postgres:15.20-alpine3.24",
-       "umami-software/umami:postgresql-v2.19.0"
+       "umami-software/umami:postgresql-v2.20.2"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -19844,7 +19847,7 @@
      },
      "source": "ghcr.io/geniusdynamics/umami",
      "stars": 0,
-     "pushed_at": "2026-12-10T07:33:03Z",
+     "pushed_at": "2026-12-11T04:39:16Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -19858,7 +19861,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T11:57:55Z"
+     "released_at": "2026-12-11T04:38:58Z"
     }
    ]
   },
@@ -20067,7 +20070,7 @@
      },
      "source": "ghcr.io/stephdl/v16postgresql",
      "stars": 0,
-     "pushed_at": "2026-12-10T20:40:30Z",
+     "pushed_at": "2026-12-11T15:43:47Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20180,7 +20183,7 @@
      },
      "source": "ghcr.io/stephdl/v18postgresql",
      "stars": 0,
-     "pushed_at": "2026-12-10T19:48:43Z",
+     "pushed_at": "2026-12-11T02:42:15Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20551,10 +20554,10 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/vikunja/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen4.png",
       "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen3.png"
      ],
      "versions": [
       {
@@ -20726,17 +20729,17 @@
      ],
      "versions": [
       {
-       "tag": "1.3.1",
+       "tag": "1.4.0",
        "testing": false
       }
      ],
-     "stable": "1.3.1",
+     "stable": "1.4.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "bellamy/wallos:5.10.1"
+       "bellamy/wallos:5.13.1"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -20747,7 +20750,7 @@
      },
      "source": "ghcr.io/geniusdynamics/wallos",
      "stars": 1,
-     "pushed_at": "2026-12-10T09:44:03Z",
+     "pushed_at": "2026-12-11T15:05:08Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -20761,7 +20764,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-15T13:26:21Z"
+     "released_at": "2026-12-11T15:04:39Z"
     }
    ]
   },
@@ -20804,11 +20807,11 @@
      ],
      "versions": [
       {
-       "tag": "1.4.0",
+       "tag": "1.5.0",
        "testing": false
       }
      ],
-     "stable": "1.4.0",
+     "stable": "1.5.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
@@ -20832,7 +20835,7 @@
      },
      "source": "ghcr.io/geniusdynamics/warpgate",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:47:21Z",
+     "pushed_at": "2026-12-11T15:25:25Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -20846,7 +20849,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-22T13:26:03Z"
+     "released_at": "2026-12-11T15:25:06Z"
     }
    ]
   },
@@ -20981,7 +20984,7 @@
      },
      "source": "ghcr.io/stephdl/wazuh",
      "stars": 0,
-     "pushed_at": "2026-12-10T20:34:35Z",
+     "pushed_at": "2026-12-11T03:34:10Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -21063,7 +21066,7 @@
      },
      "source": "ghcr.io/nethserver/webserver",
      "stars": 0,
-     "pushed_at": "2026-12-08T08:19:51Z",
+     "pushed_at": "2026-12-11T02:07:34Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21154,7 +21157,7 @@
      },
      "source": "ghcr.io/nethserver/webtop",
      "stars": 0,
-     "pushed_at": "2026-12-10T16:17:07Z",
+     "pushed_at": "2026-12-11T15:35:44Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21211,17 +21214,17 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mongo:9.0.8",
+       "mongo:9.0.9",
        "wekan/wekan:v13.09"
       ],
       "authorizations": [
@@ -21233,7 +21236,7 @@
      },
      "source": "ghcr.io/geniusdynamics/wekan",
      "stars": 0,
-     "pushed_at": "2026-12-10T13:48:30Z",
+     "pushed_at": "2026-12-11T15:19:50Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21247,7 +21250,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T18:19:35Z"
+     "released_at": "2026-12-11T15:19:32Z"
     }
    ]
   },
@@ -21470,7 +21473,7 @@
      },
      "source": "ghcr.io/geniusdynamics/wikijs",
      "stars": 0,
-     "pushed_at": "2026-12-10T06:05:37Z",
+     "pushed_at": "2026-12-11T09:39:59Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21597,24 +21600,24 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/windmill/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen3.png"
      ],
      "versions": [
       {
-       "tag": "1.0.1",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.1",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.12.4-0",
      "tech": {
       "rootfull": false,
       "images": [
-       "windmill-labs/windmill:1.873.1",
-       "windmill-labs/windmill-extra:1.873.1",
+       "windmill-labs/windmill:1.905.0",
+       "windmill-labs/windmill-extra:1.905.0",
        "windmill-labs/caddy-l4:2.11.4-1",
        "postgres:18.7"
       ],
@@ -21627,7 +21630,7 @@
      },
      "source": "ghcr.io/geniusdynamics/windmill",
      "stars": 0,
-     "pushed_at": "2026-12-10T06:02:16Z",
+     "pushed_at": "2026-12-11T15:18:47Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21641,7 +21644,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-14T04:42:36Z"
+     "released_at": "2026-12-11T15:18:24Z"
     }
    ]
   },
@@ -21705,7 +21708,7 @@
      },
      "source": "ghcr.io/nethserver/wordpress",
      "stars": 0,
-     "pushed_at": "2026-12-08T08:24:12Z",
+     "pushed_at": "2026-12-11T10:58:33Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21762,20 +21765,20 @@
      ],
      "versions": [
       {
-       "tag": "1.0.0",
+       "tag": "1.1.0",
        "testing": false
       }
      ],
-     "stable": "1.0.0",
+     "stable": "1.1.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "mysql:8.4.9",
+       "mysql:8.4.13.1",
        "xibosignage/xibo-xmr:1.5",
-       "xibosignage/xibo-cms:release-4.0.13",
-       "memcached:1.6.45-alpine",
+       "xibosignage/xibo-cms:release-4.5.6",
+       "memcached:1.6.46-alpine",
        "ianw/quickchart:v1.8.1"
       ],
       "authorizations": [
@@ -21787,7 +21790,7 @@
      },
      "source": "ghcr.io/geniusdynamics/xibosignage",
      "stars": 0,
-     "pushed_at": "2026-12-10T06:01:58Z",
+     "pushed_at": "2026-12-11T15:28:28Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21801,7 +21804,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-11-13T18:18:13Z"
+     "released_at": "2026-12-11T15:28:02Z"
     }
    ]
   },
@@ -21927,7 +21930,7 @@
      },
      "source": "ghcr.io/stephdl/xwiki",
      "stars": 0,
-     "pushed_at": "2026-12-10T21:10:02Z",
+     "pushed_at": "2026-12-11T05:47:49Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -22011,7 +22014,7 @@
      },
      "source": "ghcr.io/mrmarkuz/zabbix",
      "stars": 0,
-     "pushed_at": "2026-12-10T23:24:57Z",
+     "pushed_at": "2026-12-11T09:42:07Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -22095,7 +22098,7 @@
      },
      "source": "ghcr.io/mrmarkuz/zammad",
      "stars": 0,
-     "pushed_at": "2026-12-10T19:14:48Z",
+     "pushed_at": "2026-12-11T02:34:24Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -22174,7 +22177,7 @@
      },
      "source": "ghcr.io/geniusdynamics/zitadel",
      "stars": 1,
-     "pushed_at": "2026-12-10T17:10:05Z",
+     "pushed_at": "2026-12-11T07:49:36Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
