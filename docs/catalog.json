@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:40:01+00:00",
+ "generated_at": "2026-12-18T06:08:35+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -354,8 +354,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/PenPot/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/PenPot/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/PenPot/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/PenPot/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/PenPot/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -685,8 +685,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/affine/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/affine/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/affine/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/affine/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/affine/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -765,8 +765,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/agentzeroai/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/settings-page-ui.png",
-      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/prompts.png"
+      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/prompts.png",
+      "https://forge.genius.ke/ns8/updates/agentzeroai/screenshots/settings-page-ui.png"
      ],
      "versions": [
       {
@@ -1095,8 +1095,8 @@
      "logo": "https://forge.genius.ke/ns8/updates/authentik/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen.png",
-      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/authentik/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -1217,11 +1217,11 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/automx/logo.png",
      "screenshots": [
+      "https://forge.nethserver.org/ns8/updates/automx/screenshots/3-settings.png",
       "https://forge.nethserver.org/ns8/updates/automx/screenshots/1-domains.png",
-      "https://forge.nethserver.org/ns8/updates/automx/screenshots/5-profile-link.png",
       "https://forge.nethserver.org/ns8/updates/automx/screenshots/4-settings-groupware.png",
       "https://forge.nethserver.org/ns8/updates/automx/screenshots/2-dns-status.png",
-      "https://forge.nethserver.org/ns8/updates/automx/screenshots/3-settings.png"
+      "https://forge.nethserver.org/ns8/updates/automx/screenshots/5-profile-link.png"
      ],
      "versions": [
       {
@@ -1860,8 +1860,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/calibre/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/calibre/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/calibre/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/calibre/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/calibre/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -1938,8 +1938,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/calibre-Web/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/calibre-Web/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/calibre-Web/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/calibre-Web/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/calibre-Web/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -2576,8 +2576,8 @@
      "logo": "https://forge.genius.ke/ns8/updates/checkcle/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/checkcle/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -2902,8 +2902,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/chiefonboarding/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/chiefonboarding/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/chiefonboarding/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/chiefonboarding/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/chiefonboarding/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -3063,9 +3063,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/clientfence/logo.png",
      "screenshots": [
+      "https://forge.genius.ke/ns8/updates/clientfence/screenshots/02-client-store.png",
       "https://forge.genius.ke/ns8/updates/clientfence/screenshots/01-client-dashboard.png",
-      "https://forge.genius.ke/ns8/updates/clientfence/screenshots/03-hosting-domains.png",
-      "https://forge.genius.ke/ns8/updates/clientfence/screenshots/02-client-store.png"
+      "https://forge.genius.ke/ns8/updates/clientfence/screenshots/03-hosting-domains.png"
      ],
      "versions": [
       {
@@ -3458,8 +3458,8 @@
      "logo": "https://forge.genius.ke/ns8/updates/coolify/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/coolify/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -4107,8 +4107,8 @@
      "logo": "https://forge.nethserver.org/ns8/updates/dependencytrack/logo.png",
      "screenshots": [
       "https://forge.nethserver.org/ns8/updates/dependencytrack/screenshots/screen3.png",
-      "https://forge.nethserver.org/ns8/updates/dependencytrack/screenshots/screen1.png",
-      "https://forge.nethserver.org/ns8/updates/dependencytrack/screenshots/screen2.png"
+      "https://forge.nethserver.org/ns8/updates/dependencytrack/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/dependencytrack/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -4404,8 +4404,8 @@
      "logo": "https://forge.nethserver.org/ns8/updates/dnshelper/logo.png",
      "screenshots": [
       "https://forge.nethserver.org/ns8/updates/dnshelper/screenshots/1-zones.png",
-      "https://forge.nethserver.org/ns8/updates/dnshelper/screenshots/2-records.png",
-      "https://forge.nethserver.org/ns8/updates/dnshelper/screenshots/3-access-rules.png"
+      "https://forge.nethserver.org/ns8/updates/dnshelper/screenshots/3-access-rules.png",
+      "https://forge.nethserver.org/ns8/updates/dnshelper/screenshots/2-records.png"
      ],
      "versions": [
       {
@@ -4560,8 +4560,8 @@
      "logo": "https://forge.genius.ke/ns8/updates/docmost/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/docmost/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -4802,8 +4802,8 @@
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen4.png",
-      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/dokploy/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -4962,8 +4962,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/dolibarr/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/dolibarr/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/dolibarr/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/dolibarr/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/dolibarr/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -5156,9 +5156,9 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/domainmod/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/domainmod/screenshots/03-tld-pricing.png",
+      "https://forge.genius.ke/ns8/updates/domainmod/screenshots/02-renewal-calendar.png",
       "https://forge.genius.ke/ns8/updates/domainmod/screenshots/01-domains.png",
-      "https://forge.genius.ke/ns8/updates/domainmod/screenshots/02-renewal-calendar.png"
+      "https://forge.genius.ke/ns8/updates/domainmod/screenshots/03-tld-pricing.png"
      ],
      "versions": [
       {
@@ -5481,11 +5481,11 @@
      "logo": "https://forge.genius.ke/ns8/updates/erpnext/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen6.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen5.png",
       "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen2.png",
       "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen6.png",
+      "https://forge.genius.ke/ns8/updates/erpnext/screenshots/screen5.png"
      ],
      "versions": [
       {
@@ -5572,8 +5572,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/espocrm/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/espocrm/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/espocrm/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/espocrm/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/espocrm/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -6041,8 +6041,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/firefly-iii/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/firefly-iii/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/firefly-iii/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/firefly-iii/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/firefly-iii/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -6122,8 +6122,8 @@
      "logo": "https://forge.genius.ke/ns8/updates/flatnotes/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/flatnotes/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -6294,8 +6294,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/formbricks/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/formbricks/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/formbricks/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/formbricks/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/formbricks/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -6724,8 +6724,8 @@
      "logo": "https://forge.genius.ke/ns8/updates/gitea/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/gitea/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -7144,8 +7144,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/glpi/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/glpi/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/glpi/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/glpi/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/glpi/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -7403,8 +7403,8 @@
      "logo": "https://forge.nethserver.org/ns8/updates/grafana/logo.png",
      "screenshots": [
       "https://forge.nethserver.org/ns8/updates/grafana/screenshots/screen3.png",
-      "https://forge.nethserver.org/ns8/updates/grafana/screenshots/screen1.png",
-      "https://forge.nethserver.org/ns8/updates/grafana/screenshots/screen2.png"
+      "https://forge.nethserver.org/ns8/updates/grafana/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/grafana/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -7486,8 +7486,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/graylog/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/graylog/screenshots/02-streams.png",
-      "https://forge.genius.ke/ns8/updates/graylog/screenshots/01-search.png"
+      "https://forge.genius.ke/ns8/updates/graylog/screenshots/01-search.png",
+      "https://forge.genius.ke/ns8/updates/graylog/screenshots/02-streams.png"
      ],
      "versions": [
       {
@@ -7573,8 +7573,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/grist/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/grist/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/grist/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/grist/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/grist/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -7682,7 +7682,7 @@
      },
      "source": "ghcr.io/mrmarkuz/guacamole",
      "stars": 0,
-     "pushed_at": "2026-12-17T19:05:03Z",
+     "pushed_at": "2026-12-18T03:09:56Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -7977,8 +7977,8 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/hermes-agent/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/hermes-agent/screenshots/screen1.png",
-      "https://forge.nethserver.org/ns8/updates/hermes-agent/screenshots/screen2.png"
+      "https://forge.nethserver.org/ns8/updates/hermes-agent/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/hermes-agent/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -9142,8 +9142,8 @@
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen4.png",
-      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/joplin/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -9577,7 +9577,7 @@
      },
      "source": "ghcr.io/mrmarkuz/kitchenowl",
      "stars": 2,
-     "pushed_at": "2026-12-17T20:37:19Z",
+     "pushed_at": "2026-12-18T04:37:49Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -11069,8 +11069,8 @@
      "logo": "https://forge.genius.ke/ns8/updates/listmonk/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/listmonk/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -11573,8 +11573,8 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/matrix/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/matrix/screenshots/screen1.png",
-      "https://forge.nethserver.org/ns8/updates/matrix/screenshots/screen2.png"
+      "https://forge.nethserver.org/ns8/updates/matrix/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/matrix/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -11906,8 +11906,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/maybe/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/maybe/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/maybe/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/maybe/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/maybe/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -12468,8 +12468,8 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/n8n/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/n8n/screenshots/screen1.png",
-      "https://forge.nethserver.org/ns8/updates/n8n/screenshots/screen2.png"
+      "https://forge.nethserver.org/ns8/updates/n8n/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/n8n/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -12606,8 +12606,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/n8n/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/n8n/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/n8n/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/n8n/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/n8n/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -13048,7 +13048,7 @@
      },
      "source": "ghcr.io/nethserver/nethsecurity-controller",
      "stars": 1,
-     "pushed_at": "2026-12-17T16:22:35Z",
+     "pushed_at": "2026-12-18T00:37:04Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13452,7 +13452,7 @@
      },
      "source": "ghcr.io/stephdl/nextcloud-next",
      "stars": 0,
-     "pushed_at": "2026-12-17T00:40:58Z",
+     "pushed_at": "2026-12-18T00:15:32Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -13583,11 +13583,11 @@
      "logo": "https://forge.genius.ke/ns8/updates/nocodb/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen6.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen5.png",
       "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen2.png",
       "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen6.png",
+      "https://forge.genius.ke/ns8/updates/nocodb/screenshots/screen5.png"
      ],
      "versions": [
       {
@@ -13741,8 +13741,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/ntfy/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/ntfy/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/ntfy/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/ntfy/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/ntfy/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -13928,7 +13928,7 @@
      },
      "source": "ghcr.io/platypuschan/obsidian-livesync",
      "stars": 0,
-     "pushed_at": "2026-12-17T20:36:15Z",
+     "pushed_at": "2026-12-18T05:37:53Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -14322,8 +14322,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/openbao/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/openbao/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/openbao/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/openbao/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/openbao/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -14731,8 +14731,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/openship/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/openship/screenshots/01-dashboard.png",
-      "https://forge.genius.ke/ns8/updates/openship/screenshots/02-openship.png"
+      "https://forge.genius.ke/ns8/updates/openship/screenshots/02-openship.png",
+      "https://forge.genius.ke/ns8/updates/openship/screenshots/01-dashboard.png"
      ],
      "versions": [
       {
@@ -14816,8 +14816,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/opensign/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/opensign/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/opensign/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/opensign/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/opensign/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -15303,8 +15303,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/outline/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/outline/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/outline/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/outline/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/outline/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -15384,9 +15384,9 @@
      "logo": "https://forge.nethserver.org/ns8/updates/paperlessngx/logo.png",
      "screenshots": [
       "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen3.png",
-      "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen5.png",
       "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen4.png",
-      "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen2.png"
+      "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen5.png"
      ],
      "versions": [
       {
@@ -15558,8 +15558,8 @@
      "logo": "https://forge.nethserver.org/ns8/updates/passbolt/logo.png",
      "screenshots": [
       "https://forge.nethserver.org/ns8/updates/passbolt/screenshots/screen3.png",
-      "https://forge.nethserver.org/ns8/updates/passbolt/screenshots/screen1.png",
-      "https://forge.nethserver.org/ns8/updates/passbolt/screenshots/screen2.png"
+      "https://forge.nethserver.org/ns8/updates/passbolt/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/passbolt/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -16793,11 +16793,11 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/powerdns/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/4-delegation-check.png",
-      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/2-zones.png",
-      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/5-replication.png",
       "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/1-status.png",
-      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/3-zone-details.png"
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/5-replication.png",
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/3-zone-details.png",
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/2-zones.png",
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/4-delegation-check.png"
      ],
      "versions": [
       {
@@ -16996,8 +16996,8 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/prometheus/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/prometheus/screenshots/screen1.png",
-      "https://forge.nethserver.org/ns8/updates/prometheus/screenshots/screen2.png"
+      "https://forge.nethserver.org/ns8/updates/prometheus/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/prometheus/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -17188,7 +17188,7 @@
      },
      "source": "ghcr.io/platypuschan/proxmox-datacenter-manager",
      "stars": 0,
-     "pushed_at": "2026-12-17T01:33:37Z",
+     "pushed_at": "2026-12-18T05:36:26Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17321,11 +17321,11 @@
      "logo": "https://forge.genius.ke/ns8/updates/pwpush/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen6.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen5.png",
       "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen2.png",
       "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen6.png",
+      "https://forge.genius.ke/ns8/updates/pwpush/screenshots/screen5.png"
      ],
      "versions": [
       {
@@ -18194,7 +18194,7 @@
      },
      "source": "ghcr.io/stephdl/sam",
      "stars": 0,
-     "pushed_at": "2026-12-17T19:02:59Z",
+     "pushed_at": "2026-12-18T03:10:48Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -19089,8 +19089,8 @@
      "logo": "https://forge.genius.ke/ns8/updates/solidinvoice/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/solidinvoice/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -19169,10 +19169,10 @@
      "logo": "https://forge.genius.ke/ns8/updates/stirlingpdf/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen5.png",
       "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen4.png",
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen2.png",
       "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/stirlingpdf/screenshots/screen5.png"
      ],
      "versions": [
       {
@@ -19789,10 +19789,10 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/termix/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 4.png",
+      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 2.png",
       "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 1.png",
-      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 3.png",
-      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 2.png"
+      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 4.png",
+      "https://forge.genius.ke/ns8/updates/termix/screenshots/Image 3.png"
      ],
      "versions": [
       {
@@ -20192,8 +20192,8 @@
      "logo": "https://forge.genius.ke/ns8/updates/umami/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/umami/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/umami/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -20932,8 +20932,8 @@
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen3.png",
       "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen4.png",
-      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/vikunja/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -21179,8 +21179,8 @@
      },
      "logo": "https://forge.genius.ke/ns8/updates/wallos/logo.png",
      "screenshots": [
-      "https://forge.genius.ke/ns8/updates/wallos/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/wallos/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/wallos/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/wallos/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -21493,8 +21493,8 @@
      "logo": "https://forge.nethserver.org/ns8/updates/webserver/logo.png",
      "screenshots": [
       "https://forge.nethserver.org/ns8/updates/webserver/screenshots/screen3.png",
-      "https://forge.nethserver.org/ns8/updates/webserver/screenshots/screen1.png",
-      "https://forge.nethserver.org/ns8/updates/webserver/screenshots/screen2.png"
+      "https://forge.nethserver.org/ns8/updates/webserver/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/webserver/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -21608,7 +21608,7 @@
      },
      "source": "ghcr.io/nethserver/webtop",
      "stars": 0,
-     "pushed_at": "2026-12-17T13:34:28Z",
+     "pushed_at": "2026-12-18T01:45:18Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -22052,8 +22052,8 @@
      "logo": "https://forge.genius.ke/ns8/updates/windmill/logo.png",
      "screenshots": [
       "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen3.png",
-      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen1.png",
-      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen2.png"
+      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen2.png",
+      "https://forge.genius.ke/ns8/updates/windmill/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -22465,7 +22465,7 @@
      },
      "source": "ghcr.io/mrmarkuz/zabbix",
      "stars": 0,
-     "pushed_at": "2026-12-17T19:16:07Z",
+     "pushed_at": "2026-12-18T03:32:37Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -22628,7 +22628,7 @@
      },
      "source": "ghcr.io/geniusdynamics/zitadel",
      "stars": 1,
-     "pushed_at": "2026-12-17T19:04:03Z",
+     "pushed_at": "2026-12-18T03:13:17Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
