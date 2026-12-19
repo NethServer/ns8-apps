@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T12:55:38+00:00",
+ "generated_at": "2026-12-19T17:31:32+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -1250,7 +1250,7 @@
      },
      "source": "ghcr.io/danb35/automx",
      "stars": 0,
-     "pushed_at": "2026-12-19T05:36:45Z",
+     "pushed_at": "2026-12-19T16:17:17Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4352,7 +4352,7 @@
      },
      "source": "ghcr.io/danb35/dnsapi",
      "stars": 0,
-     "pushed_at": "2026-12-19T08:25:58Z",
+     "pushed_at": "2026-12-19T14:02:08Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4444,7 +4444,7 @@
      },
      "source": "ghcr.io/danb35/dnshelper",
      "stars": 0,
-     "pushed_at": "2026-12-19T07:45:40Z",
+     "pushed_at": "2026-12-19T14:54:17Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -14770,18 +14770,18 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.0.0-testing.1",
-       "testing": true
+       "tag": "1.0.0",
+       "testing": false
       }
      ],
-     "stable": null,
-     "testing": "1.0.0-testing.1",
+     "stable": "1.0.0",
+     "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "rustfs/rustfs:1.0.3",
-       "nginx:1.30-alpine",
+       "rustfs/rustfs:1.1.0",
+       "nginx:1.30.9-alpine",
        "every-app/open-seo-standalone:0.1.36"
       ],
       "authorizations": [
@@ -14798,7 +14798,7 @@
      },
      "source": "ghcr.io/geniusdynamics/openseo",
      "stars": 0,
-     "pushed_at": "2026-12-19T07:22:49Z",
+     "pushed_at": "2026-12-19T14:45:33Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -14812,7 +14812,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-19T07:22:28Z"
+     "released_at": "2026-12-19T14:45:12Z"
     }
    ]
   },
@@ -14883,7 +14883,7 @@
      },
      "source": "ghcr.io/geniusdynamics/openship",
      "stars": 0,
-     "pushed_at": "2026-12-15T13:36:28Z",
+     "pushed_at": "2026-12-19T17:28:12Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
