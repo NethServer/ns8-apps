@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T23:39:38+00:00",
+ "generated_at": "2026-12-24T06:59:39+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -302,7 +302,7 @@
      },
      "source": "ghcr.io/stephdl/backuppc",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:12Z",
+     "pushed_at": "2026-12-24T01:09:54Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -542,7 +542,7 @@
      },
      "source": "ghcr.io/platypuschan/adguard-home",
      "stars": 0,
-     "pushed_at": "2026-12-23T01:31:50Z",
+     "pushed_at": "2026-12-24T04:28:15Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -603,9 +603,9 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/02-policy-simulator.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/01-policy-builder.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/03-agent-rollout.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/01-policy-builder.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/advancedpolicymanager/screenshots/02-policy-simulator.png"
      ],
      "versions": [
       {
@@ -1217,11 +1217,11 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/automx/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/automx/screenshots/3-settings.png",
-      "https://forge.nethserver.org/ns8/updates/automx/screenshots/1-domains.png",
       "https://forge.nethserver.org/ns8/updates/automx/screenshots/4-settings-groupware.png",
+      "https://forge.nethserver.org/ns8/updates/automx/screenshots/5-profile-link.png",
+      "https://forge.nethserver.org/ns8/updates/automx/screenshots/1-domains.png",
       "https://forge.nethserver.org/ns8/updates/automx/screenshots/2-dns-status.png",
-      "https://forge.nethserver.org/ns8/updates/automx/screenshots/5-profile-link.png"
+      "https://forge.nethserver.org/ns8/updates/automx/screenshots/3-settings.png"
      ],
      "versions": [
       {
@@ -1250,7 +1250,7 @@
      },
      "source": "ghcr.io/danb35/automx",
      "stars": 0,
-     "pushed_at": "2026-12-22T20:19:24Z",
+     "pushed_at": "2026-12-24T02:26:38Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -1304,11 +1304,11 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/05-cve-inspector.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/01-discover.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/04-quality-inspector.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/03-repositories.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/05-cve-inspector.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/02-installed-updates.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/01-discover.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/betterrepo/screenshots/03-repositories.png"
      ],
      "versions": [
       {
@@ -1486,7 +1486,7 @@
      },
      "source": "ghcr.io/stephdl/bigbluebutton",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:09Z",
+     "pushed_at": "2026-12-24T02:23:18Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -1732,7 +1732,7 @@
      },
      "source": "ghcr.io/francio87/borgbackupserver",
      "stars": 1,
-     "pushed_at": "2026-12-23T05:01:45Z",
+     "pushed_at": "2026-12-24T03:25:17Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -2088,7 +2088,7 @@
      },
      "source": "ghcr.io/stephdl/calrs",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:10Z",
+     "pushed_at": "2026-12-24T00:15:54Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -2397,8 +2397,8 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-collector/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-collector/screenshots/02-collector-ns8-cgroups-harvest.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-collector/screenshots/01-collector-status-targets.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-collector/screenshots/01-collector-status-targets.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-collector/screenshots/02-collector-ns8-cgroups-harvest.png"
      ],
      "versions": [
       {
@@ -2484,10 +2484,10 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/02-hub-settings-ad-multiselect.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/04-grafana-ns8-pods-restic.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/01-hub-tenants-portal.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/03-grafana-noc-executive.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/03-grafana-noc-executive.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/central-monitoring-hub/screenshots/02-hub-settings-ad-multiselect.png"
      ],
      "versions": [
       {
@@ -2774,7 +2774,7 @@
      },
      "source": "ghcr.io/mrmarkuz/checkmk",
      "stars": 0,
-     "pushed_at": "2026-12-21T19:03:58Z",
+     "pushed_at": "2026-12-24T02:25:44Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -3409,7 +3409,7 @@
      },
      "source": "ghcr.io/nethserver/collabora",
      "stars": 0,
-     "pushed_at": "2026-12-23T14:50:23Z",
+     "pushed_at": "2026-12-24T01:26:07Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -3647,7 +3647,7 @@
      },
      "source": "ghcr.io/nethserver/crowdsec",
      "stars": 1,
-     "pushed_at": "2026-12-23T14:14:09Z",
+     "pushed_at": "2026-12-24T01:45:17Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -3773,7 +3773,7 @@
      },
      "source": "ghcr.io/stephdl/cryptpad",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:12Z",
+     "pushed_at": "2026-12-24T03:17:16Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4066,7 +4066,7 @@
      },
      "source": "ghcr.io/stephdl/ddclient",
      "stars": 0,
-     "pushed_at": "2026-12-23T17:37:05Z",
+     "pushed_at": "2026-12-24T01:47:44Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4114,8 +4114,8 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/dependencytrack/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/dependencytrack/screenshots/screen3.png",
       "https://forge.nethserver.org/ns8/updates/dependencytrack/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/dependencytrack/screenshots/screen3.png",
       "https://forge.nethserver.org/ns8/updates/dependencytrack/screenshots/screen1.png"
      ],
      "versions": [
@@ -4145,7 +4145,7 @@
      },
      "source": "ghcr.io/nethserver/dependencytrack",
      "stars": 0,
-     "pushed_at": "2026-12-23T14:17:17Z",
+     "pushed_at": "2026-12-24T01:32:03Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4258,7 +4258,7 @@
      },
      "source": "ghcr.io/stephdl/discourse",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:05Z",
+     "pushed_at": "2026-12-24T00:15:55Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4416,8 +4416,8 @@
      "logo": "https://forge.nethserver.org/ns8/updates/dnshelper/logo.png",
      "screenshots": [
       "https://forge.nethserver.org/ns8/updates/dnshelper/screenshots/1-zones.png",
-      "https://forge.nethserver.org/ns8/updates/dnshelper/screenshots/3-access-rules.png",
-      "https://forge.nethserver.org/ns8/updates/dnshelper/screenshots/2-records.png"
+      "https://forge.nethserver.org/ns8/updates/dnshelper/screenshots/2-records.png",
+      "https://forge.nethserver.org/ns8/updates/dnshelper/screenshots/3-access-rules.png"
      ],
      "versions": [
       {
@@ -4440,7 +4440,7 @@
      },
      "source": "ghcr.io/danb35/dnshelper",
      "stars": 0,
-     "pushed_at": "2026-12-22T20:16:37Z",
+     "pushed_at": "2026-12-24T05:03:53Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4515,7 +4515,7 @@
      },
      "source": "ghcr.io/nethserver/dnsmasq",
      "stars": 1,
-     "pushed_at": "2026-12-23T14:38:17Z",
+     "pushed_at": "2026-12-24T01:28:16Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4917,7 +4917,7 @@
      },
      "source": "ghcr.io/nethserver/dokuwiki",
      "stars": 0,
-     "pushed_at": "2026-12-23T03:10:24Z",
+     "pushed_at": "2026-12-24T01:19:27Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4998,7 +4998,7 @@
      },
      "source": "ghcr.io/geniusdynamics/dolibarr",
      "stars": 0,
-     "pushed_at": "2026-12-18T19:36:34Z",
+     "pushed_at": "2026-12-24T01:35:58Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -5113,7 +5113,7 @@
      },
      "source": "ghcr.io/stephdl/dolibarr",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:10Z",
+     "pushed_at": "2026-12-24T00:14:17Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -5359,7 +5359,7 @@
      },
      "source": "ghcr.io/nethserver/ejabberd",
      "stars": 1,
-     "pushed_at": "2026-12-23T03:11:36Z",
+     "pushed_at": "2026-12-24T01:27:35Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -5919,7 +5919,7 @@
      },
      "source": "ghcr.io/mrmarkuz/fetchmail",
      "stars": 0,
-     "pushed_at": "2026-12-23T23:36:45Z",
+     "pushed_at": "2026-12-23T23:46:36Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -6254,7 +6254,7 @@
      },
      "source": "ghcr.io/dz00te/forgejo",
      "stars": 0,
-     "pushed_at": "2026-12-18T19:13:37Z",
+     "pushed_at": "2026-12-23T23:56:41Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -6606,7 +6606,7 @@
      },
      "source": "ghcr.io/stephdl/freshrss",
      "stars": 0,
-     "pushed_at": "2026-12-23T23:33:46Z",
+     "pushed_at": "2026-12-24T00:06:27Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -6909,7 +6909,7 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.1.0-testing.2",
+       "tag": "1.1.0-testing.3",
        "testing": true
       },
       {
@@ -6918,7 +6918,7 @@
       }
      ],
      "stable": "1.0.0",
-     "testing": "1.1.0-testing.2",
+     "testing": "1.1.0-testing.3",
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
@@ -6935,7 +6935,7 @@
      },
      "source": "ghcr.io/geniusdynamics/github-runner",
      "stars": 0,
-     "pushed_at": "2026-12-23T13:33:02Z",
+     "pushed_at": "2026-12-24T04:34:12Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -7194,7 +7194,7 @@
      },
      "source": "ghcr.io/geniusdynamics/glpi",
      "stars": 0,
-     "pushed_at": "2026-12-21T22:00:40Z",
+     "pushed_at": "2026-12-24T01:31:00Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -7304,7 +7304,7 @@
      },
      "source": "ghcr.io/stephdl/glpi",
      "stars": 0,
-     "pushed_at": "2026-12-23T21:46:26Z",
+     "pushed_at": "2026-12-24T04:31:20Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -7433,8 +7433,8 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/grafana/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/grafana/screenshots/screen3.png",
       "https://forge.nethserver.org/ns8/updates/grafana/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/grafana/screenshots/screen3.png",
       "https://forge.nethserver.org/ns8/updates/grafana/screenshots/screen1.png"
      ],
      "versions": [
@@ -7464,7 +7464,7 @@
      },
      "source": "ghcr.io/nethserver/grafana",
      "stars": 0,
-     "pushed_at": "2026-12-23T14:15:14Z",
+     "pushed_at": "2026-12-24T01:20:52Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -7713,7 +7713,7 @@
      },
      "source": "ghcr.io/mrmarkuz/guacamole",
      "stars": 0,
-     "pushed_at": "2026-12-22T21:14:12Z",
+     "pushed_at": "2026-12-24T01:48:28Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8302,7 +8302,7 @@
      },
      "source": "ghcr.io/dz00te/homepage",
      "stars": 0,
-     "pushed_at": "2026-12-18T19:54:52Z",
+     "pushed_at": "2026-12-24T02:50:16Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8549,7 +8549,7 @@
      },
      "source": "ghcr.io/platypuschan/idp-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-22T22:38:01Z",
+     "pushed_at": "2026-12-24T02:26:18Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8625,7 +8625,7 @@
      },
      "source": "ghcr.io/nethserver/imapsync",
      "stars": 0,
-     "pushed_at": "2026-12-22T16:02:51Z",
+     "pushed_at": "2026-12-24T01:34:01Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -9033,7 +9033,7 @@
      },
      "source": "ghcr.io/mrmarkuz/jellyfin",
      "stars": 0,
-     "pushed_at": "2026-12-21T18:02:31Z",
+     "pushed_at": "2026-12-24T03:04:05Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -9608,7 +9608,7 @@
      },
      "source": "ghcr.io/mrmarkuz/kitchenowl",
      "stars": 2,
-     "pushed_at": "2026-12-22T17:50:28Z",
+     "pushed_at": "2026-12-24T05:00:55Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -9834,7 +9834,7 @@
      },
      "source": "ghcr.io/stephdl/kopia",
      "stars": 1,
-     "pushed_at": "2026-12-23T21:49:41Z",
+     "pushed_at": "2026-12-24T06:03:54Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -9918,7 +9918,7 @@
      },
      "source": "ghcr.io/mrmarkuz/uptime-kuma",
      "stars": 0,
-     "pushed_at": "2026-12-23T22:07:37Z",
+     "pushed_at": "2026-12-24T03:42:56Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10026,7 +10026,7 @@
      },
      "source": "ghcr.io/stephdl/kuma",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:05Z",
+     "pushed_at": "2026-12-24T00:27:31Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10275,7 +10275,7 @@
      },
      "source": "ghcr.io/stephdl/lam",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:10Z",
+     "pushed_at": "2026-12-24T00:54:31Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10353,7 +10353,7 @@
      },
      "source": "ghcr.io/nethserver/lamp",
      "stars": 1,
-     "pushed_at": "2026-12-23T09:12:48Z",
+     "pushed_at": "2026-12-23T23:56:00Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -10472,7 +10472,7 @@
      },
      "source": "ghcr.io/stephdl/launcher",
      "stars": 0,
-     "pushed_at": "2026-12-23T18:25:56Z",
+     "pushed_at": "2026-12-24T02:05:49Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -11292,8 +11292,8 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/01-status-dashboard.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/04-connectors-imapsync-bridge.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/01-status-dashboard.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/02-mailboxes-and-vacation.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/mail-toolbox/screenshots/03-signatures-and-tracking.png"
      ],
@@ -11498,7 +11498,7 @@
      },
      "source": "ghcr.io/nethserver/mariadb",
      "stars": 0,
-     "pushed_at": "2026-12-23T03:10:31Z",
+     "pushed_at": "2026-12-24T01:18:17Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11662,7 +11662,7 @@
      },
      "source": "ghcr.io/nethserver/matrix",
      "stars": 4,
-     "pushed_at": "2026-12-23T14:40:15Z",
+     "pushed_at": "2026-12-24T01:30:17Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11753,7 +11753,7 @@
      },
      "source": "ghcr.io/nethserver/mattermost",
      "stars": 0,
-     "pushed_at": "2026-12-23T14:39:01Z",
+     "pushed_at": "2026-12-24T01:27:15Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12551,7 +12551,7 @@
      },
      "source": "ghcr.io/nethserver/n8n",
      "stars": 0,
-     "pushed_at": "2026-12-23T14:44:22Z",
+     "pushed_at": "2026-12-24T01:44:15Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13009,7 +13009,7 @@
      },
      "source": "ghcr.io/nethserver/netdata",
      "stars": 0,
-     "pushed_at": "2026-12-23T14:41:30Z",
+     "pushed_at": "2026-12-24T01:18:18Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13391,7 +13391,7 @@
      },
      "source": "ghcr.io/nethserver/nextcloud",
      "stars": 1,
-     "pushed_at": "2026-12-22T16:14:57Z",
+     "pushed_at": "2026-12-24T01:36:31Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13509,7 +13509,7 @@
      },
      "source": "ghcr.io/stephdl/nextcloud-next",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:08Z",
+     "pushed_at": "2026-12-24T00:28:19Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -14207,10 +14207,10 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen4-architecture.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen2-nodes.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen3-settings.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen1-status.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen2-nodes.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/okd/screenshots/screen4-architecture.png"
      ],
      "versions": [
       {
@@ -14320,7 +14320,7 @@
      },
      "source": "ghcr.io/mrmarkuz/onlyoffice",
      "stars": 0,
-     "pushed_at": "2026-12-21T23:48:08Z",
+     "pushed_at": "2026-12-24T02:40:10Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -15146,7 +15146,7 @@
      },
      "source": "ghcr.io/mrmarkuz/openvpn",
      "stars": 0,
-     "pushed_at": "2026-12-18T18:40:29Z",
+     "pushed_at": "2026-12-24T00:23:27Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -15602,9 +15602,9 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/paperlessngx/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen3.png",
-      "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen4.png",
       "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen4.png",
+      "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen3.png",
       "https://forge.nethserver.org/ns8/updates/paperlessngx/screenshots/screen5.png"
      ],
      "versions": [
@@ -15776,8 +15776,8 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/passbolt/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/passbolt/screenshots/screen3.png",
       "https://forge.nethserver.org/ns8/updates/passbolt/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/passbolt/screenshots/screen3.png",
       "https://forge.nethserver.org/ns8/updates/passbolt/screenshots/screen1.png"
      ],
      "versions": [
@@ -15804,7 +15804,7 @@
      },
      "source": "ghcr.io/nethserver/passbolt",
      "stars": 0,
-     "pushed_at": "2026-12-23T03:09:21Z",
+     "pushed_at": "2026-12-24T01:26:47Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -16102,7 +16102,7 @@
      },
      "source": "ghcr.io/dz00te/patchmon",
      "stars": 0,
-     "pushed_at": "2026-12-20T22:07:42Z",
+     "pushed_at": "2026-12-24T02:29:04Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16236,7 +16236,7 @@
      },
      "source": "ghcr.io/dz00te/pegaprox",
      "stars": 0,
-     "pushed_at": "2026-12-20T10:23:10Z",
+     "pushed_at": "2026-12-24T02:41:35Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16378,7 +16378,7 @@
      },
      "source": "ghcr.io/stephdl/pihole",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:02Z",
+     "pushed_at": "2026-12-24T01:42:30Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16462,7 +16462,7 @@
      },
      "source": "ghcr.io/nethserver/piler",
      "stars": 0,
-     "pushed_at": "2026-12-23T03:41:15Z",
+     "pushed_at": "2026-12-24T01:44:40Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -16543,7 +16543,7 @@
      },
      "source": "ghcr.io/mrmarkuz/planka",
      "stars": 0,
-     "pushed_at": "2026-12-22T22:41:38Z",
+     "pushed_at": "2026-12-24T01:01:49Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16785,7 +16785,7 @@
      },
      "source": "ghcr.io/nethserver/postgresql",
      "stars": 0,
-     "pushed_at": "2026-12-22T16:04:14Z",
+     "pushed_at": "2026-12-24T01:27:48Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -17014,11 +17014,11 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/powerdns/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/1-status.png",
-      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/5-replication.png",
-      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/3-zone-details.png",
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/4-delegation-check.png",
       "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/2-zones.png",
-      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/4-delegation-check.png"
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/3-zone-details.png",
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/5-replication.png",
+      "https://forge.nethserver.org/ns8/updates/powerdns/screenshots/1-status.png"
      ],
      "versions": [
       {
@@ -17045,7 +17045,7 @@
      },
      "source": "ghcr.io/danb35/powerdns",
      "stars": 0,
-     "pushed_at": "2026-12-23T14:50:49Z",
+     "pushed_at": "2026-12-24T03:51:58Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17164,7 +17164,7 @@
      },
      "source": "ghcr.io/stephdl/privatebin",
      "stars": 0,
-     "pushed_at": "2026-12-23T19:27:43Z",
+     "pushed_at": "2026-12-24T02:52:39Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17247,7 +17247,7 @@
      },
      "source": "ghcr.io/nethserver/prometheus",
      "stars": 0,
-     "pushed_at": "2026-12-23T14:17:39Z",
+     "pushed_at": "2026-12-24T01:27:08Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -17682,7 +17682,7 @@
      },
      "source": "ghcr.io/stephdl/qbittorrent",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:02Z",
+     "pushed_at": "2026-12-24T01:21:30Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -18042,7 +18042,7 @@
      },
      "source": "ghcr.io/nethserver/roundcubemail",
      "stars": 1,
-     "pushed_at": "2026-12-22T16:04:28Z",
+     "pushed_at": "2026-12-24T01:28:19Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -18123,7 +18123,7 @@
      },
      "source": "ghcr.io/mrmarkuz/rustdesk",
      "stars": 0,
-     "pushed_at": "2026-12-21T21:57:22Z",
+     "pushed_at": "2026-12-24T03:14:22Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -18204,7 +18204,7 @@
      },
      "source": "ghcr.io/nethserver/rustfs",
      "stars": 0,
-     "pushed_at": "2026-12-22T16:15:03Z",
+     "pushed_at": "2026-12-24T01:24:30Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -18419,7 +18419,7 @@
      },
      "source": "ghcr.io/stephdl/sam",
      "stars": 0,
-     "pushed_at": "2026-12-21T21:33:53Z",
+     "pushed_at": "2026-12-24T05:32:57Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -18508,7 +18508,7 @@
      },
      "source": "ghcr.io/nethserver/samba",
      "stars": 0,
-     "pushed_at": "2026-12-22T16:43:53Z",
+     "pushed_at": "2026-12-24T06:38:35Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -19140,13 +19140,13 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/04-reboot-grace-countdown.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/02-software-catalog-light.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/07-macos-homebrew-catalog.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/01-admin-dashboard-dark.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/03-client-software-center.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/01-admin-dashboard-dark.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/05-fleet-bulk-controls.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/07-macos-homebrew-catalog.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/06-macos-mdm-rollout.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/05-fleet-bulk-controls.png"
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/04-reboot-grace-countdown.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/softwaremanager/screenshots/02-software-catalog-light.png"
      ],
      "versions": [
       {
@@ -19260,7 +19260,7 @@
      },
      "source": "ghcr.io/nethserver/sogo",
      "stars": 0,
-     "pushed_at": "2026-12-23T03:14:15Z",
+     "pushed_at": "2026-12-24T01:34:05Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -19700,7 +19700,7 @@
      },
      "source": "ghcr.io/stephdl/sympa",
      "stars": 0,
-     "pushed_at": "2026-12-23T22:01:46Z",
+     "pushed_at": "2026-12-24T05:43:01Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -19805,7 +19805,7 @@
      },
      "source": "ghcr.io/stephdl/syncthing",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:09Z",
+     "pushed_at": "2026-12-24T01:02:35Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -19968,7 +19968,7 @@
      },
      "source": "ghcr.io/mrmarkuz/tailscale",
      "stars": 0,
-     "pushed_at": "2026-12-18T23:08:11Z",
+     "pushed_at": "2026-12-24T00:16:41Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20133,7 +20133,7 @@
      },
      "source": "ghcr.io/danb35/theme",
      "stars": 1,
-     "pushed_at": "2026-12-22T20:09:44Z",
+     "pushed_at": "2026-12-24T03:42:44Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20545,7 +20545,7 @@
      },
      "source": "ghcr.io/stephdl/unbound",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:02Z",
+     "pushed_at": "2026-12-24T00:49:54Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20768,7 +20768,7 @@
      },
      "source": "ghcr.io/stephdl/v16postgresql",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:04Z",
+     "pushed_at": "2026-12-24T00:56:24Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20889,7 +20889,7 @@
      },
      "source": "ghcr.io/stephdl/v18postgresql",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:11Z",
+     "pushed_at": "2026-12-23T23:56:47Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -21348,9 +21348,9 @@
      },
      "logo": "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/logo.png",
      "screenshots": [
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen2.png",
-      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen4.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen3.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen4.png",
+      "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen2.png",
       "https://raw.githubusercontent.com/BLS-ISP/ns8-nethforge/repomd/ns8/updates/vpnportal/screenshots/screen1.png"
      ],
      "versions": [
@@ -21822,8 +21822,8 @@
      },
      "logo": "https://forge.nethserver.org/ns8/updates/webserver/logo.png",
      "screenshots": [
-      "https://forge.nethserver.org/ns8/updates/webserver/screenshots/screen3.png",
       "https://forge.nethserver.org/ns8/updates/webserver/screenshots/screen2.png",
+      "https://forge.nethserver.org/ns8/updates/webserver/screenshots/screen3.png",
       "https://forge.nethserver.org/ns8/updates/webserver/screenshots/screen1.png"
      ],
      "versions": [
@@ -21851,7 +21851,7 @@
      },
      "source": "ghcr.io/nethserver/webserver",
      "stars": 0,
-     "pushed_at": "2026-12-23T09:32:39Z",
+     "pushed_at": "2026-12-24T00:14:34Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21938,7 +21938,7 @@
      },
      "source": "ghcr.io/nethserver/webtop",
      "stars": 0,
-     "pushed_at": "2026-12-23T15:33:59Z",
+     "pushed_at": "2026-12-24T01:49:41Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -22489,7 +22489,7 @@
      },
      "source": "ghcr.io/nethserver/wordpress",
      "stars": 0,
-     "pushed_at": "2026-12-22T16:04:41Z",
+     "pushed_at": "2026-12-24T01:28:42Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -22711,7 +22711,7 @@
      },
      "source": "ghcr.io/stephdl/xwiki",
      "stars": 0,
-     "pushed_at": "2026-12-23T16:01:02Z",
+     "pushed_at": "2026-12-24T01:56:44Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
