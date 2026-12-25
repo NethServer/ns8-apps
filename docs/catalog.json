@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T07:20:00+00:00",
+ "generated_at": "2026-12-25T19:11:21+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -1886,7 +1886,7 @@
      },
      "source": "ghcr.io/geniusdynamics/calibre",
      "stars": 0,
-     "pushed_at": "2026-12-20T23:36:32Z",
+     "pushed_at": "2026-12-25T17:12:39Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -3707,9 +3707,9 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/cryptpad/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/cryptpad/screenshots/screen3.png",
-      "https://forge.de-labrusse.fr/ns8/updates/cryptpad/screenshots/screen4.png",
       "https://forge.de-labrusse.fr/ns8/updates/cryptpad/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/cryptpad/screenshots/screen4.png",
+      "https://forge.de-labrusse.fr/ns8/updates/cryptpad/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/cryptpad/screenshots/screen1.png"
      ],
      "versions": [
@@ -4203,8 +4203,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/discourse/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/discourse/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/discourse/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/discourse/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/discourse/screenshots/screen1.png"
      ],
      "versions": [
@@ -4515,7 +4515,7 @@
      },
      "source": "ghcr.io/nethserver/dnsmasq",
      "stars": 1,
-     "pushed_at": "2026-12-25T00:47:58Z",
+     "pushed_at": "2026-12-25T08:56:53Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -5046,8 +5046,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/dolibarr/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/dolibarr/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/dolibarr/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/dolibarr/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/dolibarr/screenshots/screen1.png"
      ],
      "versions": [
@@ -5331,8 +5331,8 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/ejabberd/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -6550,8 +6550,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/freshrss/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/freshrss/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/freshrss/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/freshrss/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/freshrss/screenshots/screen1.png"
      ],
      "versions": [
@@ -6827,11 +6827,11 @@
      ],
      "versions": [
       {
-       "tag": "0.5.0",
+       "tag": "0.5.1",
        "testing": false
       }
      ],
-     "stable": "0.5.0",
+     "stable": "0.5.1",
      "testing": null,
      "min_core": "3.2.2",
      "tech": {
@@ -6852,7 +6852,7 @@
      },
      "source": "ghcr.io/platypuschan/gitea-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-25T00:22:11Z",
+     "pushed_at": "2026-12-25T19:07:58Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -6866,7 +6866,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-25T00:22:11Z"
+     "released_at": "2026-12-25T08:11:08Z"
     }
    ]
   },
@@ -8521,7 +8521,7 @@
      ],
      "versions": [
       {
-       "tag": "0.1.4-rc.13",
+       "tag": "0.1.4-rc.14",
        "testing": true
       },
       {
@@ -8530,7 +8530,7 @@
       }
      ],
      "stable": "0.1.3",
-     "testing": "0.1.4-rc.13",
+     "testing": "0.1.4-rc.14",
      "min_core": "3.23.2",
      "tech": {
       "rootfull": false,
@@ -8550,7 +8550,7 @@
      },
      "source": "ghcr.io/platypuschan/idp-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-25T01:08:09Z",
+     "pushed_at": "2026-12-25T08:08:39Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8954,7 +8954,7 @@
      },
      "source": "ghcr.io/geniusdynamics/it-tools",
      "stars": 0,
-     "pushed_at": "2026-12-20T16:04:52Z",
+     "pushed_at": "2026-12-25T17:14:32Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -10409,8 +10409,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/launcher/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/launcher/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/launcher/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/launcher/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/launcher/screenshots/screen1.png"
      ],
      "versions": [
@@ -10768,8 +10768,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/lemp/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/lemp/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/lemp/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/lemp/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/lemp/screenshots/screen1.png"
      ],
      "versions": [
@@ -11888,18 +11888,18 @@
      ],
      "versions": [
       {
-       "tag": "1.5.0",
+       "tag": "1.6.0",
        "testing": false
       }
      ],
-     "stable": "1.5.0",
+     "stable": "1.6.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
        "mariadb:10.11.20",
-       "mautic/mautic:6.0.10-apache"
+       "mautic/mautic:7.2.4-apache"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -11910,7 +11910,7 @@
      },
      "source": "ghcr.io/geniusdynamics/mautic",
      "stars": 0,
-     "pushed_at": "2026-12-11T11:22:18Z",
+     "pushed_at": "2026-12-25T12:31:10Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -11924,7 +11924,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-11T11:21:27Z"
+     "released_at": "2026-12-25T12:31:10Z"
     }
    ]
   },
@@ -13062,11 +13062,11 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen3.png",
       "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen5.png",
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen3.png",
       "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen4.png",
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -13338,9 +13338,9 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/nextcloud/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen1.png",
       "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen3.png",
-      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -13451,8 +13451,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/nextcloud-next/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/nextcloud-next/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/nextcloud-next/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/nextcloud-next/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/nextcloud-next/screenshots/screen1.png"
      ],
      "versions": [
@@ -13825,7 +13825,7 @@
      },
      "source": "ghcr.io/geniusdynamics/ntfy",
      "stars": 0,
-     "pushed_at": "2026-12-20T23:11:44Z",
+     "pushed_at": "2026-12-25T17:14:03Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -16379,7 +16379,7 @@
      },
      "source": "ghcr.io/stephdl/pihole",
      "stars": 0,
-     "pushed_at": "2026-12-24T18:46:46Z",
+     "pushed_at": "2026-12-25T11:05:31Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16430,8 +16430,8 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/piler/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -16786,7 +16786,7 @@
      },
      "source": "ghcr.io/nethserver/postgresql",
      "stars": 0,
-     "pushed_at": "2026-12-25T00:54:55Z",
+     "pushed_at": "2026-12-25T08:46:53Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -17106,8 +17106,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/privatebin/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/privatebin/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/privatebin/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/privatebin/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/privatebin/screenshots/screen1.png"
      ],
      "versions": [
@@ -17631,8 +17631,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/qbittorrent/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/qbittorrent/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/qbittorrent/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/qbittorrent/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/qbittorrent/screenshots/screen1.png"
      ],
      "versions": [
@@ -17819,8 +17819,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/roadwarrior/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/roadwarrior/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/roadwarrior/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/roadwarrior/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/roadwarrior/screenshots/screen1.png"
      ],
      "versions": [
@@ -18181,8 +18181,8 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/rustfs/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -19641,8 +19641,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/sympa/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/sympa/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/sympa/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/sympa/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/sympa/screenshots/screen1.png"
      ],
      "versions": [
@@ -19763,8 +19763,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/syncthing/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/syncthing/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/syncthing/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/syncthing/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/syncthing/screenshots/screen1.png"
      ],
      "versions": [
@@ -20515,12 +20515,16 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/unbound/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/unbound/screenshots/screen3.png",
-      "https://forge.de-labrusse.fr/ns8/updates/unbound/screenshots/screen4.png",
       "https://forge.de-labrusse.fr/ns8/updates/unbound/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/unbound/screenshots/screen4.png",
+      "https://forge.de-labrusse.fr/ns8/updates/unbound/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/unbound/screenshots/screen1.png"
      ],
      "versions": [
+      {
+       "tag": "0.1.0",
+       "testing": false
+      },
       {
        "tag": "0.0.2",
        "testing": false
@@ -20530,13 +20534,13 @@
        "testing": false
       }
      ],
-     "stable": "0.0.2",
+     "stable": "0.1.0",
      "testing": null,
      "min_core": "3.16.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "stephdl/unbound-server:0.0.2"
+       "stephdl/unbound-server:0.1.0"
       ],
       "authorizations": [
        "node:fwadm",
@@ -20550,7 +20554,7 @@
      },
      "source": "ghcr.io/stephdl/unbound",
      "stars": 0,
-     "pushed_at": "2026-12-24T16:45:16Z",
+     "pushed_at": "2026-12-25T10:12:53Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20564,7 +20568,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-22T23:34:09Z"
+     "released_at": "2026-12-25T10:12:54Z"
     }
    ]
   },
@@ -21519,17 +21523,17 @@
      ],
      "versions": [
       {
-       "tag": "1.4.0",
+       "tag": "1.5.0",
        "testing": false
       }
      ],
-     "stable": "1.4.0",
+     "stable": "1.5.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "bellamy/wallos:5.13.1"
+       "bellamy/wallos:6.2.0"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -21540,7 +21544,7 @@
      },
      "source": "ghcr.io/geniusdynamics/wallos",
      "stars": 1,
-     "pushed_at": "2026-12-11T15:05:08Z",
+     "pushed_at": "2026-12-25T11:45:23Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21554,7 +21558,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-11T15:04:39Z"
+     "released_at": "2026-12-25T11:45:24Z"
     }
    ]
   },
@@ -21683,8 +21687,8 @@
      },
      "logo": "https://forge.de-labrusse.fr/ns8/updates/wazuh/logo.png",
      "screenshots": [
-      "https://forge.de-labrusse.fr/ns8/updates/wazuh/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/wazuh/screenshots/screen2.png",
+      "https://forge.de-labrusse.fr/ns8/updates/wazuh/screenshots/screen3.png",
       "https://forge.de-labrusse.fr/ns8/updates/wazuh/screenshots/screen1.png"
      ],
      "versions": [
@@ -21856,7 +21860,7 @@
      },
      "source": "ghcr.io/nethserver/webserver",
      "stars": 0,
-     "pushed_at": "2026-12-24T21:32:41Z",
+     "pushed_at": "2026-12-25T13:11:37Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
