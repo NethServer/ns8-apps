@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:04:22+00:00",
+ "generated_at": "2026-12-26T22:36:18+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -1699,8 +1699,8 @@
      },
      "logo": "https://francio87.github.io/ns8-repomd/borgbackupserver/logo.png",
      "screenshots": [
-      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-gui.png",
-      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-architecture.png"
+      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-architecture.png",
+      "https://francio87.github.io/ns8-repomd/borgbackupserver/screenshots/bbs-gui.png"
      ],
      "versions": [
       {
@@ -4998,7 +4998,7 @@
      },
      "source": "ghcr.io/geniusdynamics/dolibarr",
      "stars": 0,
-     "pushed_at": "2026-12-24T12:17:15Z",
+     "pushed_at": "2026-12-26T14:39:12Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -8521,7 +8521,7 @@
      ],
      "versions": [
       {
-       "tag": "0.1.4-rc.18",
+       "tag": "0.2.0-rc.1",
        "testing": true
       },
       {
@@ -8530,7 +8530,7 @@
       }
      ],
      "stable": "0.1.3",
-     "testing": "0.1.4-rc.18",
+     "testing": "0.2.0-rc.1",
      "min_core": "3.23.2",
      "tech": {
       "rootfull": false,
@@ -10473,7 +10473,7 @@
      },
      "source": "ghcr.io/stephdl/launcher",
      "stars": 0,
-     "pushed_at": "2026-12-26T14:00:12Z",
+     "pushed_at": "2026-12-26T19:42:08Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10837,7 +10837,7 @@
      },
      "source": "ghcr.io/stephdl/lemp",
      "stars": 0,
-     "pushed_at": "2026-12-26T09:52:52Z",
+     "pushed_at": "2026-12-26T21:47:37Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10916,7 +10916,7 @@
      },
      "source": "ghcr.io/geniusdynamics/limesurvey",
      "stars": 0,
-     "pushed_at": "2026-12-26T09:57:08Z",
+     "pushed_at": "2026-12-26T19:05:26Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13286,7 +13286,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice-proxy",
      "stars": 4,
-     "pushed_at": "2026-12-24T18:51:20Z",
+     "pushed_at": "2026-12-26T19:15:19Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13825,7 +13825,7 @@
      },
      "source": "ghcr.io/geniusdynamics/ntfy",
      "stars": 0,
-     "pushed_at": "2026-12-26T09:49:27Z",
+     "pushed_at": "2026-12-26T22:30:16Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -15388,7 +15388,7 @@
      },
      "source": "ghcr.io/platypuschan/organizr-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-26T12:58:07Z",
+     "pushed_at": "2026-12-26T21:35:13Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17165,7 +17165,7 @@
      },
      "source": "ghcr.io/stephdl/privatebin",
      "stars": 0,
-     "pushed_at": "2026-12-26T13:42:57Z",
+     "pushed_at": "2026-12-26T18:41:28Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -19705,7 +19705,7 @@
      },
      "source": "ghcr.io/stephdl/sympa",
      "stars": 0,
-     "pushed_at": "2026-12-26T13:43:39Z",
+     "pushed_at": "2026-12-26T16:59:10Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -19810,7 +19810,7 @@
      },
      "source": "ghcr.io/stephdl/syncthing",
      "stars": 0,
-     "pushed_at": "2026-12-24T18:42:09Z",
+     "pushed_at": "2026-12-26T20:21:03Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20193,7 +20193,7 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "4.2.10",
+       "tag": "4.2.11",
        "testing": false
       },
       {
@@ -20201,7 +20201,7 @@
        "testing": true
       }
      ],
-     "stable": "4.2.10",
+     "stable": "4.2.11",
      "testing": null,
      "min_core": "3.17.0-0",
      "tech": {
@@ -20216,7 +20216,7 @@
      },
      "source": "ghcr.io/platypuschan/traefik-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-21T03:11:18Z",
+     "pushed_at": "2026-12-26T22:27:48Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20230,7 +20230,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-21T03:11:19Z"
+     "released_at": "2026-12-26T16:24:24Z"
     }
    ]
   },
@@ -20640,7 +20640,7 @@
      },
      "source": "ghcr.io/mrmarkuz/unifi-network",
      "stars": 0,
-     "pushed_at": "2026-12-23T19:47:04Z",
+     "pushed_at": "2026-12-26T14:40:10Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -21194,7 +21194,7 @@
      ],
      "versions": [
       {
-       "tag": "0.1.7-rc.2",
+       "tag": "0.2.0-rc.2",
        "testing": true
       },
       {
@@ -21203,7 +21203,7 @@
       }
      ],
      "stable": "0.1.6",
-     "testing": "0.1.7-rc.2",
+     "testing": "0.2.0-rc.2",
      "min_core": "3.23.2",
      "tech": {
       "rootfull": false,
@@ -21221,7 +21221,7 @@
      },
      "source": "ghcr.io/platypuschan/vaultwarden-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-26T03:51:26Z",
+     "pushed_at": "2026-12-26T22:25:09Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -21449,17 +21449,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "2.18.0",
+       "tag": "2.20.0",
        "testing": false
       }
      ],
-     "stable": "2.18.0",
+     "stable": "2.20.0",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "generablack/vrvideo-app:2.18.0"
+       "generablack/vrvideo-app:2.20.0"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -21470,7 +21470,7 @@
      },
      "source": "ghcr.io/generablack/vrvideo",
      "stars": 0,
-     "pushed_at": "2026-12-25T02:13:29Z",
+     "pushed_at": "2026-12-26T20:59:25Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -21864,7 +21864,7 @@
      },
      "source": "ghcr.io/nethserver/webserver",
      "stars": 0,
-     "pushed_at": "2026-12-26T09:06:36Z",
+     "pushed_at": "2026-12-26T16:22:50Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -22972,7 +22972,7 @@
      },
      "source": "ghcr.io/geniusdynamics/zitadel",
      "stars": 1,
-     "pushed_at": "2026-12-24T10:57:06Z",
+     "pushed_at": "2026-12-26T18:15:26Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
