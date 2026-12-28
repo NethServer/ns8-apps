@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T07:42:51+00:00",
+ "generated_at": "2026-12-28T23:13:40+00:00",
  "forges": [
   {
    "id": "nethserver",
@@ -542,7 +542,7 @@
      },
      "source": "ghcr.io/platypuschan/adguard-home",
      "stars": 0,
-     "pushed_at": "2026-12-28T00:40:22Z",
+     "pushed_at": "2026-12-28T16:10:41Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -852,17 +852,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.1.2",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.1.2",
      "testing": null,
      "min_core": null,
      "tech": {
       "rootfull": false,
       "images": [
-       "aiidalab/full-stack:2026.1032"
+       "aiidalab/full-stack:2026.1034"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -875,7 +875,7 @@
      },
      "source": "ghcr.io/tebbiworld/aiidalab",
      "stars": 0,
-     "pushed_at": "2026-12-05T12:33:27Z",
+     "pushed_at": "2026-12-28T14:09:15Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -889,7 +889,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-11-09T13:53:25Z"
+     "released_at": "2026-12-28T14:11:13Z"
     }
    ]
   },
@@ -1225,17 +1225,17 @@
      ],
      "versions": [
       {
-       "tag": "0.4.1",
+       "tag": "0.4.2",
        "testing": false
       }
      ],
-     "stable": "0.4.1",
+     "stable": "0.4.2",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "danb35/automx-app:0.4.1"
+       "danb35/automx-app:0.4.2"
       ],
       "authorizations": [
        "traefik@node:routeadm,reader",
@@ -1250,7 +1250,7 @@
      },
      "source": "ghcr.io/danb35/automx",
      "stars": 0,
-     "pushed_at": "2026-12-28T00:30:53Z",
+     "pushed_at": "2026-12-28T14:20:02Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -1264,7 +1264,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-10T18:24:20Z"
+     "released_at": "2026-12-28T14:20:03Z"
     }
    ]
   },
@@ -1486,7 +1486,7 @@
      },
      "source": "ghcr.io/stephdl/bigbluebutton",
      "stars": 0,
-     "pushed_at": "2026-12-27T23:32:40Z",
+     "pushed_at": "2026-12-28T19:35:32Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -3714,6 +3714,10 @@
      ],
      "versions": [
       {
+       "tag": "1.0.0",
+       "testing": false
+      },
+      {
        "tag": "0.0.9",
        "testing": false
       },
@@ -3750,13 +3754,13 @@
        "testing": false
       }
      ],
-     "stable": "0.0.9",
+     "stable": "1.0.0",
      "testing": null,
      "min_core": "3.24.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "stephdl/cryptpad-app:0.0.9",
+       "stephdl/cryptpad-app:1.0.0",
        "dexidp/dex:v2.46.1"
       ],
       "authorizations": [
@@ -3773,7 +3777,7 @@
      },
      "source": "ghcr.io/stephdl/cryptpad",
      "stars": 0,
-     "pushed_at": "2026-12-27T23:11:16Z",
+     "pushed_at": "2026-12-28T11:26:59Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -3787,7 +3791,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-18T10:03:22Z"
+     "released_at": "2026-12-28T11:26:54Z"
     }
    ]
   },
@@ -4352,7 +4356,7 @@
      },
      "source": "ghcr.io/danb35/dnsapi",
      "stars": 0,
-     "pushed_at": "2026-12-28T04:40:07Z",
+     "pushed_at": "2026-12-28T22:29:36Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -4895,11 +4899,11 @@
      ],
      "versions": [
       {
-       "tag": "1.2.3",
+       "tag": "1.2.4",
        "testing": false
       }
      ],
-     "stable": "1.2.3",
+     "stable": "1.2.4",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
@@ -4917,7 +4921,7 @@
      },
      "source": "ghcr.io/nethserver/dokuwiki",
      "stars": 0,
-     "pushed_at": "2026-12-28T01:52:14Z",
+     "pushed_at": "2026-12-28T13:46:30Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -4931,7 +4935,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-18T09:24:45Z"
+     "released_at": "2026-12-28T13:46:31Z"
     }
    ]
   },
@@ -4998,7 +5002,7 @@
      },
      "source": "ghcr.io/geniusdynamics/dolibarr",
      "stars": 0,
-     "pushed_at": "2026-12-26T14:39:12Z",
+     "pushed_at": "2026-12-28T16:16:19Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -5255,17 +5259,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.1.2",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.1.2",
      "testing": null,
      "min_core": null,
      "tech": {
       "rootfull": false,
       "images": [
-       "ecodms/ecodms:26.01-03"
+       "ecodms/ecodms:26.01-04"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -5279,7 +5283,7 @@
      },
      "source": "ghcr.io/tebbiworld/ecodms",
      "stars": 0,
-     "pushed_at": "2026-12-05T12:33:28Z",
+     "pushed_at": "2026-12-28T14:25:44Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -5293,7 +5297,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-11-09T13:59:42Z"
+     "released_at": "2026-12-28T14:27:44Z"
     }
    ]
   },
@@ -5331,8 +5335,8 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/ejabberd/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/ejabberd/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -6389,17 +6393,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.1.2",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.1.2",
      "testing": null,
      "min_core": null,
      "tech": {
       "rootfull": false,
       "images": [
-       "felddy/foundryvtt:14.370.0"
+       "felddy/foundryvtt:14.371.2"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -6412,7 +6416,7 @@
      },
      "source": "ghcr.io/tebbiworld/foundryvtt",
      "stars": 0,
-     "pushed_at": "2026-12-05T12:35:08Z",
+     "pushed_at": "2026-12-28T14:30:48Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -6426,7 +6430,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-11-09T14:02:11Z"
+     "released_at": "2026-12-28T14:32:48Z"
     }
    ]
   },
@@ -6852,7 +6856,7 @@
      },
      "source": "ghcr.io/platypuschan/gitea-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-27T20:37:43Z",
+     "pushed_at": "2026-12-28T22:43:48Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -7244,6 +7248,14 @@
      ],
      "versions": [
       {
+       "tag": "1.4.0",
+       "testing": false
+      },
+      {
+       "tag": "1.3.0",
+       "testing": false
+      },
+      {
        "tag": "1.2.0",
        "testing": false
       },
@@ -7284,7 +7296,7 @@
        "testing": false
       }
      ],
-     "stable": "1.2.0",
+     "stable": "1.4.0",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
@@ -7305,7 +7317,7 @@
      },
      "source": "ghcr.io/stephdl/glpi",
      "stars": 0,
-     "pushed_at": "2026-12-27T22:17:33Z",
+     "pushed_at": "2026-12-28T17:22:13Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -7319,7 +7331,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-24T09:30:51Z"
+     "released_at": "2026-12-28T17:22:14Z"
     }
    ]
   },
@@ -7465,7 +7477,7 @@
      },
      "source": "ghcr.io/nethserver/grafana",
      "stars": 0,
-     "pushed_at": "2026-12-28T02:14:54Z",
+     "pushed_at": "2026-12-28T11:10:28Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -7800,7 +7812,7 @@
      },
      "source": "ghcr.io/platypuschan/guardian",
      "stars": 0,
-     "pushed_at": "2026-12-27T14:19:09Z",
+     "pushed_at": "2026-12-28T15:29:54Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8206,7 +8218,7 @@
      },
      "source": "ghcr.io/dz00te/homelable",
      "stars": 0,
-     "pushed_at": "2026-12-28T03:11:00Z",
+     "pushed_at": "2026-12-28T09:11:55Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -8550,7 +8562,7 @@
      },
      "source": "ghcr.io/platypuschan/idp-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-28T00:36:44Z",
+     "pushed_at": "2026-12-28T23:13:09Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10332,17 +10344,17 @@
      ],
      "versions": [
       {
-       "tag": "1.4.5",
+       "tag": "1.4.6",
        "testing": false
       }
      ],
-     "stable": "1.4.5",
+     "stable": "1.4.6",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "nethserver/lamp-server-php8.3:1.4.5"
+       "nethserver/lamp-server-php8.3:1.4.6"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -10354,7 +10366,7 @@
      },
      "source": "ghcr.io/nethserver/lamp",
      "stars": 1,
-     "pushed_at": "2026-12-28T02:06:05Z",
+     "pushed_at": "2026-12-28T11:31:30Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -10368,7 +10380,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-18T09:46:12Z"
+     "released_at": "2026-12-28T11:31:31Z"
     }
    ]
   },
@@ -10778,6 +10790,10 @@
      ],
      "versions": [
       {
+       "tag": "1.3.0",
+       "testing": false
+      },
+      {
        "tag": "1.2.0",
        "testing": false
       },
@@ -10818,14 +10834,14 @@
        "testing": false
       }
      ],
-     "stable": "1.2.0",
+     "stable": "1.3.0",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
        "mariadb:12.3.4",
-       "nginx:1.30.8",
+       "nginx:1.30.9",
        "phpmyadmin:5.2.3-fpm"
       ],
       "authorizations": [
@@ -10841,7 +10857,7 @@
      },
      "source": "ghcr.io/stephdl/lemp",
      "stars": 0,
-     "pushed_at": "2026-12-28T02:47:40Z",
+     "pushed_at": "2026-12-28T18:42:57Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -10855,7 +10871,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-23T09:42:21Z"
+     "released_at": "2026-12-28T18:42:57Z"
     }
    ]
   },
@@ -10920,7 +10936,7 @@
      },
      "source": "ghcr.io/geniusdynamics/limesurvey",
      "stars": 0,
-     "pushed_at": "2026-12-26T19:05:26Z",
+     "pushed_at": "2026-12-28T15:05:34Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12210,17 +12226,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.1.2",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.1.2",
      "testing": null,
      "min_core": null,
      "tech": {
       "rootfull": false,
       "images": [
-       "itzg/minecraft-server:2026.10.1-java25"
+       "itzg/minecraft-server:2026.12.1-java25"
       ],
       "authorizations": [
        "node:fwadm"
@@ -12233,7 +12249,7 @@
      },
      "source": "ghcr.io/tebbiworld/minecraft",
      "stars": 0,
-     "pushed_at": "2026-12-05T12:33:40Z",
+     "pushed_at": "2026-12-28T14:21:56Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -12247,7 +12263,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-11-09T13:58:01Z"
+     "released_at": "2026-12-28T14:24:00Z"
     }
    ]
   },
@@ -12556,7 +12572,7 @@
      },
      "source": "ghcr.io/nethserver/n8n",
      "stars": 0,
-     "pushed_at": "2026-12-28T02:27:03Z",
+     "pushed_at": "2026-12-28T11:41:54Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -12834,17 +12850,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.1.2",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.1.2",
      "testing": null,
      "min_core": null,
      "tech": {
       "rootfull": false,
       "images": [
-       "netbootxyz/netbootxyz:0.7.6-nbxyz27"
+       "netbootxyz/netbootxyz:0.7.6-nbxyz30"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -12858,7 +12874,7 @@
      },
      "source": "ghcr.io/tebbiworld/netbootxyz",
      "stars": 0,
-     "pushed_at": "2026-12-05T12:37:14Z",
+     "pushed_at": "2026-12-28T14:10:47Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -12872,7 +12888,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-11-09T13:53:59Z"
+     "released_at": "2026-12-28T14:12:51Z"
     }
    ]
   },
@@ -13066,11 +13082,11 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen3.png",
       "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen5.png",
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen3.png",
       "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen4.png",
-      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/nethsecurity-controller/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -13104,7 +13120,7 @@
      },
      "source": "ghcr.io/nethserver/nethsecurity-controller",
      "stars": 1,
-     "pushed_at": "2026-12-28T02:03:51Z",
+     "pushed_at": "2026-12-28T20:54:00Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13158,7 +13174,7 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.8.9-testing.26",
+       "tag": "1.8.9-testing.31",
        "testing": true
       },
       {
@@ -13167,7 +13183,7 @@
       }
      ],
      "stable": "1.8.8",
-     "testing": "1.8.9-testing.26",
+     "testing": "1.8.9-testing.31",
      "min_core": "3.24.0",
      "tech": {
       "rootfull": false,
@@ -13206,7 +13222,7 @@
      },
      "source": "ghcr.io/nethesis/nethvoice",
      "stars": 9,
-     "pushed_at": "2026-12-28T05:39:41Z",
+     "pushed_at": "2026-12-28T23:09:38Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13342,9 +13358,9 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/nextcloud/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen1.png",
       "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen3.png",
-      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/nextcloud/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -13829,7 +13845,7 @@
      },
      "source": "ghcr.io/geniusdynamics/ntfy",
      "stars": 0,
-     "pushed_at": "2026-12-28T06:03:20Z",
+     "pushed_at": "2026-12-28T14:12:02Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -13990,7 +14006,7 @@
      },
      "source": "ghcr.io/platypuschan/obsidian-livesync",
      "stars": 0,
-     "pushed_at": "2026-12-28T00:43:12Z",
+     "pushed_at": "2026-12-28T16:53:44Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -15206,17 +15222,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.4.0",
+       "tag": "1.4.1",
        "testing": false
       }
      ],
-     "stable": "1.4.0",
+     "stable": "1.4.1",
      "testing": null,
      "min_core": null,
      "tech": {
       "rootfull": false,
       "images": [
-       "open-webui/open-webui:v0.11.4"
+       "open-webui/open-webui:v0.14.3"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -15230,7 +15246,7 @@
      },
      "source": "ghcr.io/tebbiworld/openwebui",
      "stars": 0,
-     "pushed_at": "2026-12-05T12:35:39Z",
+     "pushed_at": "2026-12-28T14:17:13Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -15244,7 +15260,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-11-13T12:10:01Z"
+     "released_at": "2026-12-28T14:19:17Z"
     }
    ]
   },
@@ -15370,17 +15386,17 @@
      ],
      "versions": [
       {
-       "tag": "0.4.28",
+       "tag": "0.4.29",
        "testing": false
       }
      ],
-     "stable": "0.4.28",
+     "stable": "0.4.29",
      "testing": null,
      "min_core": "3.2.2",
      "tech": {
       "rootfull": false,
       "images": [
-       "platypuschan/organizr-runtime:e0b982cc44f8"
+       "platypuschan/organizr-runtime:2472c6bb998a"
       ],
       "authorizations": [
        "traefik@node:routeadm",
@@ -15392,7 +15408,7 @@
      },
      "source": "ghcr.io/platypuschan/organizr-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-28T03:05:47Z",
+     "pushed_at": "2026-12-28T19:27:56Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -15406,7 +15422,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-28T03:05:47Z"
+     "released_at": "2026-12-28T19:27:56Z"
     }
    ]
   },
@@ -16434,24 +16450,24 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/piler/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/piler/screenshots/screen1.png"
      ],
      "versions": [
       {
-       "tag": "1.4.1",
+       "tag": "1.4.2",
        "testing": false
       }
      ],
-     "stable": "1.4.1",
+     "stable": "1.4.2",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
       "rootfull": false,
       "images": [
-       "nethserver/piler-server:1.4.1",
+       "nethserver/piler-server:1.4.2",
        "mariadb:10.11.20",
-       "memcached:1.6.46-alpine",
+       "memcached:1.6.47-alpine",
        "manticoresearch/manticore:32.1.3"
       ],
       "authorizations": [
@@ -16467,7 +16483,7 @@
      },
      "source": "ghcr.io/nethserver/piler",
      "stars": 0,
-     "pushed_at": "2026-12-28T02:06:30Z",
+     "pushed_at": "2026-12-28T11:12:49Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -16481,7 +16497,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-18T09:27:09Z"
+     "released_at": "2026-12-28T11:12:50Z"
     }
    ]
   },
@@ -16603,17 +16619,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.1.2",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.1.2",
      "testing": null,
      "min_core": null,
      "tech": {
       "rootfull": false,
       "images": [
-       "plexinc/pms-docker:1.43.5.11079-b3b13e506"
+       "plexinc/pms-docker:1.43.6.11212-fa660d0cd"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -16627,7 +16643,7 @@
      },
      "source": "ghcr.io/tebbiworld/plex",
      "stars": 0,
-     "pushed_at": "2026-12-05T12:36:25Z",
+     "pushed_at": "2026-12-28T14:16:12Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -16641,7 +16657,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-11-09T13:56:34Z"
+     "released_at": "2026-12-28T14:17:58Z"
     }
    ]
   },
@@ -17829,6 +17845,10 @@
      ],
      "versions": [
       {
+       "tag": "0.3.1",
+       "testing": false
+      },
+      {
        "tag": "0.3.0",
        "testing": false
       },
@@ -17873,13 +17893,13 @@
        "testing": false
       }
      ],
-     "stable": "0.3.0",
+     "stable": "0.3.1",
      "testing": null,
      "min_core": "3.26.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "stephdl/roadwarrior-server:0.3.0"
+       "stephdl/roadwarrior-server:0.3.1"
       ],
       "authorizations": [
        "node:tunadm,portsadm,reader",
@@ -17892,7 +17912,7 @@
      },
      "source": "ghcr.io/stephdl/roadwarrior",
      "stars": 0,
-     "pushed_at": "2026-12-27T23:18:09Z",
+     "pushed_at": "2026-12-28T17:01:31Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -17906,7 +17926,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-24T09:06:38Z"
+     "released_at": "2026-12-28T17:01:32Z"
     }
    ]
   },
@@ -18185,8 +18205,8 @@
      },
      "logo": "https://distfeed.nethserver.org/ns8/updates/rustfs/logo.png",
      "screenshots": [
-      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen1.png",
-      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen2.png"
+      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen2.png",
+      "https://distfeed.nethserver.org/ns8/updates/rustfs/screenshots/screen1.png"
      ],
      "versions": [
       {
@@ -18268,17 +18288,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.1.1",
+       "tag": "1.1.2",
        "testing": false
       }
      ],
-     "stable": "1.1.1",
+     "stable": "1.1.2",
      "testing": null,
      "min_core": null,
      "tech": {
       "rootfull": false,
       "images": [
-       "tebbiworld/sagemath-app:1.1.1"
+       "tebbiworld/sagemath-app:1.1.2"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -18291,7 +18311,7 @@
      },
      "source": "ghcr.io/tebbiworld/sagemath",
      "stars": 0,
-     "pushed_at": "2026-12-05T12:33:23Z",
+     "pushed_at": "2026-12-28T14:28:18Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -18305,7 +18325,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-11-09T14:03:11Z"
+     "released_at": "2026-12-28T14:33:39Z"
     }
    ]
   },
@@ -18428,7 +18448,7 @@
      },
      "source": "ghcr.io/stephdl/sam",
      "stars": 0,
-     "pushed_at": "2026-12-27T20:51:38Z",
+     "pushed_at": "2026-12-28T15:03:39Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20142,7 +20162,7 @@
      },
      "source": "ghcr.io/danb35/theme",
      "stars": 1,
-     "pushed_at": "2026-12-27T21:39:34Z",
+     "pushed_at": "2026-12-28T22:27:25Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20220,7 +20240,7 @@
      },
      "source": "ghcr.io/platypuschan/traefik-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-28T01:59:01Z",
+     "pushed_at": "2026-12-28T15:50:09Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20275,17 +20295,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "1.2.0",
+       "tag": "1.2.1",
        "testing": false
       }
      ],
-     "stable": "1.2.0",
+     "stable": "1.2.1",
      "testing": null,
      "min_core": null,
      "tech": {
       "rootfull": false,
       "images": [
-       "sigstore/timestamp-server:v2.2.0"
+       "sigstore/timestamp-server:v2.2.2"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -20296,7 +20316,7 @@
      },
      "source": "ghcr.io/tebbiworld/tsa",
      "stars": 0,
-     "pushed_at": "2026-12-05T12:36:57Z",
+     "pushed_at": "2026-12-28T14:14:40Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -20310,7 +20330,7 @@
       "min_core": false,
       "license": true
      },
-     "released_at": "2026-11-12T15:15:06Z"
+     "released_at": "2026-12-28T14:16:56Z"
     }
    ]
   },
@@ -21225,7 +21245,7 @@
      },
      "source": "ghcr.io/platypuschan/vaultwarden-reworked",
      "stars": 0,
-     "pushed_at": "2026-12-27T10:59:40Z",
+     "pushed_at": "2026-12-28T15:50:13Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -21453,17 +21473,17 @@
      "screenshots": [],
      "versions": [
       {
-       "tag": "3.0.3",
+       "tag": "3.0.5",
        "testing": false
       }
      ],
-     "stable": "3.0.3",
+     "stable": "3.0.5",
      "testing": null,
      "min_core": "3.0.0",
      "tech": {
       "rootfull": false,
       "images": [
-       "generablack/vrvideo-app:3.0.3"
+       "generablack/vrvideo-app:3.0.5"
       ],
       "authorizations": [
        "traefik@node:routeadm"
@@ -21474,7 +21494,7 @@
      },
      "source": "ghcr.io/generablack/vrvideo",
      "stars": 0,
-     "pushed_at": "2026-12-28T01:00:22Z",
+     "pushed_at": "2026-12-28T19:45:01Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -21701,6 +21721,14 @@
      ],
      "versions": [
       {
+       "tag": "1.5.1",
+       "testing": false
+      },
+      {
+       "tag": "1.5.0",
+       "testing": false
+      },
+      {
        "tag": "1.4.0",
        "testing": false
       },
@@ -21751,17 +21779,9 @@
       {
        "tag": "1.1.2",
        "testing": false
-      },
-      {
-       "tag": "1.1.1",
-       "testing": false
-      },
-      {
-       "tag": "1.1.0",
-       "testing": false
       }
      ],
-     "stable": "1.4.0",
+     "stable": "1.5.1",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
@@ -21786,7 +21806,7 @@
      },
      "source": "ghcr.io/stephdl/wazuh",
      "stars": 0,
-     "pushed_at": "2026-12-27T23:55:08Z",
+     "pushed_at": "2026-12-28T18:21:22Z",
      "archived": false,
      "owner_type": "User",
      "checks": {
@@ -21800,7 +21820,7 @@
       "min_core": true,
       "license": true
      },
-     "released_at": "2026-12-24T18:06:17Z"
+     "released_at": "2026-12-28T15:53:24Z"
     }
    ]
   },
@@ -21845,11 +21865,11 @@
      ],
      "versions": [
       {
-       "tag": "1.4.8",
+       "tag": "1.5.0",
        "testing": false
       }
      ],
-     "stable": "1.4.8",
+     "stable": "1.5.0",
      "testing": null,
      "min_core": "3.20.1",
      "tech": {
@@ -21868,7 +21888,7 @@
      },
      "source": "ghcr.io/nethserver/webserver",
      "stars": 0,
-     "pushed_at": "2026-12-28T02:10:17Z",
+     "pushed_at": "2026-12-28T11:37:49Z",
      "archived": false,
      "owner_type": "Organization",
      "checks": {
@@ -21882,7 +21902,7 @@
       "min_core": true,
       "license": false
      },
-     "released_at": "2026-12-18T09:23:05Z"
+     "released_at": "2026-12-28T11:37:50Z"
     }
    ]
   },
